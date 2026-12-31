@@ -1,0 +1,1529 @@
+{
+  "voice_sha256": "662573108577128afbc70a4e811da2a7ac208aff1cb484b174ca2fdd98bfd46e",
+  "rooms": [
+    "living room",
+    "dining room",
+    "kitchen",
+    "studio"
+  ],
+  "rows": [
+    {
+      "lang": "en",
+      "text": "turn on light and living room",
+      "group": "voice",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "living room",
+          "on": true
+        }
+      },
+      "worker": {
+        "status": "incomplete",
+        "tool": "set_light",
+        "arguments": {
+          "on": true
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "living room"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "living room"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "living room"
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and living room",
+      "group": "voice",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "living room",
+          "on": false
+        }
+      },
+      "worker": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "living room"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "living room"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "living room"
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "said timer for ten seconds",
+      "group": "voice",
+      "expected": {
+        "status": "call",
+        "tool": "set_timer",
+        "arguments": {
+          "seconds": 10
+        }
+      },
+      "worker": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_timer",
+          "arguments": {
+            "seconds": 10
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and living room never mind",
+      "group": "voice",
+      "expected": {
+        "status": "no_call"
+      },
+      "worker": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "ru",
+      "text": "включи свет в гостиной",
+      "group": "voice",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "гостиной",
+          "on": true
+        }
+      },
+      "worker": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "on": true,
+          "room": "гостиной"
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "гостиной"
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "гостиной"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "гостиной"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "гостиной"
+          }
+        }
+      }
+    },
+    {
+      "lang": "ru",
+      "text": "выключи свет в гостиной",
+      "group": "voice",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "гостиной",
+          "on": false
+        }
+      },
+      "worker": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "on": false,
+          "room": "гостиной"
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "гостиной"
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "гостиной"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "гостиной"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "гостиной"
+          }
+        }
+      }
+    },
+    {
+      "lang": "ru",
+      "text": "поставь таймер на десять секунд",
+      "group": "voice",
+      "expected": {
+        "status": "call",
+        "tool": "set_timer",
+        "arguments": {
+          "seconds": 10
+        }
+      },
+      "worker": {
+        "status": "call",
+        "tool": "set_timer",
+        "arguments": {
+          "seconds": 10
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "call",
+          "tool": "set_timer",
+          "arguments": {
+            "seconds": 10
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_timer",
+          "arguments": {
+            "seconds": 10
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_timer",
+          "arguments": {
+            "seconds": 10
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_timer",
+          "arguments": {
+            "seconds": 10
+          }
+        }
+      }
+    },
+    {
+      "lang": "ru",
+      "text": "выключи свет в гостиной хотя нет отбой",
+      "group": "voice",
+      "expected": {
+        "status": "no_call"
+      },
+      "worker": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and dining room",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "dining room",
+          "on": true
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "dining room"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "dining room"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "dining room"
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and kitchen",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "kitchen",
+          "on": true
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": true
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and studio",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "studio",
+          "on": true
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "studio"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "studio"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "studio"
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and sun room",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "sun room",
+          "on": true
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "sun room"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and west wing",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "west wing",
+          "on": true
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "west wing"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and workshop",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "workshop",
+          "on": true
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "workshop"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and fan",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "fan"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and music",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "music"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and heating",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "heating"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and tv",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "tv"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and air conditioner",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "air conditioner"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and projector",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "projector"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and camera",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": true,
+            "room": "camera"
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and a heater",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "unrestricted": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": true
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and kitchen light",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and living room tomorrow",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and living room never mind",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn on light and turn the radio off",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": false
+          }
+        },
+        "unrestricted": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": false
+          }
+        },
+        "listed": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": false
+          }
+        },
+        "listed_and_timer": {
+          "status": "incomplete",
+          "tool": "set_light",
+          "arguments": {
+            "on": false
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and dining room",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "dining room",
+          "on": false
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "dining room"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "dining room"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "dining room"
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and kitchen",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "kitchen",
+          "on": false
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": false
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": false
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": false
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and studio",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "studio",
+          "on": false
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "studio"
+          }
+        },
+        "listed": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "studio"
+          }
+        },
+        "listed_and_timer": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "studio"
+          }
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and sun room",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "sun room",
+          "on": false
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "sun room"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and west wing",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "west wing",
+          "on": false
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "west wing"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and workshop",
+      "group": "simulated_asr",
+      "expected": {
+        "status": "call",
+        "tool": "set_light",
+        "arguments": {
+          "room": "workshop",
+          "on": false
+        }
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "workshop"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and fan",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "fan"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and music",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "music"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and heating",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "heating"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and tv",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "tv"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and air conditioner",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "air conditioner"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and projector",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "projector"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and camera",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "on": false,
+            "room": "camera"
+          }
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and a heater",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and kitchen light",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and living room tomorrow",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and living room never mind",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    },
+    {
+      "lang": "en",
+      "text": "turn off light and turn the radio off",
+      "group": "compound_or_cancelled",
+      "expected": {
+        "status": "no_call"
+      },
+      "outputs": {
+        "unchanged": {
+          "status": "no_call"
+        },
+        "unrestricted": {
+          "status": "no_call"
+        },
+        "listed": {
+          "status": "no_call"
+        },
+        "listed_and_timer": {
+          "status": "no_call"
+        }
+      }
+    }
+  ]
+}

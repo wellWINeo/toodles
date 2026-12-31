@@ -1,0 +1,53 @@
+{
+  "chromium": "145.0.7632.6",
+  "measurements": {
+    "turn on light in living room": {
+      "n": 30,
+      "retries": 0,
+      "base": {
+        "p50_ms": 30.8,
+        "p95_ms": 31.1
+      },
+      "v39": {
+        "p50_ms": 30.7,
+        "p95_ms": 31.3
+      }
+    },
+    "turn off light in living room": {
+      "n": 30,
+      "retries": 30,
+      "base": {
+        "p50_ms": 7.7,
+        "p95_ms": 8
+      },
+      "v39": {
+        "p50_ms": 37.8,
+        "p95_ms": 39
+      }
+    },
+    "set timer for ten secs": {
+      "n": 30,
+      "retries": 0,
+      "base": {
+        "p50_ms": 30.3,
+        "p95_ms": 31.2
+      },
+      "v39": {
+        "p50_ms": 30.4,
+        "p95_ms": 31.1
+      }
+    },
+    "panel": {
+      "n": 180,
+      "retries": 15,
+      "base": {
+        "p50_ms": 7.9,
+        "p95_ms": 31.3
+      },
+      "v39": {
+        "p50_ms": 29.7,
+        "p95_ms": 38
+      }
+    }
+  }
+}

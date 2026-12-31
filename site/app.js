@@ -82,8 +82,14 @@ function highlight(raw) {
   }
   view.append(raw.slice(cursor))
 }
-function formatTrace({candidates, threshold, passes, reason, query}) {
+function formatTrace({candidates, threshold, passes, reason, query, first_view, resolved}) {
   const lines = [tr('Decision','Решение')+'  '+reason]
+  if (first_view) {
+    const top = first_view.candidates[0]
+    lines.push(tr('Original query','Исходный запрос')+'  '+first_view.query,
+      top.name+'   '+top.score.toFixed(2)+' < '+first_view.threshold.toFixed(2),
+      '',tr('Second check','Повторная проверка'))
+  }
   if (query) lines.push(tr('Query','Запрос')+'  '+query)
   if (candidates.length) {
     lines.push('',tr('Tool · independent → final','Схема · отдельно → итог'))
@@ -95,6 +101,7 @@ function formatTrace({candidates, threshold, passes, reason, query}) {
     lines.push('',tr('Decoder passes','Проходы декодера'))
     passes.forEach((value,i) => lines.push((i+1)+'  '+JSON.stringify(value)))
   }
+  if (resolved) lines.push('',tr('After validation','После проверки'),JSON.stringify(resolved))
   return lines.join('\n')
 }
 function blank(message) {

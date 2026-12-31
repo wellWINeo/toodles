@@ -31,6 +31,8 @@ GitHub Actions tests the packaged demo in Chromium. Cloudflare Pages builds the 
 
 [Browser inference](browser/README.md) · [Offline speech](voice/README.md)
 
+For the [experimental room, place and duration adapters](results/exp38/README.md), run `python3.12 -m browser.preview39` and open [localhost:8739](http://127.0.0.1:8739/). This opt-in build uses the released weights. It leaves the public demo and its benchmark configuration unchanged.
+
 ## Use the model in Python
 
 For Apple Silicon, Python 3.12 and MLX, run these commands from the checkout. The [standalone ZIP](results/exp32/compact32.zip) also works without the training code. See the [model card](hub/README.md) for a complete custom schema example.
