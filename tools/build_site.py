@@ -1,4 +1,5 @@
-"""Build the static site and a ZIP for Cloudflare Pages Direct Upload."""
+"""Build the Pages site and a comparison archive for GitHub Actions."""
+from hashlib import sha256
 from pathlib import Path
 import re
 from shutil import copyfile
@@ -33,11 +34,17 @@ def build():
                          f'<a id="hub" href="https://huggingface.co/{repo}"><span>Hugging Face</span>', content)
         index.write_text(content)
     files = sorted(p for p in SITE.rglob("*") if p.is_file() and p.name != ".DS_Store")
+    # ZIP metadata such as file timestamps differs between independent builds.
+    # Log the same fingerprint in Pages and Actions for identical site contents.
+    contents = sha256()
     for path in files:
         if path.is_symlink() or any(part.startswith(".") for part in path.relative_to(SITE).parts):
             raise ValueError(f"Unexpected site file {path}")
         if path.stat().st_size > 25 * 1024**2:
             raise ValueError(f"File too large for Cloudflare Pages: {path.name}")
+        contents.update(path.relative_to(SITE).as_posix().encode("utf-8") + b"\0")
+        contents.update(sha256(path.read_bytes()).digest())
+    print("Static site SHA-256:", contents.hexdigest(), flush=True)
     output = OUT / "toodles-pages.zip"
     with ZipFile(output, "w", compression=ZIP_DEFLATED) as archive:
         for path in files:

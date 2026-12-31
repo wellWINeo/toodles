@@ -25,6 +25,8 @@ Use [Git integration](https://developers.cloudflare.com/pages/get-started/git-in
 
 The static build uses the Python standard library. [Skip automatic dependency installation](https://developers.cloudflare.com/pages/configuration/build-image/#skip-dependency-install) so the Linux builder leaves the Mac training dependencies in `requirements.txt` alone. The build downloads and verifies the browser runtime and both voice models.
 
+Compare the `Static site SHA-256` line in both build logs for the same commit. It covers each relative path and its file contents in sorted order. The ZIP itself can differ because of file timestamps.
+
 ## Enter the publishing shell
 
 From the repository root, use Nix with `nix-command` and `flakes` enabled. The [flake](../flake.nix) provides Wrangler, Python and the Hugging Face CLI. The Python API and `hf` come from the same package. [flake.lock](../flake.lock) pins the toolchain for Apple Silicon and Linux (ARM64 and x86-64).
