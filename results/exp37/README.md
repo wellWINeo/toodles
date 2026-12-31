@@ -13,6 +13,14 @@ Every lost exact call became an explicit refusal with the target still ranked fi
 
 Each [English](en.jsonl) or [Russian](ru.jsonl) record uses an ID of the form `tool/context/phrase`, with context indexed from zero and phrase from one. Each condition contains the prediction, top candidate and selector reason. Match records to the ordered tools and text returned by `batches(lang)`. The original and control arms yielded identical predictions. Rival and aligned predictions also agreed for every item.
 
+## Post hoc ranking diagnostic
+
+The [score trace](margins.csv) records the first-ranked score minus its strict cutoff, the first candidate's local score, and whether the target uniquely ranked first. In the control and rival conditions respectively the target led uniquely in 375 and 413 English cases, and 371 and 425 Russian cases. Exact calls fell in both languages despite this improvement in ranking.
+
+In each language the target led uniquely in both conditions in 365 of 432 cases. Within this selected subset, 49 English and 28 Russian scores crossed the cutoff downwards. No scores crossed upwards. The local score was unchanged to seven decimal places on every such pair. The subset includes commands for which argument decoding was already wrong or incomplete. These counts describe the decision path without isolating the cause of the score shift.
+
+Recompute with `.venv/bin/python -B -m benchmarks.margins37`. The [script](../../benchmarks/margins37.py) checks predictions, top names and reasons against the archived logs before writing the CSV. For the exploratory panel run `.venv/bin/python -B -m benchmarks.gate36` to recreate the [earlier diagnostic](../exp36/gate.json) and verify the input and prediction hashes of both fixed-size swaps.
+
 ## Reproduction
 
 Use the repository root, CPython 3.12 and NumPy as pinned in [requirements.txt](../../requirements.txt). The last two commands additionally use MLX on Apple Silicon. The first command verifies the input and model hashes and recomputes the summary from the two logs. The second runs the pairing and scoring tests. The third compares every archived result against a new inference pass. The last one writes a new set of results into a previously unused location.

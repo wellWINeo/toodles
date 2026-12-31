@@ -72,6 +72,7 @@ __pycache__/
 !/results/exp37/*.tsv
 !/results/exp37/inputs.json
 !/results/exp37/summary.json
+!/results/exp37/margins.csv
 !/results/exp37/??.jsonl
 !/results/exp7/
 !/results/exp7/catalog.json
