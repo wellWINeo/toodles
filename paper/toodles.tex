@@ -1,0 +1,212 @@
+% Compile from paper/ with make. Data-driven figures come from figures.py.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=14pt,headsep=13pt,footskip=24pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[scaled=.94]{sourcesanspro}
+\usepackage{microtype,amsmath,amssymb,booktabs,xcolor,tikz,fancyhdr,titlesec}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{152735}
+\definecolor{teal}{HTML}{006964}
+\definecolor{rust}{HTML}{A7381B}
+\definecolor{muted}{HTML}{415966}
+\definecolor{pale}{HTML}{ECF4F2}
+\definecolor{linegray}{HTML}{B9C9CF}
+\hypersetup{pdftitle={The Right Tool Still Ranks First: Catalog Edits and Abstention in a Compact Tool Router},
+ pdfauthor={Stepan Uspenskii},pdfsubject={Paired interventions on a bilingual tool router},
+ urlcolor=teal,linkcolor=teal,citecolor=teal}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{muted}The right tool still ranks first}
+\rhead{\sffamily\small\color{muted}Stepan Uspenskii}
+\renewcommand{\headrulewidth}{0pt}
+\lfoot{\small\sffamily\color{muted}Toodles \enspace / \enspace Compact 32 \qquad \href{https://github.com/wellWINeo/toodles}{Code and data}}
+\rfoot{\sffamily\color{muted}\thepage}
+\fancypagestyle{first}{\fancyhead{}}
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{\textcolor{teal}{\thesection}}{.65em}{}
+\titlespacing*{\section}{0pt}{11pt}{4pt}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{teal}}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{7pt}{3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\newcommand{\labeltext}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcommand{\captext}[2]{\par{\small\color{muted}\labeltext{#1}\quad #2\par}}
+\newcommand{\nc}{\texttt{no\_call}}
+\newcommand{\repo}[2]{\href{https://github.com/wellWINeo/toodles/blob/933b09699f11528ecd1b8a7417745e802eebbd51/#1}{#2}}
+\newcommand{\panel}[1]{{\sffamily\bfseries #1}}
+\begin{document}
+\color{ink}
+\thispagestyle{first}
+{\sffamily\bfseries\color{teal}\small RESEARCH REPORT \quad / \quad TOOL USE \hfill DECEMBER 2026\par}
+\vspace{5pt}
+{\sffamily\bfseries\fontsize{26}{28}\selectfont The Right Tool Still Ranks First\par}
+{\sffamily\fontsize{17}{20}\selectfont Catalog Edits and Abstention in a Compact Tool Router\par}
+\vspace{3pt}
+{\sffamily\large Stepan Uspenskii\par}
+{\sffamily\small\color{muted}OpenAI Codex designed and ran the evaluations and wrote this manuscript. See p.~\pageref{credit}.\par}
+\vspace{4pt}
+\vspace{1pt}
+{\color{teal}\hrule height 1pt}
+\vspace{4pt}
+{\small
+\labeltext{Abstract}\quad
+Can a tool router rank the requested function more reliably while fulfilling fewer requests?
+We test one frozen English and Russian router by replacing a related but unnecessary function in a ten-tool catalog.
+In an exploratory panel the exact-call rate fell by 20.31 percentage points in English and 35.55 in Russian, relative to replacing an unrelated function.
+We fixed a second panel of 24 new action families and its analysis before inference.
+Here the differences shrank to $-7.87$ points in English and $-3.70$ in Russian.
+The Russian family bootstrap interval includes zero, so the joint replication criterion failed.
+Yet across the 59 paired cases that lost a correct call, the target always remained the unique highest-scoring tool. Its score fell below the acceptance threshold.
+Across \emph{all} follow-up cases, the target ranked first more often after the edit.
+These results motivate separate checks of ranking, abstention and argument accuracy when a catalog changes.\par}
+
+\section{A refusal with the right answer in first place}
+
+Consider the command \emph{roll out the awning over the patio}. The catalog contains an action to extend the awning. The user does not need the action that retracts it. Does it matter if we replace that second action?
+
+\begin{center}
+\small\sffamily
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}l l r r l@{}}
+\toprule
+Tool replaced & Top candidate & Local score & Margin & Output\\
+\midrule
+Organ pipes & Extend awning & 0.858 & $+0.350$ & \textcolor{teal}{\textbf{Correct call}}\\
+Retract awning & Extend awning & 0.858 & $-0.443$ & \textcolor{rust}{\textbf{Refusal}}\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\captext{Table 1}{A matched example from the follow-up, case \texttt{extend\_awning/0/2}. Both edits insert the same spool-rewind function. The margin is the highest final score minus the fixed acceptance cutoff. Scores are in model units.}
+
+A rank-only evaluation gives full credit in both conditions. The user sees a previously successful command fail. This gap matters for systems that retrieve a different subset of functions for each request or prune a catalog to reduce latency. Even perfect recall of the required schema would miss the failure above.
+
+We study this gap in \href{https://huggingface.co/wellwineo/toodles-compact-32}{Toodles Compact 32}, a small router that proposes one structured call or declines to act. We hold the transcript and target fixed. First we ask whether the effect survives changes to the test families and controls. Then we trace the route from the winning score to the final decision. All measurements use text. No external actions were executed.
+
+\labeltext{Two competing effects.}
+Removing a plausible alternative gives the target one less competitor. The same edit can also remove useful information about what distinguishes the actions. A comparison between extending and retracting an awning makes the verb especially informative. Here the router uses comparisons of this kind when deciding whether it has enough evidence to act. We can observe rank and margin separately.
+
+\newpage
+\section{System and paired interventions}
+
+\labeltext{Decision rule.}
+The strict release uses separate English and Russian parameters. Its 14 files contain 1,932,027 bytes of weights and dictionaries. It combines lexical and semantic features, a local verifier, contextual classifiers and a Transformer argument decoder. The contextual path compares descriptions with nearby alternatives, including which words distinguish the actions. Training uses synthetic catalogs and adapted MASSIVE commands \cite{massive}. We changed no model parameters, thresholds or descriptions during evaluation.
+
+For text $x$ and menu $M$, let $j$ maximize the final selector score $s_j(x,M)$ and define the margin $m=s_j(x,M)-\tau$ for the configured language and menu size. The \repo{benchmarks/pair20.py}{selector} passes $j$ to argument decoding only when the request survives the input filters, the maximum is unique and $m\geq0$. Otherwise it returns \nc. A selected tool can still yield an incomplete or wrong call. Exactness requires the right name, fields, values and types, folding case and whitespace in strings.
+
+\subsection{Two synthetic panels}
+
+\labeltext{Exploratory panel (E36).}
+Four existing catalogs each contain eight pairs of actions. Each action has eight supported requests, giving 512 cases per language. The original menus contain the target $T$, its designated partner $R$ and eight other tools. For each case we swap either $R$ or a randomly chosen other tool $U$ for the same absent tool $X$. This analysis followed inspection of errors. Some original catalogs informed release selection.
+
+\labeltext{Prospective panel (E37).}
+We fixed the \href{https://github.com/wellWINeo/toodles/commit/aaa49b43099d6520e163bb2de55006719dc0b5e2}{protocol, generator and inputs} before the first predictions on this panel. The agent composing the items knew the initial result. There are 24 new families with two actions each, three utterances per action and three menu contexts per utterance. This gives 144 distinct texts and 432 cases per language. Half the families take no arguments. The rest require one integer, written as digits. Context tools come from six additional pairs and a bank of substitutes.
+
+\begin{center}
+\small\sffamily
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}l c c c c l@{}}
+\toprule
+Condition & Target slot & Partner slot & Control slot & Fourth slot & Expected\\
+\midrule
+Original & $T$ & $R$ & $U$ & $V$ & Exact call\\
+Control & $T$ & $R$ & $\mathbf X$ & $V$ & Exact call\\
+Partner removed & $T$ & $\mathbf X$ & $U$ & $V$ & Exact call\\
+Position control & $T$ & $\mathbf U$ & $\mathbf X$ & $V$ & Exact call\\
+Target absent & $\mathbf X$ & $R$ & $U$ & $V$ & Refusal\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\captext{Table 2}{E37 edits shown in canonical slot order. Six background functions stay fixed. Actual order is shuffled once per menu. $U,V$ form another pair. $T,R,U,V,X$ have equal arity. Each main edit breaks exactly one pair. The position control transposes $X$ and $U$ in the partner-removed menu.}
+
+The partner is designated by construction, independently of the model's ranking. Each target cycles through three arity-matched control pairs. For each, the generator chooses $U$ at random within its pair and samples three background pairs without replacement. It uses a different $X$ for each context. Menus are shared across phrasings and translations. The position control and the ordinary control differ at exactly one slot.
+
+\newpage
+\section{The initial difference shrinks on new families}
+
+Our primary quantity is the paired change in exact calls when we replace the partner instead of the unrelated control. With $F$ action families, $n_f$ cases in family $f$ and $H_{fi}(M)$ indicating an exact call, the effect in percentage points is
+\[
+  \widehat\Delta = \frac{100}{F}\sum_{f=1}^F
+  \frac{1}{n_f}\sum_{i=1}^{n_f}
+  \left[H_{fi}(M_{\rm partner\ removed})-H_{fi}(M_{\rm control})\right].
+\]
+We resample whole families with replacement 10,000 times and report the 2.5th and 97.5th percentiles. Each panel has equal family sizes ($n_f=16$ or $18$). Intervals describe sensitivity to the constructed families, conditional on the background bank. We never pool languages or treat the three presentations of a command as independent texts.
+
+\begin{center}
+\input{effects.tex}
+\end{center}
+\captext{Figure 1}{Change in exact-call rate. Left of zero favors retaining the partner. The exploratory panel has 32 families and the follow-up has 24. Each horizontal interval uses the paired family bootstrap.}
+
+In E36 the exact counts fell from 225 to 121 in English and from 266 to 84 in Russian, each out of 512. The fixed criterion required a negative upper endpoint in \emph{both} languages on E37. English meets it. Russian does not. In English, nine families worsened and 15 tied. In Russian, seven worsened, 15 tied and two improved.
+
+\begin{center}
+\small\sffamily
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}l r r r r r r@{}}
+\toprule
+&\multicolumn{3}{c}{English}&\multicolumn{3}{c}{Russian}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+E37 condition & Exact & Refusal & Other & Exact & Refusal & Other\\
+\midrule
+\csname @@input\endcsname outcomes.tex
+\bottomrule
+\end{tabular*}
+\end{center}
+\captext{Table 3}{Each row contains 432 decisions per language. Other includes incorrect calls and incomplete answers. The last row has no correct callable target.}
+
+Reordering $U$ and $X$ changed zero final outputs. When $T$ was absent, the router proposed 19 schema-valid calls in English (4.4\%) and 46 in Russian (10.6\%). The other 16 Russian responses outside the refusal column were incomplete. This condition tests a different error from losing a correct call when the target is present.
+
+Of the 59 lost exact calls, 58 occurred on the second or third phrasing. In zero-argument families both languages lost 6.94 points. With one integer the differences were $-8.80$ and $-0.46$ points for English and Russian. Arity varies by family, and integer values vary with phrasing. These descriptive slices cannot isolate either cause.
+
+\newpage
+\section{More first places, fewer exact calls}
+
+In E37 the target uniquely ranked first in \textbf{375 of 432} English control cases and \textbf{413} after replacing the partner. Russian rose from \textbf{371 to 425}. This rise has a simple explanation. In all 48 English and 60 Russian cases that acquired a new target win, the partner previously led or the top score was tied. Removing a competitor can improve rank mechanically.
+
+The English router lost 34 exact calls and gained none. The Russian router lost 25 and gained nine. In every lost case the router emitted \nc\ with the requested action still uniquely first, below cutoff. These 59 transitions span 12 distinct English texts and nine Russian texts across the three contexts.
+
+\begin{center}
+\input{margins.tex}
+\end{center}
+\captext{Figure 2}{Top score relative to the cutoff on E37, restricted to cases where the target uniquely wins in both menus (365 per language). Each mark is one paired case, with overlap. The diagonal marks no change. Orange points mark lost exact calls. The lower right quadrant contains all downward crossings, including cases already wrong at control.}
+
+\subsection{Which part of the decision changed?}
+
+We reconstructed numeric margins after evaluating the primary contrast, checking each prediction against the frozen logs. In the subset shown above, the target's local score agrees to seven decimal places across edits. Its final margin shifts by a median of $-1.27$ in English and $-0.84$ in Russian. We observe 49 and 28 downward threshold crossings respectively and no upward crossings in this subset. The nine Russian gains occurred outside it. Margins have language-specific units. Conditioning on both ranks limits this diagnostic to the selected cases.
+
+A separate replay of E36 localized 115 of 116 English losses and 181 of 183 Russian losses to the same decision pattern. Three cases changed the highest-ranked action. All 299 losses became refusals. The intervention also produced 12 gains in English and one in Russian.
+
+\labeltext{Incorrect calls.}
+E37 control menus produced 15 valid but incorrect calls in English and six in Russian. All 21 selected the partner that was then removed. No valid wrong calls remained after that edit. This comparison cannot tell us whether lowering the cutoff would safely recover lost calls.
+
+\newpage
+\section{Interpretation and scope}
+
+\labeltext{Relation to prior work.}
+BFCL \cite{bfcl} evaluates structured function calls across varied interfaces. BiasBusters \cite{bias} documents sensitivity to metadata and order among equivalent tools. Liu et al.\ \cite{liu} show that arguments can fit a schema even when the action is irrelevant. Here the requested action stays available, the edited action serves a different purpose, and we separately observe what ranks first and what clears the cutoff. This distinction also connects to selective classification, where coverage and error must be evaluated together \cite{selective}.
+
+\labeltext{Possible explanations.}
+The \repo{benchmarks/difference24.py}{context features} explicitly encode how a request matches words that distinguish a description from a nearby alternative. Losing the partner changes this comparison. Furthermore, paired training menus can make an isolated action informative about a missing target. Both accounts predict changes in the final score. The observed margins cannot distinguish them. A follow-up could independently vary the presence of the partner during training and the use of description contrasts, then evaluate on unseen catalogs with matched refusal rates.
+
+\labeltext{Limits.}
+One release, a small number of synthetic families and a reused context bank provide limited evidence about real deployments. The follow-up uses short actions with simple arguments and aligned translations. Digits and phrase templates can simplify extraction. The panel was authored with knowledge of the hypothesis. No inference about general-purpose language models, spontaneous speech, deployment latency or human preferences follows from these trials.
+
+\labeltext{Practical test.}
+For a supported request, retain the target and substitute one related function. Compare this with an equally sized substitution elsewhere. Log the top tool, its signed margin and the final typed call. Then remove the target to check how often the system still acts.
+
+\subsection{Contributions and reproducibility}\label{credit}
+
+Stepan Uspenskii defined the project goals, proposed architectural directions and requested tests of refusal behavior and generalization. OpenAI Codex designed the detailed interventions, authored the synthetic follow-up items, implemented and ran the experiments, analyzed predictions, checked references, generated figures and wrote this manuscript. The prose is AI-generated. The evaluations use recorded model outputs. No independent human replication is claimed.
+
+The \href{https://github.com/wellWINeo/toodles/tree/933b09699f11528ecd1b8a7417745e802eebbd51}{frozen repository snapshot} includes the \repo{results/exp36/review.md}{exploratory study}, \repo{docs/protocol37.md}{prospective protocol}, \repo{results/exp37/README.md}{logs and rerun instructions}. Rescoring needs Python and NumPy. Fresh inference uses MLX on Apple Silicon.
+
+\begingroup\small
+\renewcommand{\refname}{References}
+\begin{thebibliography}{5}
+\setlength{\itemsep}{1.2pt}\setlength{\parskip}{0pt}
+\bibitem{bfcl} S.\,G. Patil et al. \href{https://proceedings.mlr.press/v267/patil25a.html}{The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models}. ICML, 2025.
+\bibitem{bias} T. Blankenstein et al. \href{https://arxiv.org/abs/2510.00307}{BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models}. arXiv:2510.00307, 2025.
+\bibitem{liu} Y. Liu et al. \href{https://aclanthology.org/2026.acl-long.1473/}{Do LLMs Know Tool Irrelevance? Demystifying Structural Alignment Bias in Tool Invocations}. ACL, 2026.
+\bibitem{selective} Y. Geifman and R. El-Yaniv. \href{https://proceedings.mlr.press/v97/geifman19a.html}{SelectiveNet: A Deep Neural Network with an Integrated Reject Option}. ICML, 2019.
+\bibitem{massive} J. FitzGerald et al. \href{https://arxiv.org/abs/2204.08582}{MASSIVE: A 1M-Example Multilingual Natural Language Understanding Dataset with 51 Typologically-Diverse Languages}. arXiv:2204.08582, 2022.
+\end{thebibliography}
+\endgroup
+\end{document}
