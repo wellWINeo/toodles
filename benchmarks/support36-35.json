@@ -1,0 +1,454 @@
+{
+  "ru": {
+    "simulator_retract_gear": {
+      "yes": [
+        "Убери шасси в симуляторе",
+        "Взлетели, шасси вверх",
+        "На тренажёре подними шасси",
+        "Пора убрать колёса самолёта"
+      ],
+      "no": [
+        "В симуляторе убери закрылки",
+        "На посадку, шасси вниз",
+        "Подними нос самолёта",
+        "Проверь, убрались ли шасси"
+      ]
+    },
+    "simulator_extend_gear": {
+      "yes": [
+        "Выпусти шасси в симуляторе",
+        "Заходим на посадку, шасси вниз",
+        "Опусти шасси самолёта",
+        "В авиасимуляторе выпусти колёса"
+      ],
+      "no": [
+        "Выпусти закрылки для посадки",
+        "Подними шасси на тренажёре",
+        "Включи посадочные фары",
+        "Посмотри, шасси уже выпущены?"
+      ]
+    },
+    "center_paragraph": {
+      "yes": [
+        "Выровняй этот абзац по центру",
+        "Этот абзац поставь по центру",
+        "Отцентрируй абзац под курсором",
+        "Здесь сделай выравнивание по центру"
+      ],
+      "no": [
+        "Выровняй абзац по ширине",
+        "Поставь картинку по центру страницы",
+        "Этот абзац прижми к правому краю",
+        "Отцентрируй все абзацы в документе"
+      ]
+    },
+    "justify_paragraph": {
+      "yes": [
+        "Растяни этот абзац по ширине страницы",
+        "Выровняй абзац сразу по обоим краям",
+        "Для текущего абзаца выбери выравнивание по ширине",
+        "Сделай у абзаца ровными оба края"
+      ],
+      "no": [
+        "Выровняй этот абзац по левому краю",
+        "Сделай одинаковые поля с обеих сторон",
+        "Растяни таблицу на всю ширину страницы",
+        "Этот абзац давай по центру"
+      ]
+    },
+    "lake_surface_area": {
+      "yes": [
+        "Какая площадь у озера Байкал?",
+        "Сколько квадратных километров занимает озеро Виктория?",
+        "Узнай площадь водного зеркала озера Балхаш",
+        "Озеро Мичиган какой площади?"
+      ],
+      "no": [
+        "Сколько воды в озере Байкал?",
+        "Какая площадь водосбора у озера Онтарио?",
+        "Озеро Иссык-Куль какой длины?",
+        "Какая наибольшая глубина озера Титикака?"
+      ]
+    },
+    "lake_maximum_depth": {
+      "yes": [
+        "Найди максимальную глубину озера Танганьика",
+        "Сколько метров в самом глубоком месте озера Иссык-Куль?",
+        "Озеро Гурон, какая там предельная глубина?",
+        "Какая самая большая глубина у озера Севан?"
+      ],
+      "no": [
+        "Какая средняя глубина у озера Танганьика?",
+        "Где на озере Байкал самое глубокое место?",
+        "Покажи карту глубин озера Балхаш",
+        "Узнай площадь озера Эри"
+      ]
+    },
+    "classifieds_by_seller": {
+      "yes": [
+        "Покажи объявления продавца Антон",
+        "Что продаёт Вера?",
+        "Найди все объявления, где продавец Олег",
+        "Марина что-нибудь выставила на продажу?"
+      ],
+      "no": [
+        "Покажи отзывы о продавце Антон",
+        "Напиши продавцу по имени Вера",
+        "Что хочет купить Олег?",
+        "Найди объявления в разделе инструменты"
+      ]
+    },
+    "classifieds_by_category": {
+      "yes": [
+        "Покажи объявления из категории мебель",
+        "Что есть в продаже в разделе электроника?",
+        "В категории велосипеды найди объявления о продаже",
+        "Открой объявления, категория детская одежда"
+      ],
+      "no": [
+        "Покажи объявления продавца Николай",
+        "Добавь объявление в раздел мебель",
+        "Подпиши меня на новые объявления о велосипедах",
+        "Сколько объявлений в категории электроника?"
+      ]
+    },
+    "museum_play_commentary": {
+      "yes": [
+        "Включи аудиогид для экспоната 27",
+        "Хочу послушать рассказ про экспонат номер 108",
+        "Что рассказывает аудиогид про номер 43?",
+        "Экспонат 6, запусти аудио"
+      ],
+      "no": [
+        "Покажи фото экспоната 27",
+        "Останови рассказ про экспонат 108",
+        "Открой текст аудиогида для номера 43",
+        "Скачай аудиозапись про экспонат 6"
+      ]
+    },
+    "museum_show_photo": {
+      "yes": [
+        "Покажи фото экспоната номер 82",
+        "Как выглядит экспонат 13 на снимке?",
+        "Открой фотографию музейного экспоната 205",
+        "Дай взглянуть на фото экспоната 39"
+      ],
+      "no": [
+        "Сфотографируй экспонат 82",
+        "Сохрани снимок экспоната 13",
+        "Включи аудиогид про экспонат 205",
+        "Покажи видео про экспонат 39"
+      ]
+    },
+    "scoreboard_home": {
+      "yes": [
+        "Поставь хозяевам 3 на табло",
+        "У домашней команды теперь 18 очков, запиши",
+        "Исправь счёт хозяев на 7",
+        "На табло у хозяев должно быть 42"
+      ],
+      "no": [
+        "Выставь гостям 3 очка",
+        "Прибавь хозяевам 2 очка",
+        "Сколько сейчас у домашней команды на табло?",
+        "Поставь хозяевам 4 фола"
+      ]
+    },
+    "scoreboard_away": {
+      "yes": [
+        "Запиши гостям на табло 12 очков",
+        "Счёт гостей поменяй на 5",
+        "У гостей на табло должно быть 20 очков",
+        "Поставь на табло приезжей команде 31 очко"
+      ],
+      "no": [
+        "Запиши хозяевам 12 очков",
+        "Сними у гостей 5 очков",
+        "Покажи счёт гостей за прошлый матч",
+        "Отметь у гостей 1 тайм-аут"
+      ]
+    },
+    "log_reading_pages": {
+      "yes": [
+        "Запиши в дневник 24 страницы книги Дюна",
+        "Сегодня за раз прочла 17 страниц романа Обломов, отметь",
+        "В дневник чтения добавь запись, Солярис, прочитано 32 страницы",
+        "Книга Остров сокровищ, запиши ещё 9 прочитанных страниц"
+      ],
+      "no": [
+        "Запиши 24 минуты чтения книги Дюна",
+        "Поставь закладку в книге Обломов на странице 17",
+        "Сколько страниц книги Солярис я уже прочитал?",
+        "Поставь цель читать по 9 страниц книги Остров сокровищ в день"
+      ]
+    },
+    "log_reading_time": {
+      "yes": [
+        "Запиши 35 минут чтения книги Хоббит",
+        "Читал роман Мастер и Маргарита 26 минут, внеси в дневник",
+        "Отметь в дневнике чтения 15 минут за книгой Чайка",
+        "Книга Коралина, запиши время чтения 48 минут"
+      ],
+      "no": [
+        "Внеси в дневник 35 прочитанных страниц книги Хоббит",
+        "Поставь таймер на 26 минут для чтения романа Мастер и Маргарита",
+        "Сколько минут я сегодня читал книгу Чайка?",
+        "Напомни через 48 минут почитать книгу Коралина"
+      ]
+    },
+    "pizza_extra_cheese": {
+      "yes": [
+        "Добавь побольше сыра на пиццу Маргарита",
+        "Убери дополнительный сыр с пиццы Пепперони",
+        "На пиццу Гавайская положи двойную порцию сыра",
+        "Для пиццы Капричоза верни обычную порцию сыра"
+      ],
+      "no": [
+        "Добавь сырный соус к пицце Маргарита",
+        "Поменяй сыр на пицце Пепперони на моцареллу",
+        "Сделай сырный бортик у пиццы Гавайская",
+        "Убери острый соус с пиццы Капричоза"
+      ]
+    },
+    "pizza_hot_sauce": {
+      "yes": [
+        "Полей пиццу Диабло острым соусом",
+        "Убери жгучий соус с пиццы Барбекю",
+        "К пицце Карбонара добавь острый соус",
+        "Для пиццы Четыре сезона отмени острый соус"
+      ],
+      "no": [
+        "Положи острый перец на пиццу Диабло",
+        "Убери томатный соус с пиццы Барбекю",
+        "Добавь ещё сыра на пиццу Карбонара",
+        "Острый соус к пицце Четыре сезона сколько стоит?"
+      ]
+    }
+  },
+  "en": {
+    "simulator_retract_gear": {
+      "yes": [
+        "Raise the landing gear in the flight sim",
+        "We're airborne, gear up",
+        "Pull the wheels up on the plane",
+        "Retract the gear in the simulator"
+      ],
+      "no": [
+        "Raise the flaps in the flight sim",
+        "Lower the landing gear",
+        "Check if the wheels are up",
+        "Pitch the nose up in the simulator"
+      ]
+    },
+    "simulator_extend_gear": {
+      "yes": [
+        "Lower the landing gear in the sim",
+        "Gear down for landing",
+        "Put the wheels down on the plane",
+        "Extend the landing gear in the flight simulator"
+      ],
+      "no": [
+        "Put the flaps down for landing",
+        "Retract the gear on the plane",
+        "Are the wheels down and locked?",
+        "Turn on the landing lights in the simulator"
+      ]
+    },
+    "center_paragraph": {
+      "yes": [
+        "Center this paragraph",
+        "Align the current paragraph in the middle",
+        "Use center alignment for the paragraph I'm in",
+        "Make this paragraph center aligned"
+      ],
+      "no": [
+        "Center the picture on this page",
+        "Set this paragraph to full justification",
+        "Center every paragraph in the file",
+        "Align this paragraph to the right"
+      ]
+    },
+    "justify_paragraph": {
+      "yes": [
+        "Justify this paragraph",
+        "Make this paragraph flush with both margins",
+        "Apply full justification to the paragraph I'm in",
+        "Line up both edges of the current paragraph"
+      ],
+      "no": [
+        "Align this paragraph with the left margin",
+        "Make the page margins equal",
+        "Justify the whole document",
+        "Center the paragraph I'm in"
+      ]
+    },
+    "lake_surface_area": {
+      "yes": [
+        "What's the surface area of Lake Tahoe?",
+        "How many square miles does Lake Superior cover?",
+        "Look up the area of Lake Como",
+        "Lake Victoria covers how many square kilometers?"
+      ],
+      "no": [
+        "How much water does Lake Tahoe hold?",
+        "What's the size of Lake Superior's watershed?",
+        "How long is the shoreline of Lake Como?",
+        "What's the deepest point in Lake Victoria in meters?"
+      ]
+    },
+    "lake_maximum_depth": {
+      "yes": [
+        "How deep is Lake Erie at its deepest point?",
+        "Look up the maximum depth of Lake Baikal",
+        "What's the greatest recorded depth of Lake Geneva?",
+        "Lake Tanganyika, how deep does it get?"
+      ],
+      "no": [
+        "What's the average depth of Lake Erie?",
+        "Where's the deepest spot in Lake Baikal?",
+        "Show me a depth chart for Lake Geneva",
+        "How much area does Lake Tanganyika cover?"
+      ]
+    },
+    "classifieds_by_seller": {
+      "yes": [
+        "Show me listings from Hannah",
+        "What does Luis have for sale?",
+        "Find all the ads that Priya posted",
+        "Search the classifieds for ads by Martin"
+      ],
+      "no": [
+        "Show me Hannah's seller reviews",
+        "Send Luis a message about his listing",
+        "What is Priya looking to buy?",
+        "Find ads in the furniture category"
+      ]
+    },
+    "classifieds_by_category": {
+      "yes": [
+        "Show me the listings under appliances",
+        "What's for sale in the musical instruments section?",
+        "Find classified ads for bicycles",
+        "Search the pet supplies category for listings"
+      ],
+      "no": [
+        "Show me all the ads from James",
+        "Post an ad under musical instruments",
+        "Alert me when new bicycles go up for sale",
+        "How many listings are in pet supplies?"
+      ]
+    },
+    "museum_play_commentary": {
+      "yes": [
+        "Play the audio guide for exhibit 54",
+        "Let's hear the commentary on exhibit number 9",
+        "Start the narration for museum exhibit 117",
+        "Exhibit 26, play the audio please"
+      ],
+      "no": [
+        "Show me a picture of exhibit 54",
+        "Pause the audio guide for exhibit 9",
+        "Bring up the transcript for exhibit 117",
+        "Download the commentary for exhibit 26"
+      ]
+    },
+    "museum_show_photo": {
+      "yes": [
+        "Show me a photograph of exhibit 14",
+        "Pull up the picture of museum exhibit 62",
+        "Can I see a photo of exhibit number 203?",
+        "Exhibit 38, open the photo"
+      ],
+      "no": [
+        "Take a picture of exhibit 14",
+        "Save the photo of museum exhibit 62",
+        "Play the commentary for exhibit 203",
+        "Show me a video of exhibit 38"
+      ]
+    },
+    "scoreboard_home": {
+      "yes": [
+        "Set the home score to 8",
+        "Put 23 on the board for the home team",
+        "The home side should have 14 points on the scoreboard",
+        "Change the hosts' score to 51"
+      ],
+      "no": [
+        "Set the visitors' score to 8",
+        "Add 3 points to the home score",
+        "How many points do the hosts have now?",
+        "Mark 2 fouls for the home team"
+      ]
+    },
+    "scoreboard_away": {
+      "yes": [
+        "Put the away team at 17 points",
+        "Change the visitors' score to 6",
+        "The away score should read 34",
+        "Set the scoreboard to 11 for the visiting team"
+      ],
+      "no": [
+        "Put the home team at 17 points",
+        "Take 6 points off the visitors' score",
+        "What was the away score at halftime?",
+        "Give the visiting team 1 timeout"
+      ]
+    },
+    "log_reading_pages": {
+      "yes": [
+        "Log 28 pages read from Dune",
+        "I read 16 pages of Little Women, add that to my reading journal",
+        "For Treasure Island record 43 pages this session",
+        "Put me down for 7 pages of Matilda"
+      ],
+      "no": [
+        "Log 28 minutes of reading Dune",
+        "Bookmark page 16 of Little Women",
+        "How many pages of Treasure Island have I logged?",
+        "Set a daily reading goal of 7 pages for Matilda"
+      ]
+    },
+    "log_reading_time": {
+      "yes": [
+        "I spent 19 minutes reading Emma, log that",
+        "Record a 40-minute reading session for The Hobbit",
+        "Add 12 minutes of Frankenstein to my reading diary",
+        "For The Secret Garden put down 33 minutes of reading"
+      ],
+      "no": [
+        "Log 19 pages of Emma",
+        "Start a 40-minute reading timer for The Hobbit",
+        "How many minutes have I spent reading Frankenstein?",
+        "Remind me to read The Secret Garden in 33 minutes"
+      ]
+    },
+    "pizza_extra_cheese": {
+      "yes": [
+        "Add extra cheese to the Margherita pizza",
+        "Take the extra cheese off the Hawaiian pizza",
+        "Make it double cheese on the Pepperoni pizza",
+        "Go back to regular cheese on the Garden Veggie pizza"
+      ],
+      "no": [
+        "Add cheese sauce to the Margherita pizza",
+        "Swap the cheese on the Hawaiian pizza for cheddar",
+        "Give the Pepperoni pizza a cheese-stuffed crust",
+        "Take the hot sauce off the Garden Veggie pizza"
+      ]
+    },
+    "pizza_hot_sauce": {
+      "yes": [
+        "Put hot sauce on the Meat Lovers pizza",
+        "Drop the hot sauce from the BBQ Chicken pizza",
+        "Give the Supreme pizza a drizzle of spicy sauce",
+        "Remove the spicy sauce from the Four Cheese pizza"
+      ],
+      "no": [
+        "Put hot peppers on the Meat Lovers pizza",
+        "Take the tomato sauce off the BBQ Chicken pizza",
+        "Give the Supreme pizza extra cheese",
+        "How much is hot sauce on the Four Cheese pizza?"
+      ]
+    }
+  }
+}

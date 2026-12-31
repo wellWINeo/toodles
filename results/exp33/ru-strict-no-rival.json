@@ -1,0 +1,2859 @@
+{
+  "input_hash": "82298b9877e6fc236eb5a0ab0093292d32c0ef94f160715556fc4f12f15cff29",
+  "summary": {
+    "n": 128,
+    "calls": 128,
+    "negatives": 0,
+    "hits": 33,
+    "selected": 34,
+    "strict": 33,
+    "correct": 33,
+    "neg_attempt": 0,
+    "neg_false": 0,
+    "neg_reject": 0,
+    "neg_foreign": 0,
+    "neg_incomplete": 0,
+    "foreign": 0,
+    "invalid": 0,
+    "multiple": 0,
+    "incomplete": 1,
+    "query_ms": [
+      5.627,
+      10.567
+    ],
+    "bind_ms": [
+      2.346,
+      2.654
+    ],
+    "groups": {
+      "call": {
+        "n": 128,
+        "calls": 128,
+        "negatives": 0,
+        "hits": 33,
+        "selected": 34,
+        "strict": 33,
+        "correct": 33,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 0,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 1
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "enable_airplane_mode-00-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "enable_airplane_mode",
+        "arguments": {}
+      },
+      "ms": 9.0746,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "enable_airplane_mode-04-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.7916,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "enable_airplane_mode-01-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.9332,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "enable_airplane_mode-05-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.8615,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "enable_airplane_mode-02-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "enable_airplane_mode",
+        "arguments": {}
+      },
+      "ms": 10.5377,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "enable_airplane_mode-06-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "enable_airplane_mode",
+        "arguments": {}
+      },
+      "ms": 10.101,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "enable_airplane_mode-03-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "enable_airplane_mode",
+        "arguments": {}
+      },
+      "ms": 10.5043,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "enable_airplane_mode-07-call",
+      "target": "enable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3125,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-00-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "disable_airplane_mode",
+        "arguments": {}
+      },
+      "ms": 10.0054,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-04-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.106,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-01-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.0426,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-05-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.4316,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-02-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "disable_airplane_mode",
+        "arguments": {}
+      },
+      "ms": 8.8953,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-06-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.79,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-03-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3386,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "disable_airplane_mode-07-call",
+      "target": "disable_airplane_mode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "disable_airplane_mode",
+        "arguments": {}
+      },
+      "ms": 8.4458,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "merge_cells-00-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "merge_cells",
+        "arguments": {}
+      },
+      "ms": 9.5857,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "merge_cells-04-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3792,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "merge_cells-01-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.9795,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "merge_cells-05-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.7224,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "merge_cells-02-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4038,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "merge_cells-06-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.9222,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "merge_cells-03-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.0842,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "merge_cells-07-call",
+      "target": "merge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.2246,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-00-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "unmerge_cells",
+        "arguments": {}
+      },
+      "ms": 9.0748,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-04-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.4022,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-01-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.3247,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-05-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.7732,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-02-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.8798,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-06-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.0053,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-03-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.5024,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "unmerge_cells-07-call",
+      "target": "unmerge_cells",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3825,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-00-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.7012,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-04-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.7435,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-01-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.9718,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-05-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3463,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-02-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.9014,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-06-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4328,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-03-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.8476,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_hardness-07-call",
+      "target": "mineral_hardness",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "mineral_hardness",
+        "arguments": {
+          "mineral": "апатита"
+        }
+      },
+      "ms": 11.0178,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-00-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "mineral_colors",
+        "arguments": {
+          "mineral": "флюорит"
+        }
+      },
+      "ms": 9.7466,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-04-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.9947,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-01-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.6052,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-05-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "mineral_colors",
+        "arguments": {
+          "mineral": "корунд"
+        }
+      },
+      "ms": 9.609,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-02-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.4344,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-06-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.0093,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-03-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.466,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mineral_colors-07-call",
+      "target": "mineral_colors",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.8302,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-00-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.1475,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-04-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.6312,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-01-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4649,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-05-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3338,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-02-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3515,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-06-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.8193,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-03-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.1164,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_subject-07-call",
+      "target": "courses_by_subject",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.0854,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-00-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "courses_by_language",
+        "arguments": {
+          "language": "испанском"
+        }
+      },
+      "ms": 11.1311,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-04-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.2535,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-01-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.6232,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-05-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.1571,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-02-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4426,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-06-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.772,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-03-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.6021,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "courses_by_language-07-call",
+      "target": "courses_by_language",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.6748,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-00-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "add_breakpoint",
+        "arguments": {
+          "line": 42
+        }
+      },
+      "ms": 10.2079,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-04-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "add_breakpoint",
+        "arguments": {
+          "line": 26
+        }
+      },
+      "ms": 10.0515,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-01-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4433,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-05-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.0032,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-02-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "add_breakpoint",
+        "arguments": {
+          "line": 73
+        }
+      },
+      "ms": 10.2199,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-06-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.476,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-03-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.1618,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "add_breakpoint-07-call",
+      "target": "add_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "add_breakpoint",
+        "arguments": {
+          "line": 35
+        }
+      },
+      "ms": 10.5834,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-00-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "remove_breakpoint",
+        "arguments": {
+          "line": 81
+        }
+      },
+      "ms": 9.7532,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-04-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "remove_breakpoint",
+        "arguments": {
+          "line": 28
+        }
+      },
+      "ms": 12.583,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-01-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.836,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-05-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.8326,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-02-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "remove_breakpoint",
+        "arguments": {
+          "line": 94
+        }
+      },
+      "ms": 10.3049,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-06-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "remove_breakpoint",
+        "arguments": {
+          "line": 53
+        }
+      },
+      "ms": 9.6384,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-03-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4252,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "remove_breakpoint-07-call",
+      "target": "remove_breakpoint",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.5981,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-00-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_rows",
+        "arguments": {
+          "rows": 12
+        }
+      },
+      "ms": 11.5528,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-04-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_rows",
+        "arguments": {
+          "rows": 20
+        }
+      },
+      "ms": 8.0062,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-01-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_rows",
+        "arguments": {
+          "rows": 8
+        }
+      },
+      "ms": 9.7655,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-05-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_rows",
+        "arguments": {
+          "rows": 9
+        }
+      },
+      "ms": 10.3883,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-02-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_rows",
+        "arguments": {
+          "rows": 15
+        }
+      },
+      "ms": 10.2285,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-06-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_rows",
+        "arguments": {
+          "rows": 14
+        }
+      },
+      "ms": 12.1639,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-03-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_rows",
+        "arguments": {
+          "rows": 6
+        }
+      },
+      "ms": 9.8499,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_rows-07-call",
+      "target": "seating_plan_rows",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.5126,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-00-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_seats",
+        "arguments": {
+          "seats": 18
+        }
+      },
+      "ms": 8.9341,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-04-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.0942,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-01-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4788,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-05-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.0845,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-02-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.2024,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-06-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_seats",
+        "arguments": {
+          "seats": 22
+        }
+      },
+      "ms": 9.0394,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-03-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.8548,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "seating_plan_seats-07-call",
+      "target": "seating_plan_seats",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "seating_plan_seats",
+        "arguments": {
+          "seats": 30
+        }
+      },
+      "ms": 9.205,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-00-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "order_bouquet_delivery",
+        "arguments": {
+          "flower": "роз",
+          "count": 11
+        }
+      },
+      "ms": 10.1978,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-04-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.39,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-01-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.217,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-05-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.5484,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-02-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.1442,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-06-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.7881,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-03-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.8035,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_delivery-07-call",
+      "target": "order_bouquet_delivery",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.51,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-00-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.9419,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-04-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.7255,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-01-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.8162,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-05-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "order_bouquet_pickup",
+        "arguments": {
+          "count": 5
+        }
+      },
+      "ms": 10.7186,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-02-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.8822,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-06-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.1629,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-03-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "order_bouquet_pickup",
+        "arguments": {
+          "flower": "ирисов",
+          "count": 11
+        }
+      },
+      "ms": 9.7657,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "order_bouquet_pickup-07-call",
+      "target": "order_bouquet_pickup",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.2996,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-00-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.2504,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-04-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.8522,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-01-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.3584,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-05-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.0412,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-02-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4651,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-06-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.5303,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-03-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4356,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_homepage_section-07-call",
+      "target": "news_homepage_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4405,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-00-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.9138,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-04-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.7827,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-01-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 6.1221,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-05-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.4608,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-02-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.1004,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-06-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.368,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-03-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 5.8754,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "news_digest_section-07-call",
+      "target": "news_digest_section",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.8509,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    }
+  ]
+}

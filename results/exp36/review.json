@@ -1,0 +1,582 @@
+{
+  "en": {
+    "n": 512,
+    "catalogs": {
+      "32": {
+        "original": 50,
+        "drop_rival": 21,
+        "drop_other": 50,
+        "swap_other": 50,
+        "swap_rival": 24
+      },
+      "33": {
+        "original": 49,
+        "drop_rival": 37,
+        "drop_other": 49,
+        "swap_other": 49,
+        "swap_rival": 40
+      },
+      "34": {
+        "original": 59,
+        "drop_rival": 27,
+        "drop_other": 59,
+        "swap_other": 59,
+        "swap_rival": 27
+      },
+      "35": {
+        "original": 67,
+        "drop_rival": 30,
+        "drop_other": 67,
+        "swap_other": 67,
+        "swap_rival": 30
+      }
+    },
+    "original_breakdown": {
+      "valid_proposals": 323,
+      "wrong_valid_on_positive": 44,
+      "negative_groups": {
+        "near": 256,
+        "cancel": 64,
+        "missing": 512,
+        "negated": 64
+      },
+      "false_by_group": {
+        "near": 37,
+        "missing": 15,
+        "cancel": 2
+      }
+    },
+    "pharmacy": {
+      "original": {
+        "prediction": {
+          "status": "call",
+          "tool": "pharmacy_street_address",
+          "arguments": {
+            "pharmacy": "arnica"
+          }
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": 1.4730313557011594,
+          "independent": 0.6697513077901012
+        },
+        "threshold": 1.3285061618892082
+      },
+      "drop_rival": {
+        "prediction": {
+          "status": "no_call"
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": -0.5165879757571202,
+          "independent": 0.6697513077901012
+        },
+        "threshold": 1.3285061618892082
+      },
+      "drop_other": {
+        "prediction": {
+          "status": "call",
+          "tool": "pharmacy_street_address",
+          "arguments": {
+            "pharmacy": "arnica"
+          }
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": 1.4730313557011594,
+          "independent": 0.6697513077901012
+        },
+        "threshold": 1.3285061618892082
+      },
+      "swap_other": {
+        "prediction": {
+          "status": "call",
+          "tool": "pharmacy_street_address",
+          "arguments": {
+            "pharmacy": "arnica"
+          }
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": 1.4730313557011594,
+          "independent": 0.6697513077901012
+        },
+        "threshold": 1.3285061618892082
+      },
+      "swap_rival": {
+        "prediction": {
+          "status": "no_call"
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": -0.5165879757571202,
+          "independent": 0.6697513077901012
+        },
+        "threshold": 1.3285061618892082
+      }
+    },
+    "experiment2": {
+      "n_per_seed": 228,
+      "seeds": [
+        71,
+        72
+      ],
+      "base_final": [
+        198,
+        170
+      ],
+      "base": [
+        0,
+        0
+      ]
+    },
+    "totals": {
+      "original": {
+        "hits": 225,
+        "no_call": 232
+      },
+      "drop_rival": {
+        "hits": 115,
+        "no_call": 393
+      },
+      "drop_other": {
+        "hits": 225,
+        "no_call": 232
+      },
+      "swap_other": {
+        "hits": 225,
+        "no_call": 232
+      },
+      "swap_rival": {
+        "hits": 121,
+        "no_call": 387
+      }
+    },
+    "paired": {
+      "original->drop_rival": {
+        "delta_pp": -21.484,
+        "ci_pp": [
+          -27.734,
+          -14.844
+        ],
+        "losses": 121,
+        "lost_to_no_call": 121,
+        "gains": 11,
+        "families_worse": 28
+      },
+      "drop_other->drop_rival": {
+        "delta_pp": -21.484,
+        "ci_pp": [
+          -27.734,
+          -14.844
+        ],
+        "losses": 121,
+        "lost_to_no_call": 121,
+        "gains": 11,
+        "families_worse": 28
+      },
+      "swap_other->swap_rival": {
+        "delta_pp": -20.312,
+        "ci_pp": [
+          -26.953,
+          -13.281
+        ],
+        "losses": 116,
+        "lost_to_no_call": 116,
+        "gains": 12,
+        "families_worse": 27
+      },
+      "original->swap_rival": {
+        "delta_pp": -20.312,
+        "ci_pp": [
+          -26.953,
+          -13.281
+        ],
+        "losses": 116,
+        "lost_to_no_call": 116,
+        "gains": 12,
+        "families_worse": 27
+      }
+    },
+    "hashes": {
+      "32": {
+        "original": [
+          "2e4a7899f445d3daebfa5721bdde354d34c9fbc2665c29e6be9e008cc6e47d80",
+          "00a45aa88bba3dcc0ef3b0bb3248975bd64722b88bc785cd6fef8574de54b048"
+        ],
+        "drop_rival": [
+          "75c3ae2693c646fdabfb96a3e80be4a340a64f9307a80d59de604e797403b087",
+          "9c4e42d3547564c7c8fd880a41edd0adcfcd395988ab3b8ae8157faa7c927c32"
+        ],
+        "drop_other": [
+          "e9591ce5ea4e8709b9989e838c4e160ae3a447d1fc31122d3e083b0d53450bb9",
+          "00a45aa88bba3dcc0ef3b0bb3248975bd64722b88bc785cd6fef8574de54b048"
+        ],
+        "swap_other": [
+          "2b8a2713d53327574d7a44d9aac40b3d07fb70ce57407d4fd40267bf7d066329",
+          "00a45aa88bba3dcc0ef3b0bb3248975bd64722b88bc785cd6fef8574de54b048"
+        ],
+        "swap_rival": [
+          "e4c04b03f9f59590f29201572e79ed356c988fd4b60636a61c6af760746ea654",
+          "c4af567ade516bd258d7e46ab098a9c945b82da37ea08c4b64684878107a6a65"
+        ]
+      },
+      "33": {
+        "original": [
+          "6b19a0ab7c3a0a452ac16df6d7b6d729c5940ca984c3833a7c95b83dfd7c50f7",
+          "9057157d5e507a3d195255bd393da4e270a9503be0df94f31d5dabbda4eb539b"
+        ],
+        "drop_rival": [
+          "1de1dc31cc5f8d8fa90e118eefab5ca399cf54bdf79094279232809f267d03cc",
+          "fdd7115f4ffeb9c292f326d2b03132ea93be0936e72f24d97c39597838bbf5db"
+        ],
+        "drop_other": [
+          "8d89528d7fe7153c88642db1077bd45d6ef504a7f9c547d435f9637af15cf6f5",
+          "9057157d5e507a3d195255bd393da4e270a9503be0df94f31d5dabbda4eb539b"
+        ],
+        "swap_other": [
+          "dfbc54d3022ef4de007e696a904898e930e578e7d13143075b0aca5763824ab9",
+          "9057157d5e507a3d195255bd393da4e270a9503be0df94f31d5dabbda4eb539b"
+        ],
+        "swap_rival": [
+          "93ba4490931485b51f068836a084b0311becd5a449ee5292b58c9fb5e590596e",
+          "9cfe48a462036d239ce567f8ae78ecdc3ef247b221d7cf1004abdbbe9608f277"
+        ]
+      },
+      "34": {
+        "original": [
+          "eb9dc1f10ab6e70ab7beb580f7b304b11a0bec216a4276e8a11e7916671f2171",
+          "4fbceaf70a3ccbede20bd24e869405bf22fa7306d6f2460c63e5d30eca7652fb"
+        ],
+        "drop_rival": [
+          "252eb6259cae75f769fc51fcaaf1c4b85136f838fe105b4a3029bc4f4f2ee2f2",
+          "3b9c6a2e175188d67e45f4f1af8a4bfb96c1a1a8ccb3022c8db18280eb756a48"
+        ],
+        "drop_other": [
+          "3d0422674a868536d61586816e45f62a04a200c1b3858ac7f4d773a3ddb16be2",
+          "4fbceaf70a3ccbede20bd24e869405bf22fa7306d6f2460c63e5d30eca7652fb"
+        ],
+        "swap_other": [
+          "1bf57201312cb3bb416644683690e9706d1c1d792d4877284961d28d4eabc664",
+          "4fbceaf70a3ccbede20bd24e869405bf22fa7306d6f2460c63e5d30eca7652fb"
+        ],
+        "swap_rival": [
+          "8133fef45455b9f0e704d9ddc6e318e50cd6f49dfe9044e17f9e8df772a9b2db",
+          "cced6dc3771a301a736023c57095ba9e0b4fa44bb011febf572a2519b69d8bd0"
+        ]
+      },
+      "35": {
+        "original": [
+          "b33ce3dedb3e401b1e3f6799a2d59a43861d8131ae0814ee3e389387310c5e93",
+          "7a340bdadd246b6f608f05713eb6a16bd5401b5ff48ec7ac1a8402ca06826a1a"
+        ],
+        "drop_rival": [
+          "489a180c71a53e698114654133d4ea4cacf84d8c2e0e4c7890f18f1cfaebe940",
+          "a8207359b085a31c6e211da44c9d7584efc8e94f81eeb38dd997f62b89d8c58b"
+        ],
+        "drop_other": [
+          "533585aade24c5a434e1e0295c33c2dafc77badbdfaf94c9767d680265a1bd66",
+          "7a340bdadd246b6f608f05713eb6a16bd5401b5ff48ec7ac1a8402ca06826a1a"
+        ],
+        "swap_other": [
+          "b4930c60bcba29d240e358c37f25802561b5fe13826cff2c35011c506e075512",
+          "7a340bdadd246b6f608f05713eb6a16bd5401b5ff48ec7ac1a8402ca06826a1a"
+        ],
+        "swap_rival": [
+          "050026cc62e58deac3060d2c0ad6c6e8c9b71ef2478e548b402ce683991e694b",
+          "a8207359b085a31c6e211da44c9d7584efc8e94f81eeb38dd997f62b89d8c58b"
+        ]
+      }
+    }
+  },
+  "ru": {
+    "n": 512,
+    "catalogs": {
+      "32": {
+        "original": 59,
+        "drop_rival": 12,
+        "drop_other": 59,
+        "swap_other": 59,
+        "swap_rival": 13
+      },
+      "33": {
+        "original": 69,
+        "drop_rival": 33,
+        "drop_other": 69,
+        "swap_other": 69,
+        "swap_rival": 34
+      },
+      "34": {
+        "original": 67,
+        "drop_rival": 23,
+        "drop_other": 67,
+        "swap_other": 67,
+        "swap_rival": 23
+      },
+      "35": {
+        "original": 71,
+        "drop_rival": 15,
+        "drop_other": 71,
+        "swap_other": 71,
+        "swap_rival": 14
+      }
+    },
+    "original_breakdown": {
+      "valid_proposals": 364,
+      "wrong_valid_on_positive": 42,
+      "negative_groups": {
+        "near": 256,
+        "cancel": 64,
+        "missing": 512,
+        "negated": 64
+      },
+      "false_by_group": {
+        "near": 41,
+        "missing": 14,
+        "cancel": 1
+      }
+    },
+    "pharmacy": {
+      "original": {
+        "prediction": {
+          "status": "call",
+          "tool": "pharmacy_street_address",
+          "arguments": {
+            "pharmacy": "арника"
+          }
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": 2.1483643054165524,
+          "independent": 0.891534005996752
+        },
+        "threshold": 0.7064282380691818
+      },
+      "drop_rival": {
+        "prediction": {
+          "status": "no_call"
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": -0.7465097875169777,
+          "independent": 0.891534005996752
+        },
+        "threshold": 0.7064282380691818
+      },
+      "drop_other": {
+        "prediction": {
+          "status": "call",
+          "tool": "pharmacy_street_address",
+          "arguments": {
+            "pharmacy": "арника"
+          }
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": 2.1483643054165524,
+          "independent": 0.891534005996752
+        },
+        "threshold": 0.7064282380691818
+      },
+      "swap_other": {
+        "prediction": {
+          "status": "call",
+          "tool": "pharmacy_street_address",
+          "arguments": {
+            "pharmacy": "арника"
+          }
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": 2.1483643054165524,
+          "independent": 0.891534005996752
+        },
+        "threshold": 0.7064282380691818
+      },
+      "swap_rival": {
+        "prediction": {
+          "status": "no_call"
+        },
+        "first": {
+          "name": "pharmacy_street_address",
+          "score": -0.7465097875169777,
+          "independent": 0.891534005996752
+        },
+        "threshold": 0.7064282380691818
+      }
+    },
+    "experiment2": {
+      "n_per_seed": 228,
+      "seeds": [
+        71,
+        72
+      ],
+      "base_final": [
+        207,
+        185
+      ],
+      "base": [
+        1,
+        2
+      ]
+    },
+    "totals": {
+      "original": {
+        "hits": 266,
+        "no_call": 191
+      },
+      "drop_rival": {
+        "hits": 83,
+        "no_call": 425
+      },
+      "drop_other": {
+        "hits": 266,
+        "no_call": 190
+      },
+      "swap_other": {
+        "hits": 266,
+        "no_call": 191
+      },
+      "swap_rival": {
+        "hits": 84,
+        "no_call": 424
+      }
+    },
+    "paired": {
+      "original->drop_rival": {
+        "delta_pp": -35.742,
+        "ci_pp": [
+          -43.359,
+          -28.516
+        ],
+        "losses": 184,
+        "lost_to_no_call": 184,
+        "gains": 1,
+        "families_worse": 31
+      },
+      "drop_other->drop_rival": {
+        "delta_pp": -35.742,
+        "ci_pp": [
+          -43.359,
+          -28.516
+        ],
+        "losses": 184,
+        "lost_to_no_call": 184,
+        "gains": 1,
+        "families_worse": 31
+      },
+      "swap_other->swap_rival": {
+        "delta_pp": -35.547,
+        "ci_pp": [
+          -43.164,
+          -28.32
+        ],
+        "losses": 183,
+        "lost_to_no_call": 183,
+        "gains": 1,
+        "families_worse": 31
+      },
+      "original->swap_rival": {
+        "delta_pp": -35.547,
+        "ci_pp": [
+          -43.164,
+          -28.32
+        ],
+        "losses": 183,
+        "lost_to_no_call": 183,
+        "gains": 1,
+        "families_worse": 31
+      }
+    },
+    "hashes": {
+      "32": {
+        "original": [
+          "104dd2e77184ec728afa15c7d373ebd8014fa428bddfcbed37a8462955e83d87",
+          "e7accdb0fb53181db3da7c3147865be3419f28882baf0b873e4d955cf40f8b83"
+        ],
+        "drop_rival": [
+          "3c2d9d03c9628b639555bb972c529a477c4b4330acdcf3c92c61b85530609cda",
+          "6bc793c23d91b15cf888d056d27fa818e103e5ecac91357a43a79d781bf9c04e"
+        ],
+        "drop_other": [
+          "d8f9adf4671d39379fb148db0feb1b14d6d31320865d2d42151f6c4cca4df32c",
+          "e7accdb0fb53181db3da7c3147865be3419f28882baf0b873e4d955cf40f8b83"
+        ],
+        "swap_other": [
+          "d4cdf9ea3117ec3ecf1cc921d2e6fdebaed4a93bb07f04ef8b892fb7f1dbe5c3",
+          "e7accdb0fb53181db3da7c3147865be3419f28882baf0b873e4d955cf40f8b83"
+        ],
+        "swap_rival": [
+          "10f969d9946f66e3dccf5bf1db96517aad4ac49594b18dd5ce6c228b77c69f1d",
+          "ad70c8fa083a437b9077f8193d336c166a59f9d2d533e4b5e94bfe73c8a81375"
+        ]
+      },
+      "33": {
+        "original": [
+          "38d74bd5eec3a3143bbe3bf897c0c8902b4c18fa0229a00e30e7a2355887389a",
+          "516ef6788a3cca67b3e68b36b971e608952e19c22a216deea05702d01e3fb07f"
+        ],
+        "drop_rival": [
+          "82298b9877e6fc236eb5a0ab0093292d32c0ef94f160715556fc4f12f15cff29",
+          "5ada76b1ee0c80663e9726b9b88c38c167d9a996db0650dda36e0de3d1ec0335"
+        ],
+        "drop_other": [
+          "6c7be070ae26c36c7a4cb93dd2d32db105637da20d2660523a6796ae7c323519",
+          "516ef6788a3cca67b3e68b36b971e608952e19c22a216deea05702d01e3fb07f"
+        ],
+        "swap_other": [
+          "c5607d94df1aa5047cce50d7704695e5bb702814e737eddf1fa57d1c972d6d5b",
+          "516ef6788a3cca67b3e68b36b971e608952e19c22a216deea05702d01e3fb07f"
+        ],
+        "swap_rival": [
+          "8fb979537b6504ada27cbafd332d5c167d956d9031adf2410b1dc3e5f9515dc8",
+          "4d5bbae0e53dfc4e1016df8a5b3878c10819081600ad7159a25f75a834ef7ca8"
+        ]
+      },
+      "34": {
+        "original": [
+          "ed1482eaddb2928851a60e2e1195210ab497fae0ef8f5eaa2bdb16ef4b697030",
+          "05ec524b8b866c242b79e48a47940451060cec74bcee7e7a8be1f5918b6cd605"
+        ],
+        "drop_rival": [
+          "fb9e151bb3f2003a6820847091e8e31f7293e207c869a07544af16d1f7a6dcc6",
+          "2a3f20a89dc6d3c8affaf003681819a21f58716f6e22d05d5b0d06a96242fe05"
+        ],
+        "drop_other": [
+          "9f592c567a1d113375bb731e7eae10eb4ab46df15351cf562d0ff1ff20188b23",
+          "5c28eeb43b722253b06447570791d588423a36e329fa90c814360e320e5f0c18"
+        ],
+        "swap_other": [
+          "8673f5eb63c461207dec7457e254b71fe6fdd262a921087f8c85ac241dd82ee9",
+          "05ec524b8b866c242b79e48a47940451060cec74bcee7e7a8be1f5918b6cd605"
+        ],
+        "swap_rival": [
+          "0170486b685a0d134206a850e2e2f58a006a13205af5cc4f8a6e380c2d020c6a",
+          "2a3f20a89dc6d3c8affaf003681819a21f58716f6e22d05d5b0d06a96242fe05"
+        ]
+      },
+      "35": {
+        "original": [
+          "a36458e42829ee54edc161576290bd6863e62ac71b874dbdc2fc5139509c52d0",
+          "6696e5fda013eb9351de04979174234dfa5dec2b7132866b25185e9522244a7d"
+        ],
+        "drop_rival": [
+          "5c75b080a5e097d4cfd864233b837139faa93ffa315efb40c082ec97fb4424a4",
+          "065f854d393808dc366b27b1b4d29fd457aa3213088836a6396792ce4c88ee4d"
+        ],
+        "drop_other": [
+          "22e351cb68bd44067aa78dc5574e9860fcbdccbc8ee383ab813946e1e6108c40",
+          "6696e5fda013eb9351de04979174234dfa5dec2b7132866b25185e9522244a7d"
+        ],
+        "swap_other": [
+          "77158dc262648f508151eac49b808cf86a7823a6315cf9769d2db50d513d7f9a",
+          "6696e5fda013eb9351de04979174234dfa5dec2b7132866b25185e9522244a7d"
+        ],
+        "swap_rival": [
+          "01262aaec67e577cd55d3b29cee7f6df58139e1e7bf8935b0962814b87770191",
+          "02cf9d54f3e802dfbe846337bc9666abb20dc5d230acb7234698e6fc80e94f40"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+-r requirements.txt
+tokenizers==0.23.1
+huggingface-hub==1.33.0
+aiohttp==3.13.3

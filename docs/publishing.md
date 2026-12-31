@@ -1,0 +1,56 @@
+# Publishing Toodles Compact 32
+
+Run these commands from the repository root with Python 3.12. Use the same checkout for both uploads so the site can link to the new model.
+
+## Hugging Face
+
+[hub/publish.py](../hub/publish.py) verifies the canonical ZIP, each of the 14 model files and their SHA-256 digests. The default command writes `dist/toodles-hub.zip` locally. Its root contains the [model card](../hub/README.md), `compact32.zip`, `results/models/`, notices and checksums. For a dashboard upload, extract the outer ZIP and upload the contents, keeping the inner model ZIP intact.
+
+```sh
+python3.12 hub/publish.py
+```
+
+To [publish using the Hub API](https://huggingface.co/docs/huggingface_hub/guides/upload), sign in with a token that permits creating and writing repositories. Enter it only at the CLI prompt. The command creates a new public model under the authenticated personal account. It stops if the repository already exists.
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install huggingface-hub==1.33.0
+.venv/bin/hf auth login
+.venv/bin/python hub/publish.py --publish
+```
+
+Check the printed model URL. The script records the successful ID in `dist/hub-id.txt`. A subsequent site build updates the link in `site/index.html`. Commit that change to preserve the direct link in clean builds. Before publication the site links to the same card on GitHub.
+
+## Cloudflare Pages
+
+```sh
+python3.12 tools/build_site.py
+python3.12 -m http.server 8795 --directory site --bind 127.0.0.1
+```
+
+Open [the local build](http://127.0.0.1:8795/), test both languages and check the external links. The [browser runtime](../browser/README.md) and [speech assets](../voice/README.md) are included in the output. Each asset stays below the [25 MiB Pages limit](https://developers.cloudflare.com/pages/platform/limits/). Do not upload the repository root.
+
+Choose one deployment method when creating the Pages project. [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/) and [Git integration](https://developers.cloudflare.com/pages/configuration/git-integration/) are separate project types.
+
+* For a dashboard upload, use `dist/toodles-pages.zip`. Its root has `index.html` and `_headers`.
+* For Git integration, connect the repository, select `main`, set the build command to `python3 tools/build_site.py` and output directory to `site`. Use Python 3.12. The build downloads and checks the runtime, speech models and licenses.
+* For a new Direct Upload project via Wrangler, use the commands below. Set a different project name if the suggested one is in use.
+
+```sh
+export npm_config_cache="$PWD/.local/npm"
+npx --yes wrangler@4.177.0 login
+npx --yes wrangler@4.177.0 pages project create toodles --production-branch main
+npx --yes wrangler@4.177.0 pages deploy site --project-name toodles --branch main
+```
+
+Check the production URL returned by Pages. A successful response for the landing page alone does not establish that the speech or model workers loaded. Test a timer, a cancellation, a changed schema and a microphone recording over HTTPS.
+
+## Optional browser check
+
+Install the [Chromium test tools](../browser/README.md#chromium-checks). With the local site running, the following command checks the interface, the content security policy, locale changes, refusal, replay and custom schemas. It blocks requests to other origins.
+
+```sh
+NODE_PATH=.local/browser-tests/node_modules node browser/site-smoke.cjs http://127.0.0.1:8795/
+```
+
+Pass a second argument pointing to an English WAV saying “light up the lights in the kitchen” with a few seconds of silence to exercise the microphone path with simulated input.

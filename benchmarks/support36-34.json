@@ -1,0 +1,454 @@
+{
+  "ru": {
+    "light_fireplace": {
+      "yes": [
+        "Разожги газовый камин",
+        "Включи, пожалуйста, камин",
+        "Зажги огонь в камине",
+        "Можно зажечь камин на газу?"
+      ],
+      "no": [
+        "Прибавь огонь в камине",
+        "Включи подсветку камина",
+        "Зажги газовую горелку на плите",
+        "Выключи газовый камин"
+      ]
+    },
+    "extinguish_fireplace": {
+      "yes": [
+        "Потуши камин",
+        "Выключи, пожалуйста, газовый камин",
+        "Погаси пламя в камине",
+        "Камин можно уже гасить"
+      ],
+      "no": [
+        "Убавь пламя в камине",
+        "Выключи вентилятор камина",
+        "Погаси огонь под чайником",
+        "Снова разожги камин"
+      ]
+    },
+    "check_selection_spelling": {
+      "yes": [
+        "Проверь орфографию в выделенном фрагменте",
+        "Я выделил текст, поищи там опечатки",
+        "Всё ли правильно написано в выделенных словах?",
+        "Проверь, как пишутся выделенные слова"
+      ],
+      "no": [
+        "Исправь опечатки в выделенном тексте",
+        "Проверь орфографию во всём документе",
+        "Поищи повторы в выделенном отрывке",
+        "Я выделила абзац, проверь там запятые"
+      ]
+    },
+    "check_selection_punctuation": {
+      "yes": [
+        "Проверь знаки препинания в выделенном тексте",
+        "В выделенном абзаце все запятые на месте?",
+        "Посмотри пунктуацию в том, что я выделил",
+        "Поищи пропущенные запятые в выделенном отрывке"
+      ],
+      "no": [
+        "Расставь запятые в выделенном отрывке",
+        "Проверь пунктуацию во всей статье",
+        "Посчитай знаки препинания в выделенном абзаце",
+        "Глянь, есть ли орфографические ошибки в выделении"
+      ]
+    },
+    "pharmacy_street_address": {
+      "yes": [
+        "Где находится аптека «Ромашка»?",
+        "Назови адрес аптеки «Пульс»",
+        "Аптека «Маяк» на какой улице и в каком доме?",
+        "Найди мне адрес аптеки «Доброе утро»"
+      ],
+      "no": [
+        "Проложи маршрут до аптеки «Липа»",
+        "Какая аптека находится на Садовой, 6?",
+        "Какой адрес сайта у аптеки «Вита»?",
+        "Подскажи телефон аптеки «Мята»"
+      ]
+    },
+    "pharmacy_phone_number": {
+      "yes": [
+        "Какой номер телефона у аптеки «Заря»?",
+        "Дай телефон аптеки «Клевер»",
+        "Аптека «Первая помощь» — как туда дозвониться?",
+        "Найди, пожалуйста, номер аптеки «Исток»"
+      ],
+      "no": [
+        "Позвони в аптеку «Лотос»",
+        "Сохрани телефон аптеки «Плюс» в контактах",
+        "Во сколько можно позвонить в аптеку «Сосна»?",
+        "Подскажи номер дома, где аптека «Луна»"
+      ]
+    },
+    "mark_student_present": {
+      "yes": [
+        "Маша на уроке, отметь в журнале",
+        "Запиши в журнал, что Антон сейчас на занятии",
+        "Отметь в журнале, что Лена присутствует на уроке",
+        "Дима пришёл на урок, отметь его"
+      ],
+      "no": [
+        "Маша на уроке отмечена как присутствующая?",
+        "Запиши, что Антон опоздал на урок",
+        "Отметь, что Лена была на прошлом уроке",
+        "Дима пропускает урок, поставь ему пропуск"
+      ]
+    },
+    "mark_student_absent": {
+      "yes": [
+        "Ира пропускает урок, отметь в журнале",
+        "Отметь, что Никита отсутствует",
+        "Саша сегодня дома, поставь пропуск за этот урок",
+        "Запиши в журнал, что Полина пропускает этот урок"
+      ],
+      "no": [
+        "Сколько уроков пропустила Ира?",
+        "Запиши причину пропуска, Никита заболел",
+        "Поставь Саше пропуск за вчерашний урок",
+        "Полина уже в классе, отметь, что она здесь"
+      ]
+    },
+    "karaoke_key_up": {
+      "yes": [
+        "Подними тональность в караоке на 2 полутона",
+        "Сделай минусовку на 3 полутона выше",
+        "В караоке повысь тональность на 1 полутон",
+        "Подними фонограмму в караоке на 4 полутона"
+      ],
+      "no": [
+        "Сделай минусовку громче на 3 децибела",
+        "Подними мой голос в микрофоне на 2 полутона",
+        "Ускорь фонограмму в караоке на 4 процента",
+        "Опусти тональность минусовки на 1 полутон"
+      ]
+    },
+    "karaoke_key_down": {
+      "yes": [
+        "Опусти минусовку на 2 полутона",
+        "В караоке на 1 полутон ниже, пожалуйста",
+        "Понизь тональность фонограммы на 5 полутонов",
+        "Транспонируй минусовку на 3 полутона вниз"
+      ],
+      "no": [
+        "Убавь громкость фонограммы на 2 деления",
+        "Понизь голос в микрофоне на 3 полутона",
+        "Замедли минусовку на 5 процентов",
+        "В караоке подними тональность на 4 полутона"
+      ]
+    },
+    "bread_slice_thickness": {
+      "yes": [
+        "Поставь на хлеборезке толщину 8 миллиметров",
+        "Хочу ломтики хлеба по 12 мм толщиной",
+        "Настрой хлеборезку на ломтики в 6 миллиметров",
+        "Пусть каждый кусок хлеба будет толщиной 15 мм"
+      ],
+      "no": [
+        "Увеличь толщину нарезки хлеба на 2 мм",
+        "Какая толщина сейчас стоит на хлеборезке?",
+        "Нарежь сыр ломтиками по 8 миллиметров",
+        "Выставь на хлеборезке 6 ломтиков"
+      ]
+    },
+    "bread_slice_count": {
+      "yes": [
+        "Поставь на хлеборезке 5 ломтиков",
+        "Нарежь мне 8 кусочков хлеба",
+        "Настрой хлеборезку на 12 кусков",
+        "Пусть хлеборезка нарежет 3 ломтика"
+      ],
+      "no": [
+        "Увеличь количество ломтиков хлеба на 2",
+        "Сколько кусков хлеба уже нарезано?",
+        "Положи 4 ломтика хлеба в тостер",
+        "Нарежь хлеб по 10 мм толщиной"
+      ]
+    },
+    "log_dog_weight": {
+      "yes": [
+        "Пёс Барсик весит 9 кг, запиши в карточку",
+        "Моя собака Лада весит 17 килограммов, отметь это",
+        "Запиши новый вес собаки, Рекс, 28 кг",
+        "Боня теперь весит 6 килограммов, обнови данные собаки"
+      ],
+      "no": [
+        "Сколько сейчас весит мой пёс Барсик?",
+        "Запиши целевой вес для собаки Лада, 15 кг",
+        "Рекс съел 1 кг корма, внеси в дневник собаки",
+        "Запиши в карточку, собака Боня, рост в холке 24 см"
+      ]
+    },
+    "log_dog_height": {
+      "yes": [
+        "Мой пёс Бим в холке 42 см, запиши",
+        "Собака Белка, 36 сантиметров в холке, внеси в карточку",
+        "Пёс Джек подрос, запиши 51 см в холке",
+        "Собака Рада выросла до 60 сантиметров в холке, обнови карточку"
+      ],
+      "no": [
+        "Какой рост в холке у моей собаки по кличке Бим?",
+        "Запиши обхват шеи собаки Белка, 28 см",
+        "Укажи в карточке собаки Джек длину спины 54 см",
+        "Собака Рада весит 25 кг, запиши в карточку"
+      ]
+    },
+    "flight_nonstop_filter": {
+      "yes": [
+        "В Сочи покажи только прямые рейсы",
+        "Для рейсов в Париж убери фильтр «Без пересадок»",
+        "Оставь только перелёты без пересадок в Токио",
+        "В Рим подойдут и рейсы с пересадками"
+      ],
+      "no": [
+        "В Сочи оставь только рейсы с одной пересадкой",
+        "Какие авиакомпании летают напрямую в Париж?",
+        "Найди прямой поезд в Рим",
+        "В Токио покажи только билеты с багажом в цене"
+      ]
+    },
+    "flight_baggage_filter": {
+      "yes": [
+        "В Берлин покажи только авиабилеты с багажом в цене",
+        "Для перелёта в Дубай сними фильтр «Багаж включён»",
+        "Оставь рейсы в Осло, где багаж входит в тариф",
+        "В Минск подойдут и авиабилеты без багажа"
+      ],
+      "no": [
+        "Добавь багаж к моему билету в Берлин",
+        "Сколько багажа входит в тариф до Осло?",
+        "Покажи только тарифы без багажа на рейсы в Дубай",
+        "На рейсы в Минск убери фильтр прямых перелётов"
+      ]
+    }
+  },
+  "en": {
+    "light_fireplace": {
+      "yes": [
+        "Light the gas fireplace",
+        "Could you get the fireplace going?",
+        "Turn on the fireplace, please",
+        "Start a fire in the gas fireplace"
+      ],
+      "no": [
+        "Turn up the flame on the fireplace",
+        "Switch on the fireplace fan",
+        "Light the gas stove",
+        "Put out the fire in the fireplace"
+      ]
+    },
+    "extinguish_fireplace": {
+      "yes": [
+        "Turn off the gas fireplace",
+        "Put the fire out in the fireplace",
+        "Shut the fireplace off, please",
+        "Can you extinguish the flames in the gas fireplace?"
+      ],
+      "no": [
+        "Turn the fireplace down a little",
+        "Shut off the fireplace blower",
+        "Put out the fire in the backyard fire pit",
+        "Get the gas fireplace going again"
+      ]
+    },
+    "check_selection_spelling": {
+      "yes": [
+        "Check the spelling in my selection",
+        "Did I misspell anything in the part I highlighted?",
+        "Run spell check on the selected paragraph",
+        "Look for spelling mistakes in the words I selected"
+      ],
+      "no": [
+        "Fix all the misspellings in the highlighted text",
+        "Run spell check on the whole document",
+        "Check the highlighted paragraph for repeated words",
+        "See if any commas are missing in my selection"
+      ]
+    },
+    "check_selection_punctuation": {
+      "yes": [
+        "Check punctuation in the selected passage",
+        "Are the commas in the highlighted sentence in the right places?",
+        "Look for punctuation mistakes in the part I selected",
+        "Did I miss any punctuation in the highlighted text?"
+      ],
+      "no": [
+        "Add the missing commas in my selection",
+        "Check the entire chapter for punctuation errors",
+        "Count the commas in the highlighted paragraph",
+        "Look for spelling errors in the selected text"
+      ]
+    },
+    "pharmacy_street_address": {
+      "yes": [
+        "What's the street address for Willow Pharmacy?",
+        "Where is Green Cross Pharmacy located?",
+        "Give me the address of the drugstore called Oak Hill",
+        "Look up the street address for Harbor Drugs"
+      ],
+      "no": [
+        "Give me directions to Willow Pharmacy",
+        "Which pharmacy is at 14 Park Lane?",
+        "What's the web address for Green Cross Pharmacy?",
+        "Find the phone number for Harbor Drugs"
+      ]
+    },
+    "pharmacy_phone_number": {
+      "yes": [
+        "What's the phone number for Lakeside Pharmacy?",
+        "How can I reach Cedar Drugs by phone?",
+        "Look up the number for a pharmacy called Bluebird",
+        "Give me the telephone number for Maple Street Pharmacy"
+      ],
+      "no": [
+        "Call Lakeside Pharmacy for me",
+        "Save the number for Cedar Drugs to my contacts",
+        "What time does Bluebird Pharmacy take calls?",
+        "What's the building number for Maple Street Pharmacy?"
+      ]
+    },
+    "mark_student_present": {
+      "yes": [
+        "Mark Nora present for this class",
+        "Leo is here, put that on the attendance sheet",
+        "Record that Priya is in class",
+        "Check off Sam as present for this lesson"
+      ],
+      "no": [
+        "Is Nora marked present for this class?",
+        "Mark Leo late for class",
+        "Record that Priya attended yesterday's lesson",
+        "Put Sam down as absent for this class"
+      ]
+    },
+    "mark_student_absent": {
+      "yes": [
+        "Mark Evan absent for this lesson",
+        "Mia is out today, put her down as absent",
+        "Record an absence for Owen in this class",
+        "Zoe is missing from class, update the attendance sheet"
+      ],
+      "no": [
+        "How many classes has Evan missed?",
+        "Excuse Mia's absence today",
+        "Mark Owen absent for the previous class",
+        "Zoe just came in, mark her present"
+      ]
+    },
+    "karaoke_key_up": {
+      "yes": [
+        "Raise the karaoke key by 2 semitones",
+        "Take the backing track up 3 half steps",
+        "Pitch the karaoke track up 1 semitone",
+        "Transpose the instrumental up 4 semitones"
+      ],
+      "no": [
+        "Turn the karaoke track up 2 decibels",
+        "Raise my mic vocals by 3 semitones",
+        "Speed up the backing track by 4 percent",
+        "Take the karaoke key down 1 semitone"
+      ]
+    },
+    "karaoke_key_down": {
+      "yes": [
+        "Drop the karaoke key by 3 semitones",
+        "Take the backing track down 1 half step",
+        "Can you pitch the karaoke music 2 semitones lower?",
+        "Transpose the backing track down 5 semitones"
+      ],
+      "no": [
+        "Turn the backing track down 3 decibels",
+        "Lower the pitch of my mic by 2 semitones",
+        "Slow the karaoke music down by 5 percent",
+        "Move the karaoke track up 1 half step"
+      ]
+    },
+    "bread_slice_thickness": {
+      "yes": [
+        "Set the bread slicer to 9 millimeters",
+        "Make each slice of bread 12 mm thick",
+        "I'd like my bread sliced 7 millimeters thick",
+        "Use a thickness of 15 mm on the bread slicer"
+      ],
+      "no": [
+        "Make the bread slices 2 mm thicker",
+        "What's the thickness setting on the bread slicer?",
+        "Slice the cheese 9 millimeters thick",
+        "Set the bread slicer for 7 slices"
+      ]
+    },
+    "bread_slice_count": {
+      "yes": [
+        "Set the bread slicer for 6 slices",
+        "Cut me 3 slices of bread",
+        "I'd like 10 slices from the loaf",
+        "Make that 8 slices on the bread slicer"
+      ],
+      "no": [
+        "Increase the bread slice count by 2",
+        "How many slices has the bread slicer cut so far?",
+        "Toast 3 slices of bread",
+        "Set the bread slicer to 8 mm thick"
+      ]
+    },
+    "log_dog_weight": {
+      "yes": [
+        "Log my dog Pepper's weight as 14 kilos",
+        "My dog Milo weighs 8 kg now, update his profile",
+        "Record 23 kilograms for my dog Luna's weight",
+        "My dog Scout weighed in at 31 kilos, log that"
+      ],
+      "no": [
+        "How much does my dog Pepper weigh?",
+        "Set a target weight of 9 kg for my dog Milo",
+        "Log 1 kilogram of food for my dog Luna",
+        "Record my dog Scout's shoulder height as 56 cm"
+      ]
+    },
+    "log_dog_height": {
+      "yes": [
+        "Log my dog Oscar's shoulder height as 41 cm",
+        "My dog Ruby is 37 centimeters at the shoulder, record that",
+        "Put 62 cm down for my dog Bear's height at the withers",
+        "Update my dog Daisy's height to 28 centimeters at the shoulder"
+      ],
+      "no": [
+        "How tall is my dog Oscar at the shoulder?",
+        "Record a neck size of 30 cm for my dog Ruby",
+        "Log my dog Bear's back length as 65 centimeters",
+        "Update my dog Daisy's weight to 7 kg"
+      ]
+    },
+    "flight_nonstop_filter": {
+      "yes": [
+        "Show only nonstop flights to Boston",
+        "Remove the nonstop filter for flights to Lisbon",
+        "For Tokyo, stick to flights with no stops",
+        "Include connecting flights to Denver too"
+      ],
+      "no": [
+        "Show only flights to Boston with one stop",
+        "Who flies nonstop to Lisbon?",
+        "Find a nonstop train to Tokyo",
+        "Only show flights to Denver that include a checked bag"
+      ]
+    },
+    "flight_baggage_filter": {
+      "yes": [
+        "Show only flights to Madrid with checked baggage included",
+        "Drop the checked bag filter for flights to Chicago",
+        "Only show fares to Seoul that cover a checked bag",
+        "For Dublin flights, include fares without checked bags too"
+      ],
+      "no": [
+        "Add a checked bag to my Madrid booking",
+        "What's the checked baggage allowance on my flight to Chicago?",
+        "Only show fares to Seoul that exclude checked baggage",
+        "Remove the nonstop filter for flights to Dublin"
+      ]
+    }
+  }
+}

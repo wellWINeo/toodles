@@ -1,0 +1,21 @@
+Offline speech recognition
+
+Vosk small EN-US 0.15 (Copyright 2020 Alpha Cephei Inc) and RU 0.22
+https://alphacephei.com/vosk/models
+The original models, including their README files, are repacked from ZIP
+into split tar.gz files. Acoustic models and graphs are unchanged.
+
+vosk-browser 0.0.8 by Ciaran O'Reilly
+https://github.com/ccoreilly/vosk-browser
+https://www.npmjs.com/package/vosk-browser/v/0.0.8
+Uses Vosk by Alpha Cephei, https://github.com/alphacep/vosk-api
+The worker is extracted from the package with persistent storage, PCM
+debug logging and dynamic functions disabled.
+
+These Vosk distributions use the Apache License, Version 2.0.
+See Apache-2.0.txt in this directory.
+
+The JavaScript bridge adapts Emscripten Embind code under MIT.
+Copyright (c) 2010-2014 Emscripten authors.
+https://github.com/emscripten-core/emscripten/blob/main/LICENSE
+See EMSCRIPTEN-LICENSE.txt for the upstream text.

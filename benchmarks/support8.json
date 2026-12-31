@@ -1,0 +1,294 @@
+{
+  "en": {
+    "undo_edit": {
+      "positive": [
+        "Take back the last change I made to this picture.",
+        "Go back one step in the photo editor.",
+        "Can you undo that edit on my photo?"
+      ],
+      "negative": [
+        "Revert this picture to the original and discard all my edits.",
+        "Undo the last cut in the video editor.",
+        "Bring back the photo edit I just undid."
+      ]
+    },
+    "redo_edit": {
+      "positive": [
+        "Put back the change I just undid on this photo.",
+        "Go forward one step in the picture's edit history.",
+        "I hit undo by mistake, redo that photo edit."
+      ],
+      "negative": [
+        "Reapply every edit I've undone on this photo.",
+        "Redo the last change to my document.",
+        "Apply the edits from this picture to the next photo."
+      ]
+    },
+    "pause_dishwasher": {
+      "positive": [
+        "Put the dishwasher on pause, please.",
+        "Hold the dishwasher cycle while I add a mug.",
+        "Stop the dishwasher for a moment."
+      ],
+      "negative": [
+        "Cancel the dishwasher cycle and drain it.",
+        "Pause the washing machine while I find a sock.",
+        "Pause the dishwasher in ten minutes."
+      ]
+    },
+    "resume_dishwasher": {
+      "positive": [
+        "Let the dishwasher finish the cycle it was on.",
+        "Unpause the dishwasher.",
+        "Get the dishwasher going again from where it stopped."
+      ],
+      "negative": [
+        "Restart the dishwasher cycle from the beginning.",
+        "Resume the dryer where it left off.",
+        "Have the dishwasher resume at midnight."
+      ]
+    },
+    "pin_chat": {
+      "positive": [
+        "Pin the chat called Book Club.",
+        "Keep Family at the top of my conversations.",
+        "Can you stick the Weekend Plans thread at the top?"
+      ],
+      "negative": [
+        "Pin the latest message in the Neighbors chat.",
+        "Pin the Design Team chat until Friday.",
+        "Move Travel out of my pinned conversations."
+      ]
+    },
+    "unpin_chat": {
+      "positive": [
+        "Unpin the Soccer Parents group chat.",
+        "Take Road Trip off my list of pinned chats.",
+        "Stop keeping the Garden Club conversation at the top."
+      ],
+      "negative": [
+        "Unpin the address in the Carpool chat.",
+        "Clear all my pinned chats.",
+        "Archive the pinned conversation called Old Friends."
+      ]
+    },
+    "limit_phone_charge": {
+      "positive": [
+        "Cap my phone's charge at 80%.",
+        "Don't let my phone charge past ninety percent.",
+        "Set a 75 percent charging limit on my smartphone."
+      ],
+      "negative": [
+        "Limit my tablet's charge to 85 percent.",
+        "Let me know when my phone hits 70% charge.",
+        "Set the phone's charging speed to fifty percent."
+      ]
+    },
+    "limit_laptop_charge": {
+      "positive": [
+        "Make my laptop stop charging at 85 percent.",
+        "Set my notebook's battery charge limit to sixty percent.",
+        "Keep my laptop battery from charging above 95%."
+      ],
+      "negative": [
+        "Cap the phone battery at 80 percent.",
+        "Have my laptop start charging when it drops below 40%.",
+        "Limit my laptop's charge to seventy percent on weekdays only."
+      ]
+    },
+    "hide_slide": {
+      "positive": [
+        "Skip slide 7 when I present.",
+        "Hide the third slide from the audience.",
+        "Leave slide number twelve out of the slideshow."
+      ],
+      "negative": [
+        "Delete slide 9 from the presentation.",
+        "Hide the speaker notes on slide five.",
+        "Skip slides 2 through 6 during the show."
+      ]
+    },
+    "duplicate_slide": {
+      "positive": [
+        "Make a copy of slide 4 in this deck.",
+        "Duplicate the eighth slide for me.",
+        "Add another slide just like number eleven."
+      ],
+      "negative": [
+        "Copy the chart on slide 6.",
+        "Make three extra copies of slide two.",
+        "Move slide 13 to the end of the presentation."
+      ]
+    },
+    "fade_in": {
+      "positive": [
+        "Fade in Ocean Waves over 4 seconds.",
+        "Give the Intro clip a two-second fade-in.",
+        "Bring up the volume gradually over the first six seconds of Sunrise."
+      ],
+      "negative": [
+        "Fade out the last three seconds of Piano.",
+        "Trim five seconds off the front of the Rain clip.",
+        "Crossfade from Chimes into Forest over 8 seconds."
+      ]
+    },
+    "fade_out": {
+      "positive": [
+        "Fade out the music on Night Drive over five seconds.",
+        "Add a 3 second fade-out to the Applause clip.",
+        "Let the sound on Wind die away over the final eight seconds."
+      ],
+      "negative": [
+        "Fade in the Bells track over 2 seconds.",
+        "Mute the last four seconds of Interview.",
+        "Fade the video picture to black over six seconds at the end of Sunset."
+      ]
+    }
+  },
+  "ru": {
+    "undo_edit": {
+      "positive": [
+        "Убери последнюю правку на снимке.",
+        "Вернись на шаг назад в фоторедакторе.",
+        "Отмени то, что я только что сделал с фотографией."
+      ],
+      "negative": [
+        "Верни исходное фото без всех этих правок.",
+        "Отмени последнее изменение в тексте.",
+        "Верни на снимок эффект, который я только что отменил."
+      ]
+    },
+    "redo_edit": {
+      "positive": [
+        "Я зря нажала отмену, верни эту правку на фото.",
+        "В истории обработки снимка перейди на один шаг вперёд.",
+        "Примени снова последнюю отменённую правку в фоторедакторе."
+      ],
+      "negative": [
+        "Повтори обработку этого снимка на остальных фотографиях.",
+        "Верни сразу две отменённые правки на фото.",
+        "Восстанови последнюю удалённую фотографию."
+      ]
+    },
+    "pause_dishwasher": {
+      "positive": [
+        "Поставь посудомойку на паузу.",
+        "Прерви ненадолго мойку посуды, я забыла тарелку.",
+        "Останови пока посудомоечную машину."
+      ],
+      "negative": [
+        "Сбрось программу посудомойки и слей воду.",
+        "Приостанови стирку в машинке.",
+        "Через пять минут поставь посудомойку на паузу."
+      ]
+    },
+    "resume_dishwasher": {
+      "positive": [
+        "Сними посудомойку с паузы.",
+        "Пусть посудомоечная машина домоет посуду.",
+        "Продолжи цикл в посудомойке с того места, где остановились."
+      ],
+      "negative": [
+        "Запусти мойку посуды заново с самого начала.",
+        "Сними стиральную машину с паузы.",
+        "Пусть посудомойка продолжит работу после полуночи."
+      ]
+    },
+    "pin_chat": {
+      "positive": [
+        "Закрепи переписку с Олей.",
+        "Пусть чат «Родители» всегда будет вверху списка.",
+        "Подними «Походы» наверх и оставь там в закреплённых чатах."
+      ],
+      "negative": [
+        "Закрепи последнее сообщение в чате «Ремонт».",
+        "Закрепи беседу «Выпускной» до воскресенья.",
+        "Убери чат «Коллеги» из закреплённых."
+      ]
+    },
+    "unpin_chat": {
+      "positive": [
+        "Открепи беседу «Дача».",
+        "Убери «Соседей» из списка закреплённых чатов.",
+        "Сними закреп с чата «Книжный клуб»."
+      ],
+      "negative": [
+        "Открепи расписание в чате «Волейбол».",
+        "Сними закреп со всех бесед.",
+        "Удали закреплённый чат «Барахолка»."
+      ]
+    },
+    "limit_phone_charge": {
+      "positive": [
+        "Ограничь зарядку телефона до 85 процентов.",
+        "Пусть смартфон заряжается максимум до девяноста процентов.",
+        "На телефоне выставь верхний порог заряда в 75%."
+      ],
+      "negative": [
+        "Поставь лимит заряда планшета на 80 процентов.",
+        "Предупреди, когда телефон зарядится до ста процентов.",
+        "Включай экономию энергии на смартфоне при 20% заряда."
+      ]
+    },
+    "limit_laptop_charge": {
+      "positive": [
+        "Не заряжай ноутбук выше восьмидесяти процентов.",
+        "Поставь на ноуте лимит зарядки 60%.",
+        "Пусть зарядка ноутбука отключается на 95 процентах."
+      ],
+      "negative": [
+        "Ограничь заряд телефона до 70 процентов.",
+        "Начинай заряжать ноутбук, когда останется 30 процентов.",
+        "Только по ночам ограничивай заряд ноутбука до 85%."
+      ]
+    },
+    "hide_slide": {
+      "positive": [
+        "Скрой четвёртый слайд на время показа.",
+        "Пропусти слайд номер 12 при демонстрации.",
+        "Не показывай зрителям седьмой слайд."
+      ],
+      "negative": [
+        "Удали слайд номер 9 из презентации.",
+        "Спрячь заголовок на втором слайде.",
+        "При показе пропусти слайды с пятого по восьмой."
+      ]
+    },
+    "duplicate_slide": {
+      "positive": [
+        "Продублируй слайд номер 6.",
+        "Сделай копию третьего слайда в презентации.",
+        "Добавь ещё один такой же слайд, как десятый."
+      ],
+      "negative": [
+        "Скопируй диаграмму с пятого слайда.",
+        "Сделай четыре копии слайда номер 8.",
+        "Перенеси одиннадцатый слайд в конец презентации."
+      ]
+    },
+    "fade_in": {
+      "positive": [
+        "Сделай плавный вход звука в клипе «Прибой» за три секунды.",
+        "В первые 5 секунд дорожки «Утро» постепенно подними громкость с нуля.",
+        "Добавь к записи «Гитара» нарастание звука на две секунды в начале."
+      ],
+      "negative": [
+        "Плавно приглуши звук в конце клипа «Море» за 4 секунды.",
+        "Отрежь первые шесть секунд у записи «Снег».",
+        "Сделай плавный переход от «Дождя» к «Грозе» за 8 секунд."
+      ]
+    },
+    "fade_out": {
+      "positive": [
+        "Пусть в конце записи «Лес» звук плавно сойдёт на нет за четыре секунды.",
+        "Добавь шестисекундное затухание в конце клипа «Финал».",
+        "За последние 3 секунды дорожки «Поезд» плавно убавь громкость до нуля."
+      ],
+      "negative": [
+        "Сделай плавное нарастание в начале записи «Птицы» за 5 секунд.",
+        "Полностью отключи звук на последние две секунды клипа «Речь».",
+        "В конце ролика «Закат» плавно затемни картинку за 7 секунд."
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toodles · Новые инструменты</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#262333;background:#f8f7f3;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--muted:#656271;--violet:#6539db;--line:#e4e0d9}
+body{max-width:1070px;margin:0 auto;padding:36px 22px 65px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,5vw,43px);line-height:1.15;letter-spacing:-.043em;margin:19px 0 8px}
+h2{font-size:24px;letter-spacing:-.03em}p{color:var(--muted)}
+nav,.row,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav,.row{justify-content:space-between}
+nav b{letter-spacing:.08em;font-size:13px;color:var(--violet)}
+button,select,input{font:inherit;color:inherit;border:1px solid #d5d1db;border-radius:10px;padding:8px 11px;background:white;min-width:0}
+button,select,summary{cursor:pointer}button:disabled{opacity:.42;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #9777f3;outline-offset:3px}
+nav button{font-weight:600;padding:6px 15px}
+button[aria-pressed=true]{background:var(--violet);color:white;border-color:var(--violet)}
+.box{background:white;border-radius:17px;border:1px solid var(--line);margin:20px 0 12px;overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-top:1px solid #eeeaf1;padding:8px 15px}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:13px;color:var(--muted);background:#fcfbfd;border:none}
+tr.chosen{background:#f6f2ff}
+meter{width:75px;height:13px;margin:0 10px 0 0;vertical-align:middle;appearance:none;background:none;border:none}
+meter::-webkit-meter-bar{border:0;background:#eeeaf1;height:6px}
+meter::-webkit-meter-optimum-value{background:var(--fill);border-radius:8px}
+meter::-moz-meter-bar{background:var(--fill)}
+small,.note,label{font-size:13px;color:var(--muted)}
+.note{margin-bottom:26px;max-width:930px}
+.controls{margin:14px 0 0;align-items:end;gap:10px}
+label{display:flex;flex-direction:column;gap:5px;flex:1}
+select,input{font-size:14px;color:#262333;width:100%;height:39px}
+article{padding:18px 22px;border-bottom:1px solid var(--line)}article:last-of-type{border:none}
+h3{margin:4px 0 12px;font-size:19px;font-weight:600;letter-spacing:-.02em}
+.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.answers>div{border-radius:10px;padding:11px 13px;background:#f7f6f3}
+.answers div.hit{background:#e6f7f0;color:#11644e}
+.answers div.miss{background:#fff1e9;color:#933724}
+.answers b{display:block;font-size:12px;letter-spacing:.02em;margin-bottom:7px}
+code{font:13px/1.55 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+details{margin-top:11px;color:var(--muted);font-size:13px}
+#examples{margin-top:12px}
+#empty{padding:26px}#summary{font-size:14px;margin-top:12px;color:var(--muted)}
+@media(max-width:750px){body{padding:21px 13px}.answers{grid-template-columns:1fr}label{flex:1 1 43%}td,th{padding:8px}article{padding:16px}nav b{font-size:11px}meter{width:40px}}
+</style>
+<nav><b>TOODLES　/　ОПЫТЫ 8–9</b><div><button id="en">EN</button> <button id="ru">RU</button></div></nav>
+<h1>Новые инструменты</h1>
+<p>12 действий, 36 каталогов и 264 запроса на каждом языке. Все варианты получают одинаковый текст.</p>
+<div class="box">
+<table aria-label="Результаты на новых инструментах">
+<thead><tr><th>Вариант</th><th>Имя / 96</th><th>Точно / 96 ↑</th><th>Ложно / 168 ↓</th><th>Оба верны / 96 ↑</th><th>p50, мс</th></tr></thead>
+<tbody id="stats"></tbody></table>
+</div>
+<p class="note"><b>F</b> — поиск по примерам, <b>N</b> — штраф за сходство с контрпримерами, <b>R</b> — повторное ранжирование тройки лидеров. «Оба верны» означает точный вызов и явный отказ на той же фразе после удаления функции. Ложный вызов проходит проверку схемы. Время измерено на CPU для TACT и на Metal для Toodles, включая отказы. В таблице приведены исходные пороги.</p>
+<h2>Сравнение ответов</h2>
+<div class="controls">
+<label>Вариант A<select id="first"></select></label><label>Вариант B<select id="second"></select></label>
+<label>Тип запроса<select id="group"></select></label>
+<label>Результат<select id="filter"><option value="diff">Ответы различаются</option><option value="all">Все ответы</option><option value="gain">Только B верен</option><option value="loss">Только A верен</option><option value="false">Ложный вызов B</option><option value="error">Ошиблись оба</option></select></label>
+<label>Поиск<input type="search" id="search" placeholder="Фраза или функция"></label>
+</div>
+<p id="summary" aria-live="polite"></p>
+<div class="box" id="examples"></div>
+<div class="row"><button id="back">← Назад</button><small id="page"></small><button id="next">Дальше →</button></div>
+<script>
+"use strict";
+const DATA=/*DATA*/;
+const $=id=>document.getElementById(id);
+const groups={all:"Все запросы",call:"Есть функция",missing:"Функция удалена",near:"Похожий запрос",cancel:"Отмена",negated:"Запрет"};
+const model=k=>k==="base"?"Toodles":k==="TACT"?k:"Toodles + "+k;
+const size=6;
+let lang, page;
+function add(parent,tag,text,cls=""){
+  const node=document.createElement(tag);
+  node.className=cls;
+  if(text!==undefined) node.textContent=text;
+  parent.append(node);
+  return node;
+}
+function options(id,items,selected){
+  $(id).replaceChildren();
+  for(const [key,value] of items) add($(id),"option",value).value=key;
+  $(id).value=selected;
+}
+function setup(l){
+  lang=l;
+  for(const code of ["ru","en"]) $(code).setAttribute("aria-pressed",String(code===lang));
+  const models=Object.keys(DATA[l].stats).map(k=>[k,model(k)]);
+  options("first",models,"base");
+  options("second",models,l==="en"?"TACT":"F");
+  $("search").value="";
+  $("group").value="all";
+  $("filter").value="diff";
+  render();
+}
+function bar(tr,count,max,color){
+  const td=add(tr,"td");
+  const m=add(td,"meter");
+  m.style.setProperty("--fill",color);
+  m.max=max;
+  m.value=count;
+  m.setAttribute("aria-hidden","true");
+  add(td,"span",count);
+}
+function ok(r,k){
+  return r.group==="call"?r.pred[k].hit:r.pred[k].output.status==="no_call";
+}
+function show(a,title,pred,style){
+  const cell=add(a,"div",undefined,style);
+  add(cell,"b",title);
+  add(cell,"code",pred.status==="no_call"?"Отказ":pred.status==="call"?pred.tool+"("+Object.entries(pred.arguments).map(([k,v])=>k+"="+JSON.stringify(v)).join(", ")+")":JSON.stringify(pred));
+}
+function render(index=0){
+  const a=$("first").value,b=$("second").value,g=$("group").value,f=$("filter").value;
+  const query=$("search").value.toLowerCase().trim();
+  const data=DATA[lang];
+  $("stats").replaceChildren();
+  for(const [k,s] of Object.entries(data.stats)){
+    const tr=add($("stats"),"tr",undefined,k===a||k===b?"chosen":"");
+    add(tr,"th",model(k));
+    add(tr,"td",s.selected);
+    bar(tr,s.hits,96,"#228566");
+    bar(tr,s.neg_false,168,"#da6846");
+    add(tr,"td",s.both);
+    add(tr,"td",s.ms[0].toFixed(1).replace(".",","));
+  }
+  const rows=data.rows.filter(r=>{
+    if(g!=="all"&&r.group!==g) return false;
+    if(query&&!(r.text+" "+r.target).toLowerCase().includes(query)) return false;
+    const A=ok(r,a),B=ok(r,b);
+    return {all:true,diff:JSON.stringify(r.pred[a].output)!==JSON.stringify(r.pred[b].output),gain:!A&&B,loss:A&&!B,false:r.pred[b].false,error:!A&&!B}[f];
+  });
+  const n=rows.length,pages=Math.ceil(n/size);
+  page=Math.max(0,Math.min(index,pages-1));
+  $("summary").textContent="Запросов в выборке — "+n+" из 264. Верных ответов у A — "+rows.filter(r=>ok(r,a)).length+", у B — "+rows.filter(r=>ok(r,b)).length+".";
+  const list=$("examples");
+  list.replaceChildren();
+  if(!n) add(list,"p","Нет подходящих примеров. Измените условия поиска.").id="empty";
+  for(const r of rows.slice(page*size,(page+1)*size)){
+    const el=add(list,"article");
+    add(el,"small",groups[r.group]+"　·　"+r.target);
+    add(el,"h3",r.text);
+    const cells=add(el,"div",undefined,"answers");
+    show(cells,"Эталон",r.expected);
+    for(const [label,k] of [["A",a],["B",b]]){
+      const correct=ok(r,k);
+      show(cells,label+" · "+model(k)+(correct?"　✓":r.pred[k].false?" · Ложный вызов":" · Ошибка"),r.pred[k].output,correct?"hit":"miss");
+    }
+    const detail=add(el,"details");
+    add(detail,"summary","Доступные функции");
+    add(detail,"code",r.catalog.join(" · "));
+  }
+  $("page").textContent=n?"Страница "+(page+1)+" из "+pages:"";
+  $("back").disabled=page===0;
+  $("next").disabled=page+1>=pages;
+}
+for(const id of ["en","ru"]) $(id).onclick=()=>setup(id);
+for(const id of ["first","second","group","filter","search"]) $(id).oninput=()=>render();
+options("group",Object.entries(groups),"all");
+function turn(n){render(page+n);$("summary").scrollIntoView()}
+$("back").onclick=()=>turn(-1);
+$("next").onclick=()=>turn(1);
+setup("en");
+</script>
+</html>

@@ -1,0 +1,3044 @@
+{
+  "encoder_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "weights": {
+    "ru": {
+      "index.npz": "1641ac45b0aaad0a1101c34644ab04c0c3825d0d020000d724efeee4fd6f1b2b",
+      "router.json": "3396eae46230f94a9418e738f0cbd1307ba006d51134f1c661f74cf93e8150f6",
+      "train.json": "0af2c8355826f03da204a47f11b8a539a3f7d3bbd869e82ee581a6b115f1ff22",
+      "vocab.json": "d8ca75615bf6fa9a2231c437165b82834899c43585b28f31202dfeb0d2d92bbf",
+      "weights.safetensors": "cf57b6d9c245b76132fb3123ff94cadf5609e0f0e3c313cae4d9c7079091ff0a"
+    },
+    "en": {
+      "index.npz": "879e78158cdb2f2e293efa059e741bff142b343ec694846293ea9f2ba826e07b",
+      "router.json": "3932ac3f6fae96ae1e94295b99714033b279d7a0a49ff9bc0f12a4e5bbb26538",
+      "train.json": "27b1abfee15f348c774dee6174e0c9af600f2ce2f8d949dfba56d4cbe2efbd8f",
+      "vocab.json": "dde110cfa15c13800e0a220192f124055d459a7dc0bc1089775671ba095c6fa5",
+      "weights.safetensors": "10585afad37096c8846507cfad994477a5f7d2488630d463fe9f5e89168cda1e"
+    }
+  },
+  "normalize_timers": true,
+  "languages": {
+    "ru": {
+      "summary": {
+        "generic": {
+          "literal": {
+            "n": 6,
+            "exact": 0,
+            "calls": 0,
+            "incomplete": 2
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 1,
+            "calls": 1,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 5,
+            "calls": 0,
+            "incomplete": 1
+          }
+        },
+        "units": {
+          "literal": {
+            "n": 6,
+            "exact": 4,
+            "calls": 4,
+            "incomplete": 0
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 3,
+            "calls": 3,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 3,
+            "calls": 3,
+            "incomplete": 0
+          }
+        },
+        "command": {
+          "literal": {
+            "n": 6,
+            "exact": 2,
+            "calls": 2,
+            "incomplete": 4
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 0,
+            "calls": 0,
+            "incomplete": 1
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 3,
+            "calls": 1,
+            "incomplete": 2
+          }
+        },
+        "both": {
+          "literal": {
+            "n": 6,
+            "exact": 6,
+            "calls": 6,
+            "incomplete": 0
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 3,
+            "calls": 3,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 2,
+            "calls": 4,
+            "incomplete": 0
+          }
+        }
+      },
+      "catalogs": {
+        "generic": [
+          {
+            "name": "set_timer",
+            "description": "поставь таймер",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "длительность в секундах"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "включить или выключить свет",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "комната"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "включить или выключить"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "установи громкость",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "уровень в процентах"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "покажи погоду в городе",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "скажи местное время",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "расскажи шутку",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "объясни значение слова",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "слово"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "покажи установленные будильники",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "Запускает полив газона на заданный срок",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "длительность"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "Изменяет непрозрачность активного слоя",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "непрозрачность"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "Сохраняет изображение всего экрана",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ],
+        "units": [
+          {
+            "name": "set_timer",
+            "description": "поставь таймер",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "длительность в секундах"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "включить или выключить свет",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "комната"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "включить или выключить"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "установи громкость",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "уровень в процентах"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "покажи погоду в городе",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "скажи местное время",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "расскажи шутку",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "объясни значение слова",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "слово"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "покажи установленные будильники",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "Запускает полив газона на заданный срок",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "длительность в минутах"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "Изменяет непрозрачность активного слоя",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "непрозрачность в процентах"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "Сохраняет изображение всего экрана",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ],
+        "command": [
+          {
+            "name": "set_timer",
+            "description": "поставь таймер",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "длительность в секундах"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "включить или выключить свет",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "комната"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "включить или выключить"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "установи громкость",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "уровень в процентах"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "покажи погоду в городе",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "скажи местное время",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "расскажи шутку",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "объясни значение слова",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "слово"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "покажи установленные будильники",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "запусти полив газона",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "длительность"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "установи непрозрачность слоя",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "непрозрачность"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "сделай снимок экрана",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ],
+        "both": [
+          {
+            "name": "set_timer",
+            "description": "поставь таймер",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "длительность в секундах"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "включить или выключить свет",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "комната"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "включить или выключить"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "установи громкость",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "уровень в процентах"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "покажи погоду в городе",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "скажи местное время",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "место"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "расскажи шутку",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "объясни значение слова",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "слово"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "покажи установленные будильники",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "запусти полив газона",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "длительность в минутах"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "установи непрозрачность слоя",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "непрозрачность в процентах"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "сделай снимок экрана",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ]
+      },
+      "rows": [
+        {
+          "action": "start_watering",
+          "text": "запусти полив газона на десять минут",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "generic": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "запусти полив газона на десять минут",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "пожалуйста запусти полив газона на 25 минут",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          },
+          "generic": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "пожалуйста запусти полив газона на 25 минут",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "поливай газон десять минут",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "поливай газон десять минут",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "включи орошение лужайки на 25 минут",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "включи орошение лужайки на 25 минут",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "останови полив газона",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "запусти полив газона на десять минут каждый день",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "установи непрозрачность слоя на сорок процентов",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "set_layer_opacity",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "установи непрозрачность слоя на сорок процентов",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "пожалуйста установи непрозрачность слоя на 75 процентов",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "set_layer_opacity",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "пожалуйста установи непрозрачность слоя на 75 процентов",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "задай слою непрозрачность сорок процентов",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "задай слою непрозрачность сорок процентов",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "пусть непрозрачность слоя будет 75 процентов",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "пусть непрозрачность слоя будет 75 процентов",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "увеличь непрозрачность слоя на сорок процентов",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "установи непрозрачность слоя на 75 процентов во всех документах",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "set_layer_opacity",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "сделай снимок экрана",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "сделай снимок экрана",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "пожалуйста сделай снимок экрана",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "пожалуйста сделай снимок экрана",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "сохрани изображение экрана",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "сохрани изображение экрана",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "сними скриншот",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "сними скриншот",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "удали снимок экрана",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "сделай снимок экрана только в пределах окна",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          }
+        }
+      ]
+    },
+    "en": {
+      "summary": {
+        "generic": {
+          "literal": {
+            "n": 6,
+            "exact": 0,
+            "calls": 0,
+            "incomplete": 2
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 1,
+            "calls": 1,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 5,
+            "calls": 0,
+            "incomplete": 1
+          }
+        },
+        "units": {
+          "literal": {
+            "n": 6,
+            "exact": 4,
+            "calls": 4,
+            "incomplete": 0
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 2,
+            "calls": 2,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 3,
+            "calls": 3,
+            "incomplete": 0
+          }
+        },
+        "command": {
+          "literal": {
+            "n": 6,
+            "exact": 2,
+            "calls": 2,
+            "incomplete": 4
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 0,
+            "calls": 0,
+            "incomplete": 2
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 3,
+            "calls": 1,
+            "incomplete": 2
+          }
+        },
+        "both": {
+          "literal": {
+            "n": 6,
+            "exact": 6,
+            "calls": 6,
+            "incomplete": 0
+          },
+          "paraphrase": {
+            "n": 6,
+            "exact": 3,
+            "calls": 3,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 12,
+            "exact": 12,
+            "calls": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 6,
+            "exact": 2,
+            "calls": 4,
+            "incomplete": 0
+          }
+        }
+      },
+      "catalogs": {
+        "generic": [
+          {
+            "name": "set_timer",
+            "description": "set a timer",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "duration in seconds"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "turn on or off the light",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "room"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "turn on or off"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "set the volume",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "level in percent"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "check weather in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "tell local time in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "tell a joke",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "define a word",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "word"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "list active alarms",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "Starts watering the lawn for a specified duration",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "duration"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "Changes the opacity of the active layer",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "opacity"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "Saves an image of the entire screen",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ],
+        "units": [
+          {
+            "name": "set_timer",
+            "description": "set a timer",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "duration in seconds"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "turn on or off the light",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "room"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "turn on or off"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "set the volume",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "level in percent"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "check weather in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "tell local time in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "tell a joke",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "define a word",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "word"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "list active alarms",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "Starts watering the lawn for a specified duration",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "duration in minutes"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "Changes the opacity of the active layer",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "opacity in percent"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "Saves an image of the entire screen",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ],
+        "command": [
+          {
+            "name": "set_timer",
+            "description": "set a timer",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "duration in seconds"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "turn on or off the light",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "room"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "turn on or off"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "set the volume",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "level in percent"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "check weather in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "tell local time in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "tell a joke",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "define a word",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "word"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "list active alarms",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "start watering the lawn",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "duration"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "set the layer opacity",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "opacity"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "take a screenshot",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ],
+        "both": [
+          {
+            "name": "set_timer",
+            "description": "set a timer",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "seconds": {
+                  "type": "integer",
+                  "description": "duration in seconds"
+                }
+              },
+              "required": [
+                "seconds"
+              ]
+            }
+          },
+          {
+            "name": "set_light",
+            "description": "turn on or off the light",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "room"
+                },
+                "on": {
+                  "type": "boolean",
+                  "description": "turn on or off"
+                }
+              },
+              "required": [
+                "room",
+                "on"
+              ]
+            }
+          },
+          {
+            "name": "set_volume",
+            "description": "set the volume",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "level in percent"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "get_weather",
+            "description": "check weather in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "get_local_time",
+            "description": "tell local time in a place",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "place": {
+                  "type": "string",
+                  "description": "place"
+                }
+              },
+              "required": [
+                "place"
+              ]
+            }
+          },
+          {
+            "name": "tell_joke",
+            "description": "tell a joke",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "define_word",
+            "description": "define a word",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "word": {
+                  "type": "string",
+                  "description": "word"
+                }
+              },
+              "required": [
+                "word"
+              ]
+            }
+          },
+          {
+            "name": "list_alarms",
+            "description": "list active alarms",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          },
+          {
+            "name": "start_watering",
+            "description": "start watering the lawn",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "minutes": {
+                  "type": "integer",
+                  "description": "duration in minutes"
+                }
+              },
+              "required": [
+                "minutes"
+              ]
+            }
+          },
+          {
+            "name": "set_layer_opacity",
+            "description": "set the layer opacity",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "percent": {
+                  "type": "integer",
+                  "description": "opacity in percent"
+                }
+              },
+              "required": [
+                "percent"
+              ]
+            }
+          },
+          {
+            "name": "take_screenshot",
+            "description": "take a screenshot",
+            "parameters": {
+              "type": "object",
+              "properties": {},
+              "required": []
+            }
+          }
+        ]
+      },
+      "rows": [
+        {
+          "action": "start_watering",
+          "text": "start watering the lawn for ten minutes",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "generic": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "start watering the lawn for ten minutes",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "please start watering the lawn for 25 minutes",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          },
+          "generic": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "please start watering the lawn for 25 minutes",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "water the lawn for ten minutes",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "water the lawn for ten minutes",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "run the lawn sprinklers for 25 minutes",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 25
+            }
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "run the lawn sprinklers for 25 minutes",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "stop watering the lawn",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "start_watering",
+          "text": "start watering the lawn for ten minutes every day",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "start_watering",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "start_watering",
+            "arguments": {
+              "minutes": 10
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "set the layer opacity to forty percent",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "set_layer_opacity",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "set the layer opacity to forty percent",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "please set the layer opacity to 75 percent",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "set_layer_opacity",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "please set the layer opacity to 75 percent",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "change the opacity of this layer to forty percent",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "change the opacity of this layer to forty percent",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "make this layer 75 percent opaque",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "make this layer 75 percent opaque",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "increase the layer opacity by forty percent",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 40
+            }
+          }
+        },
+        {
+          "action": "set_layer_opacity",
+          "text": "set the layer opacity to 75 percent in all documents",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          },
+          "command": {
+            "status": "incomplete",
+            "tool": "set_layer_opacity",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "set_layer_opacity",
+            "arguments": {
+              "percent": 75
+            }
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "take a screenshot",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "take a screenshot",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "please take a screenshot",
+          "group": "literal",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "please take a screenshot",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "save an image of the screen",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "units": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "save an image of the screen",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "capture the display",
+          "group": "paraphrase",
+          "expected": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "capture the display",
+          "group": "missing",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "delete the screenshot",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "no_call"
+          },
+          "both": {
+            "status": "no_call"
+          }
+        },
+        {
+          "action": "take_screenshot",
+          "text": "take a screenshot of just this window",
+          "group": "near",
+          "expected": {
+            "status": "no_call"
+          },
+          "generic": {
+            "status": "no_call"
+          },
+          "units": {
+            "status": "no_call"
+          },
+          "command": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          },
+          "both": {
+            "status": "call",
+            "tool": "take_screenshot",
+            "arguments": {}
+          }
+        }
+      ]
+    }
+  }
+}

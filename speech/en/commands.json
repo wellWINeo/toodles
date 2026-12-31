@@ -1,0 +1,62 @@
+{
+  "slurp-227": {
+    "slurp_id": 286,
+    "reference": "light up the lights in the kitchen",
+    "sha256": "ea5fc168b5d5624b26ae1e7d1004531cc2ff71f143ed113da0dc286b95815e45"
+  },
+  "slurp-813": {
+    "slurp_id": 2816,
+    "reference": "set the living room lights to fifty percent",
+    "sha256": "5bd64a152e2e07db9d72318b0cb86386368994c96b84df07e603b001144a2eb3"
+  },
+  "slurp-860": {
+    "slurp_id": 19,
+    "reference": "olly turn the lights off in the bedroom",
+    "sha256": "b1577e8cead12984de11d1c4f8f862b889c49c7265e1c4937d1530ace70b8d9d"
+  },
+  "slurp-4310": {
+    "slurp_id": 5156,
+    "reference": "turn the light off in the living room",
+    "sha256": "957a0a0ec21feb4255d6fb931efa2eb5c14c1ea2e40f32faed85192ac18ac51d"
+  },
+  "slurp-5582": {
+    "slurp_id": 2230,
+    "reference": "turn off kitchen light",
+    "sha256": "a817e82fb1a6fa5a87c03fc7535149da4d7d19fe02fa87a7220fda5869e29248"
+  },
+  "slurp-6329": {
+    "slurp_id": 3378,
+    "reference": "no lights in the kitchen",
+    "sha256": "5390e2d2caec20e926ac411431a4044ed721dcb5bc98d10014caca50c5a8c089"
+  },
+  "slurp-7376": {
+    "slurp_id": 4171,
+    "reference": "turn off the lights in the kitchen",
+    "sha256": "301f1d4cbb9f7be9c853174f4e771d82dff2bfdf9a901b861cdf5bc35fe50896"
+  },
+  "slurp-8347": {
+    "slurp_id": 2965,
+    "reference": "turn office lights off",
+    "sha256": "d3a8fe7184ac6bcfbc69666ecf1d2ceff411135a7d3046376c582ed5496c6cb3"
+  },
+  "slurp-9646": {
+    "slurp_id": 1715,
+    "reference": "lower volume by fifty percent",
+    "sha256": "e9a9e5c5d9af7b19b141e8078679c5d872fd9f9a63e58d710ef9ae8ccca4ff14"
+  },
+  "slurp-9801": {
+    "slurp_id": 3167,
+    "reference": "turn my bedroom lights off",
+    "sha256": "b3e982543ae167c9e5d5bbfd0fffe13b52023ce3b7e6435170a00b0dd1f7d4da"
+  },
+  "slurp-9820": {
+    "slurp_id": 4077,
+    "reference": "turn the kitchen lights off",
+    "sha256": "92e95e01f6e5ff4ed359fcdc42e921fa38868bb0bae3c91e47dbdce24f72568c"
+  },
+  "slurp-10285": {
+    "slurp_id": 4155,
+    "reference": "change volume to thirty five percent",
+    "sha256": "db54aafc088f190ca98fe0bf7db3d1cd1c6e976e385a7db47b8202c7402f0485"
+  }
+}

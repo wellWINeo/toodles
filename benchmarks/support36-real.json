@@ -1,0 +1,454 @@
+{
+  "ru": {
+    "available_lists": {
+      "yes": [
+        "Какие у меня тут есть списки?",
+        "Покажи все мои списки.",
+        "Перечисли названия списков на телефоне.",
+        "Хочу посмотреть, какие списки я сохранила."
+      ],
+      "no": [
+        "Что у меня в списке покупок?",
+        "Покажи все мои плейлисты.",
+        "Перечисли все пункты списка «Ремонт».",
+        "Какие у меня есть общие списки с мамой?"
+      ]
+    },
+    "named_list_contents": {
+      "yes": [
+        "Что у меня в списке «На дачу»?",
+        "Зачитай список «Подарки».",
+        "В списке «Продукты» что записано?",
+        "Напомни, что я внесла в список «В поход»."
+      ],
+      "no": [
+        "Зачитай названия всех моих списков.",
+        "Добавь сыр в список «Продукты».",
+        "Сколько пунктов в списке «На дачу»?",
+        "Покажи, кто редактировал список «Подарки»."
+      ]
+    },
+    "personal_agenda": {
+      "yes": [
+        "Что у меня на пятницу?",
+        "Загляни в мой календарь на завтра.",
+        "На следующей неделе какие у меня планы?",
+        "Покажи моё расписание на третье мая."
+      ],
+      "no": [
+        "Что у Лёши в календаре на пятницу?",
+        "Запиши меня на стрижку на завтра.",
+        "Какие концерты будут поблизости на следующей неделе?",
+        "Убери все встречи на третье мая."
+      ]
+    },
+    "clear_entire_calendar": {
+      "yes": [
+        "Очисти мой календарь целиком.",
+        "Сотри в календаре вообще все записи.",
+        "Хочу удалить каждое событие из своего календаря.",
+        "Сделай так, чтобы мой календарь был совсем пустой."
+      ],
+      "no": [
+        "Очисти календарь на выходные.",
+        "Сотри все дни рождения из календаря.",
+        "Скрой все события в моём календаре.",
+        "Удали все напоминания разом."
+      ]
+    },
+    "pending_reminders": {
+      "yes": [
+        "Какие напоминания у меня ещё стоят?",
+        "Покажи, про что ты мне ещё напомнишь.",
+        "Зачитай все активные напоминания.",
+        "Что у меня висит в напоминаниях?"
+      ],
+      "no": [
+        "Какие напоминания я уже закрыла?",
+        "Когда сработает ближайшее напоминание?",
+        "Покажи все мои будильники.",
+        "Напомни, какие у меня планы на завтра."
+      ]
+    },
+    "check_new_mail": {
+      "yes": [
+        "Мне кто-нибудь написал на почту?",
+        "Есть свежие письма?",
+        "Глянь, пришло ли что по электронной почте.",
+        "Во входящих что-нибудь новенькое?"
+      ],
+      "no": [
+        "Прочитай новые письма вслух.",
+        "Проверь, дошло ли моё письмо до Лены.",
+        "Есть новые сообщения в чате?",
+        "Сколько у меня непрочитанных писем?"
+      ]
+    },
+    "company_share_price": {
+      "yes": [
+        "Почём сейчас акции Intel?",
+        "Сколько стоит одна акция Tesla?",
+        "Какой сейчас курс акций Samsung?",
+        "Сколько сейчас дают за акцию компании «Аэрофлот»?"
+      ],
+      "no": [
+        "Почём вчера закрылись акции Tesla?",
+        "Сколько стоит вся компания «Аэрофлот»?",
+        "Как изменился курс акций Samsung за месяц?",
+        "Сколько Intel платит дивидендов на акцию?"
+      ]
+    },
+    "currency_pair_rate": {
+      "yes": [
+        "Сколько рублей дают за евро?",
+        "Какой сейчас курс швейцарского франка к доллару США?",
+        "Почём британский фунт в юанях?",
+        "Один канадский доллар — это сколько иен?"
+      ],
+      "no": [
+        "Какой был курс евро к рублю неделю назад?",
+        "Поменяй франки на доллары.",
+        "Где выгоднее купить фунты за юани?",
+        "Сообщи, когда доллар будет стоить сто иен."
+      ]
+    },
+    "nearby_businesses": {
+      "yes": [
+        "Где тут поблизости пекарня?",
+        "Найди мне ближайший шиномонтаж.",
+        "Какие есть кофейни в округе?",
+        "Тут рядом есть химчистка?"
+      ],
+      "no": [
+        "Во сколько закрывается ближайшая пекарня?",
+        "Запиши меня в шиномонтаж по соседству.",
+        "Где рядом проходит дегустация кофе?",
+        "Покажи отзывы о ближайшей химчистке."
+      ]
+    },
+    "nearby_events": {
+      "yes": [
+        "Есть тут где-нибудь поблизости стендап?",
+        "Поищи в округе книжные ярмарки.",
+        "Какие спектакли идут рядом со мной?",
+        "Где у нас в районе проходят квизы?"
+      ],
+      "no": [
+        "Найди ближайший стендап-клуб.",
+        "Какие тут рядом книжные магазины?",
+        "Купи два билета на местный спектакль.",
+        "Когда у меня в календаре следующий квиз?"
+      ]
+    },
+    "play_artist_music": {
+      "yes": [
+        "Поставь что-нибудь из песен Zivert.",
+        "Давай послушаем группу «Кино».",
+        "Включи мне музыку Adele.",
+        "Хочется послушать Queen."
+      ],
+      "no": [
+        "Поставь мой плейлист «Под гитару».",
+        "Включи интервью с Zivert.",
+        "Какую песню Queen я сейчас слушаю?",
+        "Добавь песни Adele в очередь."
+      ]
+    },
+    "start_named_playlist": {
+      "yes": [
+        "Вруби мой плейлист «В дорогу».",
+        "Давай послушаем мой плейлист «Утро».",
+        "Из моих плейлистов поставь «Пробежка».",
+        "Запусти подборку «На кухне» из моих плейлистов."
+      ],
+      "no": [
+        "Что играет в моём плейлисте «Утро»?",
+        "Добавь эту песню в плейлист «В дорогу».",
+        "Собери мне плейлист «Пробежка».",
+        "Поставь музыку группы «Мельница»."
+      ]
+    },
+    "next_podcast_episode": {
+      "yes": [
+        "Давай следующий выпуск этого подкаста.",
+        "Переключи подкаст на эпизод вперёд.",
+        "Пропусти этот выпуск подкаста и включи следующий.",
+        "Включи выпуск подкаста, который идёт за этим."
+      ],
+      "no": [
+        "Включи предыдущий выпуск этого подкаста.",
+        "Перемотай подкаст на минуту вперёд.",
+        "Как называется следующий эпизод подкаста?",
+        "Скачай следующий выпуск этого подкаста."
+      ]
+    },
+    "resume_named_audiobook": {
+      "yes": [
+        "Продолжи аудиокнигу «Дюна».",
+        "Включи аудиокнигу «Обломов» с того места, где я остановился.",
+        "Давай дальше слушать книгу «Три товарища».",
+        "Аудиокнигу «Солярис» запусти с места паузы."
+      ],
+      "no": [
+        "Начни аудиокнигу «Дюна» с самого начала.",
+        "На какой главе книги «Три товарища» я остановилась?",
+        "Включи пятую главу аудиокниги «Солярис».",
+        "Продолжи подкаст «Книжный клуб» с места паузы."
+      ]
+    },
+    "brew_default_coffee": {
+      "yes": [
+        "Свари мне кофе, как обычно.",
+        "Можно мне сейчас чашку кофе?",
+        "Запусти приготовление кофе.",
+        "Сделай мой обычный кофе."
+      ],
+      "no": [
+        "Свари кофе к семи утра.",
+        "Сделай кофе вдвое крепче обычного.",
+        "Запусти промывку кофемашины.",
+        "Закажи мне обычный кофе в кафе."
+      ]
+    },
+    "mute_speakers": {
+      "yes": [
+        "Убери звук на колонках совсем.",
+        "Отключи звук динамиков.",
+        "Поставь громкость колонок на ноль.",
+        "Выключи звук, пожалуйста."
+      ],
+      "no": [
+        "Сделай колонки чуть тише.",
+        "Отключи звук на микрофоне.",
+        "Верни звук на колонках.",
+        "Поставь музыку на паузу."
+      ]
+    }
+  },
+  "en": {
+    "available_lists": {
+      "yes": [
+        "What lists have I got on here?",
+        "Show me all my lists.",
+        "Read out the names of my lists.",
+        "Which lists are saved on this phone?"
+      ],
+      "no": [
+        "What's on my grocery list?",
+        "Show me all my playlists.",
+        "Which lists have I shared with Sam?",
+        "Read out everything on my camping list."
+      ]
+    },
+    "named_list_contents": {
+      "yes": [
+        "What's on my packing list?",
+        "Read me the list called Weekend Projects.",
+        "Let's hear what's on the hardware store list.",
+        "My birthday wish list, what's on there?"
+      ],
+      "no": [
+        "How many things are on my packing list?",
+        "Read me the names of all my lists.",
+        "Put batteries on the hardware store list.",
+        "Who can see my birthday wish list?"
+      ]
+    },
+    "personal_agenda": {
+      "yes": [
+        "What's my day looking like tomorrow?",
+        "Pull up my calendar for the weekend.",
+        "Have I got anything on this evening?",
+        "Walk me through my schedule for March fifth."
+      ],
+      "no": [
+        "What's on my partner's calendar tomorrow?",
+        "Clear my schedule for the weekend.",
+        "Anything going on around here this evening?",
+        "Put lunch with Jo on my calendar for March fifth."
+      ]
+    },
+    "clear_entire_calendar": {
+      "yes": [
+        "Wipe everything off my calendar.",
+        "Delete every event I've got on my calendar.",
+        "Can you clear my whole calendar?",
+        "I want my calendar completely empty."
+      ],
+      "no": [
+        "Clear my calendar for the rest of the week.",
+        "Delete all my recurring events.",
+        "Hide everything on my calendar.",
+        "Wipe out all my reminders."
+      ]
+    },
+    "pending_reminders": {
+      "yes": [
+        "What reminders do I still have open?",
+        "Read me my outstanding reminders.",
+        "What are you set to remind me about?",
+        "Let me see all my active reminders."
+      ],
+      "no": [
+        "Which reminders did I mark as done?",
+        "When's my next reminder due?",
+        "Read me my schedule for today.",
+        "Show me the alarms I've got set."
+      ]
+    },
+    "check_new_mail": {
+      "yes": [
+        "Has any email come in?",
+        "Anything fresh in my inbox?",
+        "Check my email for new messages.",
+        "Did I get any new mail?"
+      ],
+      "no": [
+        "Read my latest email to me.",
+        "How many unread emails are there?",
+        "Any new texts on my phone?",
+        "Check whether my email went through."
+      ]
+    },
+    "company_share_price": {
+      "yes": [
+        "What's Disney trading at right now?",
+        "How much is a share of Costco?",
+        "Get me a stock quote for Ford.",
+        "Where's the Nvidia share price at today?"
+      ],
+      "no": [
+        "What did Disney close at yesterday?",
+        "How much does Costco pay in dividends per share?",
+        "Get me Ford's market cap.",
+        "How far has Nvidia stock climbed this year?"
+      ]
+    },
+    "currency_pair_rate": {
+      "yes": [
+        "How many Mexican pesos is a US dollar worth?",
+        "What's the exchange rate from euros to British pounds?",
+        "Quote the Swiss franc in yen.",
+        "What does one Australian dollar get me in Canadian dollars?"
+      ],
+      "no": [
+        "How many Mexican pesos did a US dollar buy last summer?",
+        "Swap my euros for pounds.",
+        "Where can I get the best rate on Swiss francs?",
+        "Tell me when the Canadian dollar hits eighty US cents."
+      ]
+    },
+    "nearby_businesses": {
+      "yes": [
+        "Any laundromats around here?",
+        "Find me a bike shop close by.",
+        "Where's the nearest coffee shop?",
+        "Show me dentists in the neighborhood."
+      ],
+      "no": [
+        "When does the nearest laundromat close?",
+        "Call the bike shop down the street.",
+        "Any coffee tastings around here?",
+        "Book me in with a local dentist."
+      ]
+    },
+    "nearby_events": {
+      "yes": [
+        "Any open mic nights near me?",
+        "Find some local craft fairs.",
+        "Where are they holding poetry readings around here?",
+        "Show me stand-up shows in the area."
+      ],
+      "no": [
+        "Any live music venues near me?",
+        "Get me a booth at the local craft fair.",
+        "When's the poetry reading on my calendar?",
+        "Find a comedy club in the area."
+      ]
+    },
+    "play_artist_music": {
+      "yes": [
+        "Put on some Nina Simone.",
+        "Let's hear something by Radiohead.",
+        "Play me a few Dolly Parton songs.",
+        "I'm in the mood for music by Outkast."
+      ],
+      "no": [
+        "Put on my playlist called Soul Classics.",
+        "Let's hear that interview with Radiohead.",
+        "Which Dolly Parton song is playing?",
+        "Add some Outkast to my queue."
+      ]
+    },
+    "start_named_playlist": {
+      "yes": [
+        "Fire up my Road Trip playlist.",
+        "Let's listen to my playlist called Dinner Party.",
+        "Put on Morning Run from my playlists.",
+        "Can you play my Slow Sundays playlist?"
+      ],
+      "no": [
+        "What's on my Road Trip playlist?",
+        "Make me a playlist called Dinner Party.",
+        "Add this song to my Morning Run playlist.",
+        "Put on some music by The Sundays."
+      ]
+    },
+    "next_podcast_episode": {
+      "yes": [
+        "Skip to the next episode of this podcast.",
+        "Let's hear the podcast episode after this one.",
+        "Jump ahead one episode in this podcast.",
+        "Put on the next installment of this podcast."
+      ],
+      "no": [
+        "Go back one episode in this podcast.",
+        "Skip ahead thirty seconds in this podcast.",
+        "What's the next episode of this podcast called?",
+        "Download the next podcast episode."
+      ]
+    },
+    "resume_named_audiobook": {
+      "yes": [
+        "Pick up where I left off in the audiobook Dune.",
+        "Let's keep listening to the audiobook The Secret Garden.",
+        "Resume my audiobook of Jane Eyre.",
+        "Play the audiobook Project Hail Mary from where I paused it."
+      ],
+      "no": [
+        "Start the audiobook Dune over from the beginning.",
+        "What chapter am I on in The Secret Garden?",
+        "Play chapter four of the Jane Eyre audiobook.",
+        "Resume the podcast Book Club from where I paused it."
+      ]
+    },
+    "brew_default_coffee": {
+      "yes": [
+        "Make me my usual coffee.",
+        "Could you brew a cup of coffee now?",
+        "Get the coffee brewing.",
+        "I'll have a coffee, same as always."
+      ],
+      "no": [
+        "Have my coffee ready at seven.",
+        "Make my coffee extra strong.",
+        "Run the cleaning cycle on the coffee maker.",
+        "Order my usual coffee from the cafe."
+      ]
+    },
+    "mute_speakers": {
+      "yes": [
+        "Cut the sound on the speakers.",
+        "Turn the volume all the way down.",
+        "Can you mute the speakers for me?",
+        "Set the speaker volume to zero."
+      ],
+      "no": [
+        "Turn the speakers down a bit.",
+        "Can you mute my mic for me?",
+        "Bring the sound back on the speakers.",
+        "Pause the music on the speakers."
+      ]
+    }
+  }
+}

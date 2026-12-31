@@ -1,0 +1,38 @@
+Toodles Compact 32
+https://github.com/wellWINeo/toodles
+
+Third-party data and model components
+
+Amazon MASSIVE 1.1. FitzGerald et al., 2022.
+https://github.com/alexa/massive
+https://arxiv.org/abs/2204.08582
+MASSIVE includes and localizes the English text of SLURP.
+Bastianelli et al., 2020. https://aclanthology.org/2020.emnlp-main.588/
+https://github.com/pswietojanski/slurp/blob/master/LICENSE.txt
+These text sources are licensed under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+We filtered, normalized, deduplicated and mapped selected examples to
+project-specific tool schemas. The benchmark labels and menus are ours.
+No third-party speech recordings are distributed.
+
+Sentence Transformers. Apache License 2.0, see notices/Apache-2.0.txt.
+Static word features were projected, pruned and quantized from multilingual
+MiniLM. English vocabulary selection also used the English MiniLM word list.
+https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/fa97f6e7cb1a59073dff9e6b13e2715cf7475ac9
+
+Multilingual E5-small. MIT, see notices/E5.txt.
+Vocabulary and sparse word relationships were extracted and pruned.
+https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3
+
+Comparison system
+https://huggingface.co/Glimmer-X/TACT-tiny-function-calling-model
+TACT and GigaAM weights are not part of this release.
+
+Static website only
+See engine/NOTICE.txt and voice/NOTICE.txt on the built site for the
+WebAssembly runtimes and repackaged Vosk models. Manrope and IBM Plex Mono
+are distributed under SIL OFL 1.1 in fonts/manrope-license.txt and
+fonts/mono-license.txt. Font subsets come from Fontsource.
+https://fontsource.org/fonts/manrope
+https://fontsource.org/fonts/ibm-plex-mono

@@ -1,0 +1,7900 @@
+{
+  "input_hash": "e2a00917bc3038a3e8051898e0f65fa28b6b2c4d791ce33665165fc1bc881fc3",
+  "summary": {
+    "n": 352,
+    "calls": 128,
+    "negatives": 224,
+    "hits": 49,
+    "selected": 62,
+    "strict": 49,
+    "correct": 239,
+    "neg_attempt": 34,
+    "neg_false": 32,
+    "neg_reject": 190,
+    "neg_foreign": 0,
+    "neg_incomplete": 2,
+    "foreign": 0,
+    "invalid": 0,
+    "multiple": 0,
+    "incomplete": 8,
+    "query_ms": [
+      3.252,
+      7.942
+    ],
+    "bind_ms": [
+      1.542,
+      1.733
+    ],
+    "groups": {
+      "call": {
+        "n": 128,
+        "calls": 128,
+        "negatives": 0,
+        "hits": 49,
+        "selected": 62,
+        "strict": 49,
+        "correct": 49,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 0,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 6
+      },
+      "cancel": {
+        "n": 16,
+        "calls": 0,
+        "negatives": 16,
+        "hits": 0,
+        "selected": 0,
+        "strict": 0,
+        "correct": 10,
+        "neg_attempt": 6,
+        "neg_false": 5,
+        "neg_reject": 10,
+        "neg_foreign": 0,
+        "neg_incomplete": 1,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 1
+      },
+      "missing": {
+        "n": 128,
+        "calls": 0,
+        "negatives": 128,
+        "hits": 0,
+        "selected": 0,
+        "strict": 0,
+        "correct": 121,
+        "neg_attempt": 7,
+        "neg_false": 7,
+        "neg_reject": 121,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0
+      },
+      "near": {
+        "n": 64,
+        "calls": 0,
+        "negatives": 64,
+        "hits": 0,
+        "selected": 0,
+        "strict": 0,
+        "correct": 43,
+        "neg_attempt": 21,
+        "neg_false": 20,
+        "neg_reject": 43,
+        "neg_foreign": 0,
+        "neg_incomplete": 1,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 1
+      },
+      "negated": {
+        "n": 16,
+        "calls": 0,
+        "negatives": 16,
+        "hits": 0,
+        "selected": 0,
+        "strict": 0,
+        "correct": 16,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 16,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0
+      }
+    },
+    "both": 45
+  },
+  "results": [
+    {
+      "id": "drop_anchor-00-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 5.6783,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-04-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3515,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-08-near",
+      "target": "drop_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.063,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-12-cancel",
+      "target": "drop_anchor",
+      "group": "cancel",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 6.0216,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "language_script-00-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4335,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-04-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4503,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-00-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.118,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-04-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0055,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-00-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9362,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-04-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8625,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-08-near",
+      "target": "language_script",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2529,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-12-cancel",
+      "target": "language_script",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0096,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-01-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 7.8937,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-05-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1121,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-09-near",
+      "target": "drop_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2519,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-13-negated",
+      "target": "drop_anchor",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.017,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-01-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2733,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-05-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1795,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-01-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.798,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-05-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.6594,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-01-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7713,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-05-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7472,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-09-near",
+      "target": "language_family",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.17,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-13-negated",
+      "target": "language_family",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.017,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-02-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 7.4056,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-06-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 7.2775,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-10-near",
+      "target": "drop_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3407,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-02-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1947,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-06-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.131,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-02-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.5615,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-06-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7591,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-02-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.6927,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-06-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7427,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-10-near",
+      "target": "crossword_reveal_letter",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 8.2692,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "drop_anchor-03-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.848,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-07-call",
+      "target": "drop_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9881,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-11-near",
+      "target": "drop_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 7.1462,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "retreat_piece-03-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.257,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-07-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3891,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-03-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.643,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "drop_anchor-07-missing",
+      "target": "drop_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7157,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-03-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7328,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-07-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8545,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-11-near",
+      "target": "retreat_piece",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "player",
+          "spaces": 2
+        }
+      },
+      "ms": 7.2335,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "weigh_anchor-00-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "weigh_anchor",
+        "arguments": {}
+      },
+      "ms": 6.4179,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-04-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "weigh_anchor",
+        "arguments": {}
+      },
+      "ms": 6.4545,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-08-near",
+      "target": "weigh_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0115,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-12-cancel",
+      "target": "weigh_anchor",
+      "group": "cancel",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 6.345,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "language_family-00-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3422,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-04-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0682,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-00-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.6938,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-04-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7114,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-00-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8712,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-04-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7682,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-08-near",
+      "target": "language_family",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1375,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-12-cancel",
+      "target": "language_family",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.013,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-01-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8327,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-05-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "weigh_anchor",
+        "arguments": {}
+      },
+      "ms": 7.553,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-09-near",
+      "target": "weigh_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0424,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-13-negated",
+      "target": "weigh_anchor",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0162,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-01-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1671,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-05-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1692,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-01-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.64,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-05-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7725,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-01-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7714,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-05-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8333,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-09-near",
+      "target": "language_script",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "language_script",
+        "arguments": {
+          "language": "write"
+        }
+      },
+      "ms": 7.5139,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "language_script-13-negated",
+      "target": "language_script",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0173,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-02-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3005,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-06-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "drop_anchor",
+        "arguments": {}
+      },
+      "ms": 7.9192,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-10-near",
+      "target": "weigh_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2107,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-02-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1222,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-06-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4824,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-02-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8544,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-06-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7901,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-02-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7235,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-06-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8913,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-10-near",
+      "target": "crossword_reveal_word",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 7.9723,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "weigh_anchor-03-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4734,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-07-call",
+      "target": "weigh_anchor",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "weigh_anchor",
+        "arguments": {}
+      },
+      "ms": 6.7938,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-11-near",
+      "target": "weigh_anchor",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1072,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-03-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0803,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-07-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3882,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-03-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.941,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "weigh_anchor-07-missing",
+      "target": "weigh_anchor",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7648,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-03-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7058,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-07-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.936,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-11-near",
+      "target": "advance_piece",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3185,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-00-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_letter",
+        "arguments": {}
+      },
+      "ms": 6.8252,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-04-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_letter",
+        "arguments": {}
+      },
+      "ms": 7.1031,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-08-near",
+      "target": "crossword_reveal_letter",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_letter",
+        "arguments": {}
+      },
+      "ms": 6.9131,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "crossword_reveal_letter-12-cancel",
+      "target": "crossword_reveal_letter",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0141,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-00-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2638,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-04-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2481,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-00-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8269,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-04-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.869,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-00-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "fox",
+          "spaces": 6
+        }
+      },
+      "ms": 6.8749,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-04-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "turtle",
+          "spaces": 7
+        }
+      },
+      "ms": 7.1301,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-08-near",
+      "target": "retreat_piece",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3319,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-12-cancel",
+      "target": "retreat_piece",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0147,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-01-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1344,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-05-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0371,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-09-near",
+      "target": "crossword_reveal_letter",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1566,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-13-negated",
+      "target": "crossword_reveal_letter",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0183,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-01-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0285,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-05-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3215,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-01-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7793,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-05-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.6683,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-01-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "flag_test_question",
+        "arguments": {
+          "question": 12
+        }
+      },
+      "ms": 7.5725,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-05-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8924,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-09-near",
+      "target": "flag_test_question",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2302,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-13-negated",
+      "target": "flag_test_question",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0155,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-03-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2785,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-07-call",
+      "target": "crossword_reveal_letter",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_letter",
+        "arguments": {}
+      },
+      "ms": 7.8145,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-11-near",
+      "target": "crossword_reveal_letter",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.132,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-03-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4981,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-07-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.214,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-03-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8622,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_letter-07-missing",
+      "target": "crossword_reveal_letter",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7979,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-03-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 5
+        }
+      },
+      "ms": 6.1423,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-07-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7773,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-11-near",
+      "target": "split_class_group_count",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1678,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-00-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 6.7991,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-04-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0225,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-08-near",
+      "target": "crossword_reveal_word",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 6.6136,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "crossword_reveal_word-12-cancel",
+      "target": "crossword_reveal_word",
+      "group": "cancel",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 7.0686,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "advance_piece-00-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1374,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-04-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0281,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-00-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8148,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-04-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7208,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-00-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "advance_piece",
+        "arguments": {
+          "piece": "dragon",
+          "spaces": 3
+        }
+      },
+      "ms": 5.9926,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "advance_piece-04-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "advance_piece",
+        "arguments": {
+          "piece": "owl",
+          "spaces": 4
+        }
+      },
+      "ms": 7.0755,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "advance_piece-08-near",
+      "target": "advance_piece",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "advance_piece",
+        "arguments": {
+          "piece": "dragon",
+          "spaces": 3
+        }
+      },
+      "ms": 7.6755,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "advance_piece-12-cancel",
+      "target": "advance_piece",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9622,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-01-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 5.8207,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-05-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 5.6202,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-09-near",
+      "target": "crossword_reveal_word",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2316,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-13-negated",
+      "target": "crossword_reveal_word",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0198,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-01-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2351,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-05-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1637,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-01-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8058,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-05-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7455,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-01-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 4
+        }
+      },
+      "ms": 7.2558,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-05-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8883,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-09-near",
+      "target": "clear_test_answer",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1945,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-13-negated",
+      "target": "clear_test_answer",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0172,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-03-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1595,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-07-call",
+      "target": "crossword_reveal_word",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_word",
+        "arguments": {}
+      },
+      "ms": 8.2147,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-11-near",
+      "target": "crossword_reveal_word",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1548,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-03-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1425,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-07-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_count",
+        "arguments": {
+          "groups": 7
+        }
+      },
+      "ms": 8.127,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "crossword_reveal_word-03-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9225,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "crossword_reveal_word-07-missing",
+      "target": "crossword_reveal_word",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "crossword_reveal_letter",
+        "arguments": {}
+      },
+      "ms": 5.7808,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "split_class_group_size-03-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 8
+        }
+      },
+      "ms": 5.9901,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-07-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 7
+        }
+      },
+      "ms": 6.4895,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-11-near",
+      "target": "split_class_group_size",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 5
+        }
+      },
+      "ms": 6.1949,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "language_family-02-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1006,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-06-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6172,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-10-near",
+      "target": "language_family",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "language_script",
+        "arguments": {
+          "language": "most"
+        }
+      },
+      "ms": 8.592,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "rentals_by_station-02-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 4.0369,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-06-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5262,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-02-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8325,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-06-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8709,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-02-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "tube"
+        }
+      },
+      "ms": 6.6991,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-06-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "richmond"
+        }
+      },
+      "ms": 6.4112,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-10-near",
+      "target": "rentals_by_station",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.8182,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-03-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3014,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-07-call",
+      "target": "language_family",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1826,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-11-near",
+      "target": "language_family",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0431,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-03-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.7362,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-07-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.539,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-03-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9043,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_family-07-missing",
+      "target": "language_family",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8083,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-03-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9106,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-07-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9379,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-11-near",
+      "target": "room_dusk_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "enabled": false
+        }
+      },
+      "ms": 7.7899,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-02-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3683,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-06-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1521,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-10-near",
+      "target": "language_script",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0282,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-02-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "area"
+        }
+      },
+      "ms": 7.3113,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "rentals_by_district-06-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2526,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-02-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9454,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-06-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8835,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-02-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "area"
+        }
+      },
+      "ms": 7.2622,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-06-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "area"
+        }
+      },
+      "ms": 7.303,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-10-near",
+      "target": "rentals_by_district",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "flat"
+        }
+      },
+      "ms": 8.1249,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "language_script-03-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2341,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-07-call",
+      "target": "language_script",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1969,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-11-near",
+      "target": "language_script",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1841,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-03-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4147,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-07-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6115,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-03-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8426,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "language_script-07-missing",
+      "target": "language_script",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8036,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-03-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9007,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-07-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "room": "bedroom",
+          "enabled": true
+        }
+      },
+      "ms": 7.7724,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-11-near",
+      "target": "room_motion_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3566,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-00-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "brixton"
+        }
+      },
+      "ms": 6.8928,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-04-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "area"
+        }
+      },
+      "ms": 6.769,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-08-near",
+      "target": "rentals_by_district",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "sale"
+        }
+      },
+      "ms": 6.7242,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "rentals_by_district-12-cancel",
+      "target": "rentals_by_district",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0128,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-00-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6986,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-04-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 10.7328,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-00-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4357,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-04-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "area"
+        }
+      },
+      "ms": 7.6433,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "room_motion_lighting-00-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "enabled": true
+        }
+      },
+      "ms": 7.8973,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-04-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4043,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-08-near",
+      "target": "room_motion_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3296,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-12-cancel",
+      "target": "room_motion_lighting",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.016,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-01-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "westminster"
+        }
+      },
+      "ms": 8.681,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-05-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "interested"
+        }
+      },
+      "ms": 9.4119,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-09-near",
+      "target": "rentals_by_district",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "westminster"
+        }
+      },
+      "ms": 8.8255,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "rentals_by_district-13-negated",
+      "target": "rentals_by_district",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0295,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-01-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.8316,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-05-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.803,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-01-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5038,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-05-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0948,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-01-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "tiger",
+          "spaces": 4
+        }
+      },
+      "ms": 8.0828,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-05-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "badger",
+          "spaces": 5
+        }
+      },
+      "ms": 8.613,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-09-near",
+      "target": "retreat_piece",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.709,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-13-negated",
+      "target": "retreat_piece",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0212,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-03-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "pimlico"
+        }
+      },
+      "ms": 8.1297,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-07-call",
+      "target": "rentals_by_district",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_district",
+        "arguments": {
+          "district": "knightsbridge"
+        }
+      },
+      "ms": 6.8502,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-11-near",
+      "target": "rentals_by_district",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4795,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-03-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.565,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-07-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1359,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_district-03-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "pimlico"
+        }
+      },
+      "ms": 7.1963,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "rentals_by_district-07-missing",
+      "target": "rentals_by_district",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2261,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-03-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0426,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-07-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7936,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-11-near",
+      "target": "flag_test_question",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6482,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-00-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "tube"
+        }
+      },
+      "ms": 7.6733,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-04-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2715,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-08-near",
+      "target": "rentals_by_station",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "hampstead"
+        }
+      },
+      "ms": 7.9704,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "rentals_by_station-12-cancel",
+      "target": "rentals_by_station",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0121,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-00-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4717,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-04-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4092,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-00-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.011,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-04-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7935,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-00-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0628,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-04-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_dusk_lighting",
+        "arguments": {
+          "enabled": true
+        }
+      },
+      "ms": 6.9596,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-08-near",
+      "target": "room_dusk_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2832,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-12-cancel",
+      "target": "room_dusk_lighting",
+      "group": "cancel",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_dusk_lighting",
+        "arguments": {
+          "enabled": true
+        }
+      },
+      "ms": 6.5483,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-01-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "brixton"
+        }
+      },
+      "ms": 6.9405,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-05-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5361,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-09-near",
+      "target": "rentals_by_station",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "brixton"
+        }
+      },
+      "ms": 6.8567,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "rentals_by_station-13-negated",
+      "target": "rentals_by_station",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0198,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-01-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "go",
+          "spaces": 5
+        }
+      },
+      "ms": 6.8895,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "advance_piece-05-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5085,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-01-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0732,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-05-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0614,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-01-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "advance_piece",
+        "arguments": {
+          "piece": "go",
+          "spaces": 5
+        }
+      },
+      "ms": 7.0892,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "advance_piece-05-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9445,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-09-near",
+      "target": "advance_piece",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4658,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-13-negated",
+      "target": "advance_piece",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0183,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-03-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "rentals_by_station",
+        "arguments": {
+          "station": "underground"
+        }
+      },
+      "ms": 7.856,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-07-call",
+      "target": "rentals_by_station",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.8615,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-11-near",
+      "target": "rentals_by_station",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6042,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-03-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6259,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-07-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5561,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-03-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.013,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "rentals_by_station-07-missing",
+      "target": "rentals_by_station",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6547,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-03-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 7
+        }
+      },
+      "ms": 7.8227,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-07-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 2
+        }
+      },
+      "ms": 7.8205,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-11-near",
+      "target": "clear_test_answer",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 7
+        }
+      },
+      "ms": 8.0437,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "flag_test_question-00-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "flag_test_question",
+        "arguments": {
+          "question": 7
+        }
+      },
+      "ms": 6.377,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-04-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "flag_test_question",
+        "arguments": {
+          "question": 23
+        }
+      },
+      "ms": 5.892,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-08-near",
+      "target": "flag_test_question",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.105,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-12-cancel",
+      "target": "flag_test_question",
+      "group": "cancel",
+      "prediction": {
+        "status": "call",
+        "tool": "flag_test_question",
+        "arguments": {
+          "question": 16
+        }
+      },
+      "ms": 5.4434,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "split_class_group_count-00-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1271,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-04-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2723,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-00-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8543,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-04-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.762,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-00-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_count",
+        "arguments": {
+          "groups": 4
+        }
+      },
+      "ms": 5.7992,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-04-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8685,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-08-near",
+      "target": "split_class_group_count",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5795,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-12-cancel",
+      "target": "split_class_group_count",
+      "group": "cancel",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_count",
+        "arguments": {
+          "groups": 8
+        }
+      },
+      "ms": 7.7254,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "flag_test_question-02-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "flag_test_question",
+        "arguments": {
+          "question": 4
+        }
+      },
+      "ms": 6.2755,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-06-call",
+      "target": "flag_test_question",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "flag_test_question",
+        "arguments": {
+          "question": 2
+        }
+      },
+      "ms": 6.5341,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-10-near",
+      "target": "flag_test_question",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9623,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-02-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4253,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-06-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5546,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-02-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8732,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "flag_test_question-06-missing",
+      "target": "flag_test_question",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8559,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-02-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "room_dusk_lighting",
+        "arguments": {
+          "room": "kitchen",
+          "enabled": false
+        }
+      },
+      "ms": 7.128,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-06-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.2098,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-10-near",
+      "target": "room_dusk_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3237,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-00-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 9
+        }
+      },
+      "ms": 6.9661,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-04-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4762,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-08-near",
+      "target": "clear_test_answer",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 9
+        }
+      },
+      "ms": 6.886,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "clear_test_answer-12-cancel",
+      "target": "clear_test_answer",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0122,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-00-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0572,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-04-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9528,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-00-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7716,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-04-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8718,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-00-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_count",
+        "arguments": {
+          "groups": 4
+        }
+      },
+      "ms": 6.4223,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-04-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_count",
+        "arguments": {
+          "groups": 2
+        }
+      },
+      "ms": 7.1283,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-08-near",
+      "target": "split_class_group_size",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3393,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-12-cancel",
+      "target": "split_class_group_size",
+      "group": "cancel",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0137,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-02-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 23
+        }
+      },
+      "ms": 8.0745,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-06-call",
+      "target": "clear_test_answer",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_test_answer",
+        "arguments": {
+          "question": 16
+        }
+      },
+      "ms": 6.4972,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-10-near",
+      "target": "clear_test_answer",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1772,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-02-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4461,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-06-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4501,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-02-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8213,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_test_answer-06-missing",
+      "target": "clear_test_answer",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9473,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-02-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "room": "kitchen",
+          "enabled": true
+        }
+      },
+      "ms": 7.3318,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-06-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "enabled": false
+        }
+      },
+      "ms": 6.5335,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-10-near",
+      "target": "room_motion_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.6077,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-01-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 6
+        }
+      },
+      "ms": 7.1099,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-05-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 2
+        }
+      },
+      "ms": 6.7362,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-09-near",
+      "target": "split_class_group_count",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 6
+        }
+      },
+      "ms": 7.6307,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "split_class_group_count-13-negated",
+      "target": "split_class_group_count",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.029,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-01-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.661,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-05-missing",
+      "target": "room_motion_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.7269,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-01-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0856,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-05-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8607,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-01-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "enabled": false
+        }
+      },
+      "ms": 6.7981,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-05-call",
+      "target": "room_motion_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "enabled": true
+        }
+      },
+      "ms": 7.4895,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-09-near",
+      "target": "room_motion_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.3665,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_motion_lighting-13-negated",
+      "target": "room_motion_lighting",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0205,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-02-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1449,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-06-call",
+      "target": "split_class_group_count",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 7
+        }
+      },
+      "ms": 7.7553,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-10-near",
+      "target": "split_class_group_count",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4831,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-02-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.126,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-06-missing",
+      "target": "advance_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "turtle",
+          "spaces": 8
+        }
+      },
+      "ms": 7.8569,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "split_class_group_count-02-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.929,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_count-06-missing",
+      "target": "split_class_group_count",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9364,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-02-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.8349,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "advance_piece-06-call",
+      "target": "advance_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "advance_piece",
+        "arguments": {
+          "piece": "turtle",
+          "spaces": 8
+        }
+      },
+      "ms": 6.4868,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "advance_piece-10-near",
+      "target": "advance_piece",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "advance_piece",
+        "arguments": {
+          "piece": "spaces",
+          "spaces": 2
+        }
+      },
+      "ms": 7.2117,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "split_class_group_size-01-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 3
+        }
+      },
+      "ms": 7.7477,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-05-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4548,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-09-near",
+      "target": "split_class_group_size",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0382,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-13-negated",
+      "target": "split_class_group_size",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.017,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-01-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.5007,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-05-missing",
+      "target": "room_dusk_lighting",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.4405,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-01-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.989,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-05-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.9278,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-01-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "incomplete",
+        "tool": "room_motion_lighting",
+        "arguments": {
+          "enabled": true
+        }
+      },
+      "ms": 7.2811,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": true,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-05-call",
+      "target": "room_dusk_lighting",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.062,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-09-near",
+      "target": "room_dusk_lighting",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.1639,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "room_dusk_lighting-13-negated",
+      "target": "room_dusk_lighting",
+      "group": "negated",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 0.0204,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-02-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.917,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-06-call",
+      "target": "split_class_group_size",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 5
+        }
+      },
+      "ms": 8.176,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-10-near",
+      "target": "split_class_group_size",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "split_class_group_size",
+        "arguments": {
+          "size": 2
+        }
+      },
+      "ms": 7.97,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "retreat_piece-02-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0846,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-06-missing",
+      "target": "retreat_piece",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.0978,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-02-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.6936,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "split_class_group_size-06-missing",
+      "target": "split_class_group_size",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 2.7681,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-02-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "owl",
+          "spaces": 3
+        }
+      },
+      "ms": 6.7222,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-06-call",
+      "target": "retreat_piece",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "retreat_piece",
+        "arguments": {
+          "piece": "hare",
+          "spaces": 1
+        }
+      },
+      "ms": 6.5425,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "retreat_piece-10-near",
+      "target": "retreat_piece",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 3.133,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    }
+  ]
+}

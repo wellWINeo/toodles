@@ -1,0 +1,122 @@
+[
+  {
+    "audio": "slurp-227.wav",
+    "seconds": 2.432,
+    "compute_ms": 116.41,
+    "rtf": 0.04787,
+    "frames": 69,
+    "chunks": 9,
+    "first_text_s": 1.42,
+    "transcript": "light up with the lights in the kitchen"
+  },
+  {
+    "audio": "slurp-813.wav",
+    "seconds": 6.208,
+    "compute_ms": 259.941,
+    "rtf": 0.04187,
+    "frames": 164,
+    "chunks": 21,
+    "first_text_s": 2.38,
+    "transcript": "said the living room liing through fifty per cent"
+  },
+  {
+    "audio": "slurp-860.wav",
+    "seconds": 3.17,
+    "compute_ms": 135.631,
+    "rtf": 0.04279,
+    "frames": 88,
+    "chunks": 11,
+    "first_text_s": 1.42,
+    "transcript": "onlyli toed the lights off in the baroom"
+  },
+  {
+    "audio": "slurp-4310.wav",
+    "seconds": 4.8633125,
+    "compute_ms": 208.002,
+    "rtf": 0.04277,
+    "frames": 130,
+    "chunks": 17,
+    "first_text_s": 2.7,
+    "transcript": "sir the light ofly ra"
+  },
+  {
+    "audio": "slurp-5582.wav",
+    "seconds": 2.3036875,
+    "compute_ms": 111.13,
+    "rtf": 0.04824,
+    "frames": 66,
+    "chunks": 9,
+    "first_text_s": 1.42,
+    "transcript": "turn not kiten light"
+  },
+  {
+    "audio": "slurp-6329.wav",
+    "seconds": 3.072,
+    "compute_ms": 145.605,
+    "rtf": 0.0474,
+    "frames": 85,
+    "chunks": 11,
+    "first_text_s": 0.78,
+    "transcript": "no lights in the kitchen"
+  },
+  {
+    "audio": "slurp-7376.wav",
+    "seconds": 1.856,
+    "compute_ms": 86.179,
+    "rtf": 0.04643,
+    "frames": 55,
+    "chunks": 7,
+    "first_text_s": 1.1,
+    "transcript": "of the lights in the kitchen"
+  },
+  {
+    "audio": "slurp-8347.wav",
+    "seconds": 2.24,
+    "compute_ms": 100.033,
+    "rtf": 0.04466,
+    "frames": 64,
+    "chunks": 8,
+    "first_text_s": 0.78,
+    "transcript": "piiaton off his lights off"
+  },
+  {
+    "audio": "slurp-9646.wav",
+    "seconds": 2.304,
+    "compute_ms": 112.164,
+    "rtf": 0.04868,
+    "frames": 66,
+    "chunks": 9,
+    "first_text_s": 0.78,
+    "transcript": "lower volume by fifty per cent"
+  },
+  {
+    "audio": "slurp-9801.wav",
+    "seconds": 1.28,
+    "compute_ms": 62.017,
+    "rtf": 0.04845,
+    "frames": 40,
+    "chunks": 5,
+    "first_text_s": 1.1,
+    "transcript": "shall i better rem"
+  },
+  {
+    "audio": "slurp-9820.wav",
+    "seconds": 2.176,
+    "compute_ms": 98.681,
+    "rtf": 0.04535,
+    "frames": 63,
+    "chunks": 8,
+    "first_text_s": 1.42,
+    "transcript": "turn the kitchen lights off"
+  },
+  {
+    "audio": "slurp-10285.wav",
+    "seconds": 2.3036875,
+    "compute_ms": 111.031,
+    "rtf": 0.0482,
+    "frames": 66,
+    "chunks": 9,
+    "first_text_s": 0.78,
+    "transcript": "chain volume with thirty five the son"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "models": {
+    "en": {
+      "tag": "recent",
+      "source": "58b6252c56741cab1a51cd5cdfcb71cc6b9ec449d220e5480b7689cd61da3974"
+    },
+    "ru": {
+      "tag": "recent",
+      "source": "712dea5cdeab11e09894b0873c31f2cbfd2e8b7fb75278fcb2aa5b7e9bdc5264"
+    }
+  },
+  "sizes": {
+    "results/models/choice20/en.npz": 44842,
+    "results/models/choice20/ru.npz": 44934,
+    "results/models/small20/en.xz": 695672,
+    "results/models/small20/ru.xz": 661392,
+    "results/models/slots20/en.npz": 14585,
+    "results/models/slots20/ru.npz": 14628,
+    "results/models/relation20/en.xz": 146792,
+    "results/models/relation20/ru.xz": 118708,
+    "results/models/choice24/en.npz": 73591,
+    "results/models/choice24/ru.npz": 73731
+  },
+  "bytes": 1888875,
+  "extra_source": 200357,
+  "primary": "strict",
+  "hashes": {
+    "benchmarks/pair24.py": "225ef3125605e2e7853a9a4f9972553d72850b99e293b44dd3dc443d72f14397",
+    "benchmarks/difference24.py": "362fab40c7dcae9302c257d93614793ad1edf7772e4e6caffc3799b22c92b8e5",
+    "benchmarks/facets24.py": "76c01e0de4311ba36a6c5a5fc890fd57453cf2ab5f45fd13fc997dbdf10a550b",
+    "benchmarks/collect24.py": "8b99ef6c13d3e235370cc0ff1597326b2e5e4c233d4b2168032b450499005328",
+    "benchmarks/fit24.py": "af03387e3b78cadfd80e7051496ee3f67a306ad6a28829be02ee6ddc966f84c1",
+    "benchmarks/cal24.py": "33061df6343645cd9b10ccaf1b425078af31ecd6bd0dec5266813c8addddcea8",
+    "benchmarks/dev24.py": "f2e7708bc9ff6c08f9a89599aa9e39501b19fb9306e03072ac3f58b79ddd0fb8",
+    "benchmarks/freeze24.py": "4f043b538801e076202881ad6784bc0305ae0666d42f3f3f032a43b6bd52cb86",
+    "benchmarks/contexts24.py": "9e945b3af50ee6519bab4cbf16f3559b77c0b5f414ff07b2fd64b0cfea9d484b",
+    "benchmarks/rules24.py": "60ed9669328724b8f96f2500f778c4810a99098f9860932dfaf9cd351cb23ba1",
+    "docs/protocol24.md": "7b36a42f78fddbfb45b6513949feedeb8d0712967967cf90ca18c81a866c41d1",
+    "results/exp24/dev-en.json": "fc68dae0ad62f960af27d398d2bac61c4be669cf6ac7f458b47386b1080e4473",
+    "results/exp24/dev-ru.json": "8932e97358ebc73dd3b2e18fdd06ec7c08f36619155a063e168dd1a22cf83e8d",
+    "results/exp22/frozen.json": "b974b888b7960a068df40e1b35e82e4008c7e4424cb7850e7037e375b8cf9c54",
+    "results/models/ablation24/en-direct.npz": "28b65d7195e8911ac1e28bcc8fd65eab6c246cd117dca04fcfc64b505606eca7",
+    "results/models/ablation24/en-lean.npz": "23fec192937390c62bdd1f2b7a81ed0d7039e3be1630c67c86300b991647161d",
+    "results/models/ablation24/en-nofacets.npz": "d3db18a9a951f9b2aa4d82b29f2c5fc7cb581a8dd3c35a2a8052f15061961b81",
+    "results/models/ablation24/en-presence.npz": "49047b86a92c28a377feb0de64afc9a4f8f46e380f15a02187bbabfdcd77b09a",
+    "results/models/ablation24/en-recent.npz": "bced91cfc64ed28db2d3cf9899f68202e6c8b5b68f3d7764bc6a71fa15521a6d",
+    "results/models/ablation24/en-scope.npz": "45c8a465414ffd53ce859d02c3c12c0852327020e0b61984a53921dee37a0a2b",
+    "results/models/ablation24/en-uncoupled.npz": "93f8a8859c9ed4573f7194c2e536cc54dfd8a9d97a7c53344f1ae5a8c8f194b7",
+    "results/models/ablation24/ru-direct.npz": "a3b98ce4d7f4082238bf428eb0212ccccca7c415ff18520616b5869f47265e3d",
+    "results/models/ablation24/ru-lean.npz": "9d4471b5de6ed65ffb81b984e271fc1f8209e8a8e073090121c503d9b99fa61b",
+    "results/models/ablation24/ru-nofacets.npz": "cbd4b71f54fe52e43e044cad1a7bd1d162cf8ab35d06b0e81c20165364ec6a5c",
+    "results/models/ablation24/ru-presence.npz": "d86effe539c1830b33473958cfb0550f90704d5b96a18e061af93bb86b1d3e91",
+    "results/models/ablation24/ru-recent.npz": "a6ff08d06b34d33af8dc1401db0eb33c45572f2b7f098aac1cd9147200b7102f",
+    "results/models/ablation24/ru-scope.npz": "9367f9fae8e0816c3703256a179fae139e1d20df2bc53382a407aef29656702b",
+    "results/models/ablation24/ru-uncoupled.npz": "5fb5460fcef7af3703d6b416e8eb6f3a6d41aa4e97f1137720f036681aa9219b",
+    "results/models/choice20/en.npz": "cb0db2a059ea52f98037e5abafe3f9c17247c4f6208d4b00f943f63e6bf1d563",
+    "results/models/choice20/ru.npz": "3b26a422fee489814bf7abbe4954a15d05d6aa1876e76eeb9457ac6679a60803",
+    "results/models/small20/en.xz": "dac273fbd3b3c00f55c792f117c39d506c712ed46a2c7ac97466229cbd883904",
+    "results/models/small20/ru.xz": "38b946eb671011ea15a80bb87c506e9dcd4e4df1dbd149c4d303924535a9db3f",
+    "results/models/slots20/en.npz": "cb5d949bec5b349fbac87869312aed8f16ad2a06eb8e1488f21f3a2da5a742ca",
+    "results/models/slots20/ru.npz": "4480a0963f1282a4094be40cf7cb6690b2941e4383d20fae8385cd8fe8126a97",
+    "results/models/relation20/en.xz": "33b354dd4e128559b9fc2e0d64960018e50ea2a6ac0e0719c22e26d9e9e50daf",
+    "results/models/relation20/ru.xz": "d54b228e3206b1e16c24ce87cbf2227c8df2c43950f0f5f376cfe0071172c7d4",
+    "results/models/choice24/en.npz": "bced91cfc64ed28db2d3cf9899f68202e6c8b5b68f3d7764bc6a71fa15521a6d",
+    "results/models/choice24/ru.npz": "a6ff08d06b34d33af8dc1401db0eb33c45572f2b7f098aac1cd9147200b7102f"
+  }
+}

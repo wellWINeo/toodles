@@ -1,0 +1,3599 @@
+{
+  "30": {
+    "ru": {
+      "backend": "ctc",
+      "sample": {
+        "expected": {
+          "status": "call",
+          "tool": "set_timer",
+          "arguments": {
+            "seconds": 600
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 2314.8,
+        "first": 1,
+        "file": "golos-0-736.wav",
+        "sha256_pcm": "91986fce76a1c45746753a21d3a7d4cd769c375c83227d5a6fcfd8d9d6bf6a6a",
+        "duration_ms": 2575.6875,
+        "held_after_ms": 2060.5,
+        "held_at_ms": 2062.6,
+        "draft_before_hold": true,
+        "before_tail": 10,
+        "tail_sent_ms": 2314.8,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "с",
+            "audio_ms": 320,
+            "received_ms": 529.6
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "сбер",
+            "audio_ms": 480,
+            "received_ms": 634.6
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 0.015,
+            "trace": {
+              "reason": "empty",
+              "candidates": [],
+              "passes": []
+            },
+            "received_ms": 635.4,
+            "audio_ms": 480
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "сбер по",
+            "audio_ms": 640,
+            "received_ms": 738.7
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер по",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 2,
+            "final": false,
+            "ms": 3.992,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "get_local_time",
+                  "score": -2.075438089108966,
+                  "independent": -3.1272207726879686
+                },
+                {
+                  "name": "get_weather",
+                  "score": -2.1575419257689314,
+                  "independent": -3.1272207726879686
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -2.448386796748098,
+                  "independent": -3.195380930921127
+                }
+              ],
+              "passes": [],
+              "input": "по",
+              "soft": true,
+              "query": "по",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.1667724847117356,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 740.0,
+            "audio_ms": 640
+          },
+          {
+            "type": "transcript",
+            "revision": 3,
+            "transcript": "сбер поста",
+            "audio_ms": 800,
+            "received_ms": 889.8
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поста",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 3,
+            "final": false,
+            "ms": 4.382,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "list_alarms",
+                  "score": -3.785102391593966,
+                  "independent": -4.537296608781734
+                },
+                {
+                  "name": "define_word",
+                  "score": -4.184490947738982,
+                  "independent": -2.191904262833684
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -4.263006023226407,
+                  "independent": -2.9125507269558364
+                }
+              ],
+              "passes": [],
+              "input": "поста",
+              "soft": true,
+              "query": "поста",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 891.0,
+            "audio_ms": 800
+          },
+          {
+            "type": "transcript",
+            "revision": 4,
+            "transcript": "сбер поставь",
+            "audio_ms": 960,
+            "received_ms": 1088.2
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 4,
+            "final": false,
+            "ms": 4.111,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "list_alarms",
+                  "score": -2.9275173768987672,
+                  "independent": -3.333128865218554
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -4.603572012697807,
+                  "independent": -4.130358399540047
+                },
+                {
+                  "name": "get_weather",
+                  "score": -5.052257835456505,
+                  "independent": -4.163180111140909
+                }
+              ],
+              "passes": [],
+              "input": "поставь",
+              "soft": true,
+              "query": "поставь",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.1667724847117356,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1089.4,
+            "audio_ms": 960
+          },
+          {
+            "type": "transcript",
+            "revision": 5,
+            "transcript": "сбер поставь тай",
+            "audio_ms": 1120,
+            "received_ms": 1238.2
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь тай",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 5,
+            "final": false,
+            "ms": 4.634,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "get_local_time",
+                  "score": -3.7622365258195245,
+                  "independent": -2.4093763114009166
+                },
+                {
+                  "name": "define_word",
+                  "score": -4.426653692143162,
+                  "independent": -2.8039856390637254
+                },
+                {
+                  "name": "set_timer",
+                  "score": -5.007167411244669,
+                  "independent": -3.41223873231766
+                }
+              ],
+              "passes": [],
+              "input": "поставь тай",
+              "soft": true,
+              "query": "поставь тай",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1239.3,
+            "audio_ms": 1120
+          },
+          {
+            "type": "transcript",
+            "revision": 6,
+            "transcript": "сбер поставь таймер",
+            "audio_ms": 1280,
+            "received_ms": 1389.3
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 6,
+            "final": false,
+            "ms": 4.469,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": -3.412781240810965,
+                  "independent": -1.2033602873547096
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -5.10018131572366,
+                  "independent": -3.6215019483617477
+                },
+                {
+                  "name": "get_weather",
+                  "score": -6.303185548187548,
+                  "independent": -3.9359579610777415
+                }
+              ],
+              "passes": [],
+              "input": "поставь таймер",
+              "soft": true,
+              "query": "поставь таймер",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1390.1,
+            "audio_ms": 1280
+          },
+          {
+            "type": "transcript",
+            "revision": 7,
+            "transcript": "сбер поставь таймер на",
+            "audio_ms": 1440,
+            "received_ms": 1558.9
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 7,
+            "final": false,
+            "ms": 4.279,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": -3.412781240810965,
+                  "independent": -1.2033602873547096
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -5.10018131572366,
+                  "independent": -3.6215019483617477
+                },
+                {
+                  "name": "get_weather",
+                  "score": -6.303185548187548,
+                  "independent": -3.9359579610777415
+                }
+              ],
+              "passes": [],
+              "input": "поставь таймер на",
+              "soft": true,
+              "query": "поставь таймер на",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1560.0,
+            "audio_ms": 1440
+          },
+          {
+            "type": "transcript",
+            "revision": 8,
+            "transcript": "сбер поставь таймер на деся",
+            "audio_ms": 1600,
+            "received_ms": 1693.2
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на деся",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 8,
+            "final": false,
+            "ms": 4.887,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": -4.932822195359843,
+                  "independent": -3.1800648349502634
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -6.116918884224559,
+                  "independent": -5.005237612538911
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -6.61219397305135,
+                  "independent": -5.831748262793797
+                }
+              ],
+              "passes": [],
+              "input": "поставь таймер на деся",
+              "soft": true,
+              "query": "поставь таймер на деся",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1694.3,
+            "audio_ms": 1600
+          },
+          {
+            "type": "transcript",
+            "revision": 9,
+            "transcript": "сбер поставь таймер на десять м",
+            "audio_ms": 1760,
+            "received_ms": 1897.3
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять м",
+            "prediction": {
+              "status": "incomplete",
+              "tool": "set_timer",
+              "arguments": {}
+            },
+            "revision": 9,
+            "final": false,
+            "ms": 36.624,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 2.7519623269144047,
+                  "independent": 2.24115523186803
+                },
+                {
+                  "name": "set_volume",
+                  "score": -8.081174660043542,
+                  "independent": -5.609593121372439
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -9.743263628907815,
+                  "independent": -8.069238116225469
+                }
+              ],
+              "passes": [
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 10
+                },
+                {
+                  "seconds": 10
+                },
+                {
+                  "seconds": 10
+                }
+              ],
+              "input": "поставь таймер на десять м",
+              "soft": true,
+              "query": "поставь таймер на десять м",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1930.5,
+            "audio_ms": 1760
+          },
+          {
+            "type": "transcript",
+            "revision": 10,
+            "transcript": "сбер поставь таймер на десять мину",
+            "audio_ms": 1920,
+            "received_ms": 2040.1
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять мину",
+            "prediction": {
+              "status": "incomplete",
+              "tool": "set_timer",
+              "arguments": {}
+            },
+            "revision": 10,
+            "final": false,
+            "ms": 10.527,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 1.2864097600892799,
+                  "independent": 1.259237711437804
+                },
+                {
+                  "name": "set_volume",
+                  "score": -8.081228082497223,
+                  "independent": -5.708740919295311
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -10.017504664304093,
+                  "independent": -8.069238116225469
+                }
+              ],
+              "passes": [
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                }
+              ],
+              "input": "поставь таймер на десять мину",
+              "soft": true,
+              "query": "поставь таймер на десять мину",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2046.9,
+            "audio_ms": 1920
+          },
+          {
+            "type": "transcript",
+            "revision": 11,
+            "transcript": "сбер поставь таймер на десять минут",
+            "audio_ms": 2080,
+            "received_ms": 2402.4
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять минут",
+            "prediction": {
+              "status": "call",
+              "tool": "set_timer",
+              "arguments": {
+                "seconds": 600
+              }
+            },
+            "revision": 11,
+            "final": false,
+            "ms": 10.285,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 2.1129544618613547,
+                  "independent": 1.7846674720777949
+                },
+                {
+                  "name": "set_volume",
+                  "score": -10.34667265974255,
+                  "independent": -7.878307130484723
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -10.856839679224258,
+                  "independent": -8.361471203929533
+                }
+              ],
+              "passes": [
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                }
+              ],
+              "input": "поставь таймер на десять минут",
+              "soft": true,
+              "query": "поставь таймер на десять минут",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2408.1,
+            "audio_ms": 2080
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять минут",
+            "prediction": {
+              "status": "call",
+              "tool": "set_timer",
+              "arguments": {
+                "seconds": 600
+              }
+            },
+            "revision": 11,
+            "final": true,
+            "ms": 10.285,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 2.1129544618613547,
+                  "independent": 1.7846674720777949
+                },
+                {
+                  "name": "set_volume",
+                  "score": -10.34667265974255,
+                  "independent": -7.878307130484723
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -10.856839679224258,
+                  "independent": -8.361471203929533
+                }
+              ],
+              "passes": [
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                }
+              ],
+              "input": "поставь таймер на десять минут",
+              "soft": true,
+              "query": "поставь таймер на десять минут",
+              "threshold": 0.31509259228279873,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2735.4,
+            "audio_ms": 2080
+          }
+        ]
+      },
+      "custom": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 14.8,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "установи",
+            "audio_ms": null,
+            "received_ms": 2.6
+          },
+          {
+            "type": "revision",
+            "transcript": "установи",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 2.984,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": -3.4638388540027027,
+                  "independent": -4.504730005995896
+                },
+                {
+                  "name": "my_clock",
+                  "score": -4.181348801306386,
+                  "independent": -4.734149544704714
+                }
+              ],
+              "passes": [],
+              "input": "установи",
+              "soft": false,
+              "query": "установи",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.1667724847117356,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 3.4,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "установи яркость",
+            "audio_ms": null,
+            "received_ms": 5.3
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 1.861,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": -1.335060525341639,
+                  "independent": -1.8418606335810386
+                },
+                {
+                  "name": "my_clock",
+                  "score": -6.900085201646341,
+                  "independent": -6.076987014490443
+                }
+              ],
+              "passes": [],
+              "input": "установи яркость",
+              "soft": false,
+              "query": "установи яркость",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 5.6,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "установи яркость экрана на 42 процента",
+            "audio_ms": null,
+            "received_ms": 7.8
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": false,
+            "ms": 8.683,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.316142100088719,
+                  "independent": 3.5740508407068163
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.487320338775366,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.20066106744782,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 14.8,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": true,
+            "ms": 8.683,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.316142100088719,
+                  "independent": 3.5740508407068163
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.487320338775366,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.20066106744782,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 15.1,
+            "audio_ms": null
+          }
+        ]
+      },
+      "missing": {
+        "expected": {
+          "status": "no_call"
+        },
+        "correct": true,
+        "end_sent_ms": 1.1,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "установи яркость экрана на 42 процента",
+            "audio_ms": null,
+            "received_ms": 0.8
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 0.755,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -8.433338863563183,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.1,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 0.755,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -8.433338863563183,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.4,
+            "audio_ms": null
+          }
+        ]
+      },
+      "single": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 6.1,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "установи яркость экрана на 42 процента",
+            "audio_ms": null,
+            "received_ms": 1.7
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 5.352,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.5740508407068163,
+                  "independent": 3.5740508407068163
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 6.0,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 5.352,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.5740508407068163,
+                  "independent": 3.5740508407068163
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 6.3,
+            "audio_ms": null
+          }
+        ]
+      }
+    },
+    "en": {
+      "backend": "gigaam",
+      "sample": {
+        "expected": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": true
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 2199.9,
+        "first": 0,
+        "file": "slurp-227.wav",
+        "sha256_pcm": "23396407dbce353eee2189cd9d7af05f980ff6174d8202c0b6e62fabbf0831df",
+        "duration_ms": 2432.0,
+        "held_after_ms": 1945.5625,
+        "held_at_ms": 1947.7,
+        "draft_before_hold": true,
+        "before_tail": 0,
+        "tail_sent_ms": 2199.9,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "light up",
+            "audio_ms": 1440,
+            "received_ms": 1541.2
+          },
+          {
+            "type": "revision",
+            "transcript": "light up",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 100.788,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 0.17994973893877897,
+                  "independent": 0.8048956842469273
+                },
+                {
+                  "name": "define_word",
+                  "score": -6.934518333989453,
+                  "independent": -3.6158674264564876
+                },
+                {
+                  "name": "get_weather",
+                  "score": -7.628761223253732,
+                  "independent": -4.240897143113257
+                }
+              ],
+              "passes": [],
+              "input": "light up",
+              "soft": false,
+              "query": "turn on",
+              "threshold": 0.6302079754887354,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1638.4,
+            "audio_ms": 1440
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "light up the lights",
+            "audio_ms": 2080,
+            "received_ms": 2295.9
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights",
+            "prediction": {
+              "status": "incomplete",
+              "tool": "set_light",
+              "arguments": {
+                "on": true
+              }
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 20.116,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 1.1832860283524962,
+                  "independent": 1.910746109930792
+                },
+                {
+                  "name": "get_weather",
+                  "score": -8.65940969920217,
+                  "independent": -6.299092901099325
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -8.904480890542962,
+                  "independent": -6.266097463088813
+                }
+              ],
+              "passes": [
+                {
+                  "on": true
+                },
+                {
+                  "on": true
+                },
+                {
+                  "on": true
+                },
+                {
+                  "on": true
+                }
+              ],
+              "input": "light up the lights",
+              "soft": false,
+              "query": "turn on the lights",
+              "threshold": 0.6302079754887354,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2312.1,
+            "audio_ms": 2080
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "light up the lights n the kitchen",
+            "audio_ms": 2432,
+            "received_ms": 2387.1
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights n the kitchen",
+            "prediction": {
+              "status": "call",
+              "tool": "set_light",
+              "arguments": {
+                "room": "kitchen",
+                "on": true
+              }
+            },
+            "revision": 2,
+            "final": true,
+            "ms": 11.398,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 0.6343653111052774,
+                  "independent": 1.8804154981717498
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -8.350689196460898,
+                  "independent": -6.49876829528562
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -9.18044623302965,
+                  "independent": -7.0868181937314
+                }
+              ],
+              "passes": [
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                }
+              ],
+              "input": "light up the lights n the kitchen",
+              "soft": false,
+              "query": "turn on the lights n the kitchen",
+              "threshold": 0.6302079754887354,
+              "no_call_score": 2.0629759474483413,
+              "pair_null": 2.0747634039646656,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2394.0,
+            "audio_ms": 2432
+          }
+        ]
+      },
+      "custom": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 14.0,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "set",
+            "audio_ms": null,
+            "received_ms": 2.8
+          },
+          {
+            "type": "revision",
+            "transcript": "set",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 3.157,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -0.7519851959959841,
+                  "independent": -1.6107431903711107
+                },
+                {
+                  "name": "my_screen",
+                  "score": -7.482145993624585,
+                  "independent": -6.555447692604867
+                }
+              ],
+              "passes": [],
+              "input": "set",
+              "soft": false,
+              "query": "set",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 3.6,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "set the brightness",
+            "audio_ms": null,
+            "received_ms": 5.4
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 2.075,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": -2.7242965166141673,
+                  "independent": -4.32976944017468
+                },
+                {
+                  "name": "my_clock",
+                  "score": -4.9806007234780765,
+                  "independent": -4.7734701779469075
+                }
+              ],
+              "passes": [],
+              "input": "set the brightness",
+              "soft": false,
+              "query": "set the brightness",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 6.1,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "set the brightness to 42 percent",
+            "audio_ms": null,
+            "received_ms": 7.9
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": false,
+            "ms": 7.41,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.842019700182814,
+                  "independent": 2.7288861181199238
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.24301682905034,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.2766889189705726,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 14.0,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": true,
+            "ms": 7.41,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.842019700182814,
+                  "independent": 2.7288861181199238
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.24301682905034,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.2766889189705726,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 14.3,
+            "audio_ms": null
+          }
+        ]
+      },
+      "missing": {
+        "expected": {
+          "status": "no_call"
+        },
+        "correct": true,
+        "end_sent_ms": 1.2,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "set the brightness to 42 percent",
+            "audio_ms": null,
+            "received_ms": 1.0
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 0.75,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -7.383609655837969,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.1,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 0.75,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -7.383609655837969,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.3,
+            "audio_ms": null
+          }
+        ]
+      },
+      "single": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 4.8,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "set the brightness to 42 percent",
+            "audio_ms": null,
+            "received_ms": 1.5
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 4.314,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 2.7288861181199238,
+                  "independent": 2.7288861181199238
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 4.8,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 4.314,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 2.7288861181199238,
+                  "independent": 2.7288861181199238
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 5.0,
+            "audio_ms": null
+          }
+        ]
+      },
+      "corrected": {
+        "expected": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": true
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 9.7,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "light up the lights in the kitchen",
+            "audio_ms": null,
+            "received_ms": 4.6
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights in the kitchen",
+            "prediction": {
+              "status": "call",
+              "tool": "set_light",
+              "arguments": {
+                "room": "kitchen",
+                "on": true
+              }
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 9.153,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 1.773492400553505,
+                  "independent": 2.680955023750529
+                },
+                {
+                  "name": "get_weather",
+                  "score": -8.017816974849787,
+                  "independent": -6.0654342405989095
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -8.303444196998287,
+                  "independent": -6.424559652363179
+                }
+              ],
+              "passes": [
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                }
+              ],
+              "input": "light up the lights in the kitchen",
+              "soft": false,
+              "query": "turn on the lights in the kitchen",
+              "threshold": 0.6302079754887354,
+              "no_call_score": 2.0629759474483413,
+              "pair_null": 2.0747634039646656,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 9.7,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights in the kitchen",
+            "prediction": {
+              "status": "call",
+              "tool": "set_light",
+              "arguments": {
+                "room": "kitchen",
+                "on": true
+              }
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 9.153,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 1.773492400553505,
+                  "independent": 2.680955023750529
+                },
+                {
+                  "name": "get_weather",
+                  "score": -8.017816974849787,
+                  "independent": -6.0654342405989095
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -8.303444196998287,
+                  "independent": -6.424559652363179
+                }
+              ],
+              "passes": [
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                }
+              ],
+              "input": "light up the lights in the kitchen",
+              "soft": false,
+              "query": "turn on the lights in the kitchen",
+              "threshold": 0.6302079754887354,
+              "no_call_score": 2.0629759474483413,
+              "pair_null": 2.0747634039646656,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 10.0,
+            "audio_ms": null
+          }
+        ]
+      }
+    }
+  },
+  "32": {
+    "ru": {
+      "backend": "ctc",
+      "sample": {
+        "expected": {
+          "status": "call",
+          "tool": "set_timer",
+          "arguments": {
+            "seconds": 600
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 2314.7,
+        "first": 0,
+        "file": "golos-0-736.wav",
+        "sha256_pcm": "91986fce76a1c45746753a21d3a7d4cd769c375c83227d5a6fcfd8d9d6bf6a6a",
+        "duration_ms": 2575.6875,
+        "held_after_ms": 2060.5,
+        "held_at_ms": 2062.5,
+        "draft_before_hold": true,
+        "before_tail": 10,
+        "tail_sent_ms": 2314.7,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "с",
+            "audio_ms": 320,
+            "received_ms": 486.6
+          },
+          {
+            "type": "revision",
+            "transcript": "с",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 4.305,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "get_local_time",
+                  "score": -1.946595105790226,
+                  "independent": -3.1272207726879686
+                },
+                {
+                  "name": "get_weather",
+                  "score": -1.9608754277862295,
+                  "independent": -3.1272207726879686
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -2.121662134626608,
+                  "independent": -3.195380930921127
+                }
+              ],
+              "passes": [],
+              "input": "с",
+              "soft": true,
+              "query": "с",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.1667724847117356,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 488.3,
+            "audio_ms": 320
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "сбер",
+            "audio_ms": 480,
+            "received_ms": 589.3
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 0.015,
+            "trace": {
+              "reason": "empty",
+              "candidates": [],
+              "passes": []
+            },
+            "received_ms": 589.5,
+            "audio_ms": 480
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "сбер по",
+            "audio_ms": 640,
+            "received_ms": 741.2
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер по",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 2,
+            "final": false,
+            "ms": 3.903,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "get_local_time",
+                  "score": -2.1025345571004928,
+                  "independent": -3.1272207726879686
+                },
+                {
+                  "name": "get_weather",
+                  "score": -2.1168148790964962,
+                  "independent": -3.1272207726879686
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -2.1886903424714563,
+                  "independent": -3.195380930921127
+                }
+              ],
+              "passes": [],
+              "input": "по",
+              "soft": true,
+              "query": "по",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.1667724847117356,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 742.7,
+            "audio_ms": 640
+          },
+          {
+            "type": "transcript",
+            "revision": 3,
+            "transcript": "сбер поста",
+            "audio_ms": 800,
+            "received_ms": 886.8
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поста",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 3,
+            "final": false,
+            "ms": 3.804,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "list_alarms",
+                  "score": -3.625173308091641,
+                  "independent": -4.537296608781734
+                },
+                {
+                  "name": "define_word",
+                  "score": -4.082676402597136,
+                  "independent": -2.191904262833684
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -4.255335291537319,
+                  "independent": -2.9125507269558364
+                }
+              ],
+              "passes": [],
+              "input": "поста",
+              "soft": true,
+              "query": "поста",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 888.3,
+            "audio_ms": 800
+          },
+          {
+            "type": "transcript",
+            "revision": 4,
+            "transcript": "сбер поставь",
+            "audio_ms": 960,
+            "received_ms": 1087.7
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 4,
+            "final": false,
+            "ms": 3.766,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "list_alarms",
+                  "score": -1.6669941987308359,
+                  "independent": -3.333128865218554
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -4.641383090039829,
+                  "independent": -4.130358399540047
+                },
+                {
+                  "name": "get_weather",
+                  "score": -5.171195630029698,
+                  "independent": -4.163180111140909
+                }
+              ],
+              "passes": [],
+              "input": "поставь",
+              "soft": true,
+              "query": "поставь",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.1667724847117356,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1089.1,
+            "audio_ms": 960
+          },
+          {
+            "type": "transcript",
+            "revision": 5,
+            "transcript": "сбер поставь тай",
+            "audio_ms": 1120,
+            "received_ms": 1278.0
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь тай",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 5,
+            "final": false,
+            "ms": 4.084,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "get_local_time",
+                  "score": -4.026040364158125,
+                  "independent": -2.4093763114009166
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -4.348794943815905,
+                  "independent": -5.356498115708087
+                },
+                {
+                  "name": "define_word",
+                  "score": -4.7037516571211055,
+                  "independent": -2.8039856390637254
+                }
+              ],
+              "passes": [],
+              "input": "поставь тай",
+              "soft": true,
+              "query": "поставь тай",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1279.6,
+            "audio_ms": 1120
+          },
+          {
+            "type": "transcript",
+            "revision": 6,
+            "transcript": "сбер поставь таймер",
+            "audio_ms": 1280,
+            "received_ms": 1388.0
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 6,
+            "final": false,
+            "ms": 4.206,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": -2.906771298977886,
+                  "independent": -1.2033602873547096
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -5.36398515406226,
+                  "independent": -3.6215019483617477
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -6.31065990811841,
+                  "independent": -6.043940626064183
+                }
+              ],
+              "passes": [],
+              "input": "поставь таймер",
+              "soft": true,
+              "query": "поставь таймер",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1389.6,
+            "audio_ms": 1280
+          },
+          {
+            "type": "transcript",
+            "revision": 7,
+            "transcript": "сбер поставь таймер на",
+            "audio_ms": 1440,
+            "received_ms": 1536.5
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 7,
+            "final": false,
+            "ms": 3.86,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": -2.906771298977886,
+                  "independent": -1.2033602873547096
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -5.36398515406226,
+                  "independent": -3.6215019483617477
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -6.31065990811841,
+                  "independent": -6.043940626064183
+                }
+              ],
+              "passes": [],
+              "input": "поставь таймер на",
+              "soft": true,
+              "query": "поставь таймер на",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1537.9,
+            "audio_ms": 1440
+          },
+          {
+            "type": "transcript",
+            "revision": 8,
+            "transcript": "сбер поставь таймер на деся",
+            "audio_ms": 1600,
+            "received_ms": 1687.6
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на деся",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 8,
+            "final": false,
+            "ms": 4.139,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": -5.648877397910061,
+                  "independent": -3.1800648349502634
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -6.701881484283913,
+                  "independent": -5.005237612538911
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -7.169028832356574,
+                  "independent": -5.831748262793797
+                }
+              ],
+              "passes": [],
+              "input": "поставь таймер на деся",
+              "soft": true,
+              "query": "поставь таймер на деся",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1689.0,
+            "audio_ms": 1600
+          },
+          {
+            "type": "transcript",
+            "revision": 9,
+            "transcript": "сбер поставь таймер на десять м",
+            "audio_ms": 1760,
+            "received_ms": 1887.7
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять м",
+            "prediction": {
+              "status": "incomplete",
+              "tool": "set_timer",
+              "arguments": {}
+            },
+            "revision": 9,
+            "final": false,
+            "ms": 14.067,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 2.035907124364186,
+                  "independent": 2.24115523186803
+                },
+                {
+                  "name": "set_volume",
+                  "score": -9.192312215893658,
+                  "independent": -5.609593121372439
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -10.30009848821304,
+                  "independent": -8.069238116225469
+                }
+              ],
+              "passes": [
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 10
+                },
+                {
+                  "seconds": 10
+                },
+                {
+                  "seconds": 10
+                }
+              ],
+              "input": "поставь таймер на десять м",
+              "soft": true,
+              "query": "поставь таймер на десять м",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1899.4,
+            "audio_ms": 1760
+          },
+          {
+            "type": "transcript",
+            "revision": 10,
+            "transcript": "сбер поставь таймер на десять мину",
+            "audio_ms": 1920,
+            "received_ms": 2037.4
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять мину",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 10,
+            "final": false,
+            "ms": 4.048,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 0.0492924972142359,
+                  "independent": 1.259237711437804
+                },
+                {
+                  "name": "set_volume",
+                  "score": -9.21187718023777,
+                  "independent": -5.708740919295311
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -10.47155686619525,
+                  "independent": -8.069238116225469
+                }
+              ],
+              "passes": [],
+              "input": "поставь таймер на десять мину",
+              "soft": true,
+              "query": "поставь таймер на десять мину",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2038.9,
+            "audio_ms": 1920
+          },
+          {
+            "type": "transcript",
+            "revision": 11,
+            "transcript": "сбер поставь таймер на десять минут",
+            "audio_ms": 2080,
+            "received_ms": 2401.1
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять минут",
+            "prediction": {
+              "status": "call",
+              "tool": "set_timer",
+              "arguments": {
+                "seconds": 600
+              }
+            },
+            "revision": 11,
+            "final": false,
+            "ms": 8.711,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 0.761925085223736,
+                  "independent": 1.7846674720777949
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -11.24404222419693,
+                  "independent": -8.561113019948698
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -11.271818566133081,
+                  "independent": -8.51447333791385
+                }
+              ],
+              "passes": [
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                }
+              ],
+              "input": "поставь таймер на десять минут",
+              "soft": true,
+              "query": "поставь таймер на десять минут",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2407.4,
+            "audio_ms": 2080
+          },
+          {
+            "type": "revision",
+            "transcript": "сбер поставь таймер на десять минут",
+            "prediction": {
+              "status": "call",
+              "tool": "set_timer",
+              "arguments": {
+                "seconds": 600
+              }
+            },
+            "revision": 11,
+            "final": true,
+            "ms": 8.711,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_timer",
+                  "score": 0.761925085223736,
+                  "independent": 1.7846674720777949
+                },
+                {
+                  "name": "get_local_time",
+                  "score": -11.24404222419693,
+                  "independent": -8.561113019948698
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -11.271818566133081,
+                  "independent": -8.51447333791385
+                }
+              ],
+              "passes": [
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                },
+                {
+                  "seconds": 600
+                }
+              ],
+              "input": "поставь таймер на десять минут",
+              "soft": true,
+              "query": "поставь таймер на десять минут",
+              "threshold": 0.7064282380691818,
+              "no_call_score": 2.2358186307791477,
+              "pair_null": 2.2456499062302604,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2730.1,
+            "audio_ms": 2080
+          }
+        ]
+      },
+      "custom": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 8.8,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "установи",
+            "audio_ms": null,
+            "received_ms": 1.1
+          },
+          {
+            "type": "revision",
+            "transcript": "установи",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 1.438,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": -3.4638388540027027,
+                  "independent": -4.504730005995896
+                },
+                {
+                  "name": "my_clock",
+                  "score": -4.181348801306386,
+                  "independent": -4.734149544704714
+                }
+              ],
+              "passes": [],
+              "input": "установи",
+              "soft": false,
+              "query": "установи",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.1667724847117356,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1.8,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "установи яркость",
+            "audio_ms": null,
+            "received_ms": 3.0
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 1.301,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": -1.335060525341639,
+                  "independent": -1.8418606335810386
+                },
+                {
+                  "name": "my_clock",
+                  "score": -6.900085201646341,
+                  "independent": -6.076987014490443
+                }
+              ],
+              "passes": [],
+              "input": "установи яркость",
+              "soft": false,
+              "query": "установи яркость",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.2235212682761873,
+              "pair_null": 2.177783122170697,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 3.5,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "установи яркость экрана на 42 процента",
+            "audio_ms": null,
+            "received_ms": 4.7
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": false,
+            "ms": 4.835,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.316142100088719,
+                  "independent": 3.5740508407068163
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.487320338775366,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.20066106744782,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 8.8,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": true,
+            "ms": 4.835,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.316142100088719,
+                  "independent": 3.5740508407068163
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.487320338775366,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 2.0313291306606343,
+              "no_call_score": 2.20066106744782,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 9.1,
+            "audio_ms": null
+          }
+        ]
+      },
+      "missing": {
+        "expected": {
+          "status": "no_call"
+        },
+        "correct": true,
+        "end_sent_ms": 1.1,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "установи яркость экрана на 42 процента",
+            "audio_ms": null,
+            "received_ms": 0.9
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 0.705,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -8.433338863563183,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.1,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 0.705,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -8.433338863563183,
+                  "independent": -8.433338863563183
+                }
+              ],
+              "passes": [],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.4,
+            "audio_ms": null
+          }
+        ]
+      },
+      "single": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 5.3,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "установи яркость экрана на 42 процента",
+            "audio_ms": null,
+            "received_ms": 1.5
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 4.831,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.5740508407068163,
+                  "independent": 3.5740508407068163
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 5.3,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "установи яркость экрана на 42 процента",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 4.831,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.5740508407068163,
+                  "independent": 3.5740508407068163
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "установи яркость экрана на 42 процента",
+              "soft": false,
+              "query": "установи яркость экрана на 42 процента",
+              "threshold": 0.3472902250169439,
+              "no_call_score": 2.1222842736063465,
+              "pair_null": 2.1222842736063465,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 5.5,
+            "audio_ms": null
+          }
+        ]
+      }
+    },
+    "en": {
+      "backend": "gigaam",
+      "sample": {
+        "expected": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": true
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 2199.9,
+        "first": 0,
+        "file": "slurp-227.wav",
+        "sha256_pcm": "23396407dbce353eee2189cd9d7af05f980ff6174d8202c0b6e62fabbf0831df",
+        "duration_ms": 2432.0,
+        "held_after_ms": 1945.5625,
+        "held_at_ms": 1947.7,
+        "draft_before_hold": true,
+        "before_tail": 0,
+        "tail_sent_ms": 2199.8,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "light up",
+            "audio_ms": 1440,
+            "received_ms": 1540.3
+          },
+          {
+            "type": "revision",
+            "transcript": "light up",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 4.97,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 1.1715218845657238,
+                  "independent": 0.8048956842469273
+                },
+                {
+                  "name": "define_word",
+                  "score": -7.818320294867453,
+                  "independent": -3.6158674264564876
+                },
+                {
+                  "name": "get_weather",
+                  "score": -8.732355064183375,
+                  "independent": -4.240897143113257
+                }
+              ],
+              "passes": [],
+              "input": "light up",
+              "soft": false,
+              "query": "turn on",
+              "threshold": 1.3285061618892082,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 1542.0,
+            "audio_ms": 1440
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "light up the lights",
+            "audio_ms": 2080,
+            "received_ms": 2290.4
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights",
+            "prediction": {
+              "status": "incomplete",
+              "tool": "set_light",
+              "arguments": {
+                "on": true
+              }
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 20.692,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 2.7796077271947084,
+                  "independent": 1.910746109930792
+                },
+                {
+                  "name": "get_weather",
+                  "score": -10.144950649392609,
+                  "independent": -6.299092901099325
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -10.240071625190847,
+                  "independent": -6.266097463088813
+                }
+              ],
+              "passes": [
+                {
+                  "on": true
+                },
+                {
+                  "on": true
+                },
+                {
+                  "on": true
+                },
+                {
+                  "on": true
+                }
+              ],
+              "input": "light up the lights",
+              "soft": false,
+              "query": "turn on the lights",
+              "threshold": 1.3285061618892082,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2307.9,
+            "audio_ms": 2080
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "light up the lights n the kitchen",
+            "audio_ms": 2432,
+            "received_ms": 2397.6
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights n the kitchen",
+            "prediction": {
+              "status": "call",
+              "tool": "set_light",
+              "arguments": {
+                "room": "kitchen",
+                "on": true
+              }
+            },
+            "revision": 2,
+            "final": true,
+            "ms": 8.966,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 2.6942568558236766,
+                  "independent": 1.8804154981717498
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -9.559762364884818,
+                  "independent": -6.49876829528562
+                },
+                {
+                  "name": "tell_joke",
+                  "score": -10.483489943012614,
+                  "independent": -7.0868181937314
+                }
+              ],
+              "passes": [
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                }
+              ],
+              "input": "light up the lights n the kitchen",
+              "soft": false,
+              "query": "turn on the lights n the kitchen",
+              "threshold": 1.3285061618892082,
+              "no_call_score": 2.0629759474483413,
+              "pair_null": 2.0747634039646656,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2403.3,
+            "audio_ms": 2432
+          }
+        ]
+      },
+      "custom": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 11.0,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "set",
+            "audio_ms": null,
+            "received_ms": 1.3
+          },
+          {
+            "type": "revision",
+            "transcript": "set",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 1.656,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -0.7519851959959841,
+                  "independent": -1.6107431903711107
+                },
+                {
+                  "name": "my_screen",
+                  "score": -7.482145993624585,
+                  "independent": -6.555447692604867
+                }
+              ],
+              "passes": [],
+              "input": "set",
+              "soft": false,
+              "query": "set",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 2.1,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 1,
+            "transcript": "set the brightness",
+            "audio_ms": null,
+            "received_ms": 3.5
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 1,
+            "final": false,
+            "ms": 1.416,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": -2.7242965166141673,
+                  "independent": -4.32976944017468
+                },
+                {
+                  "name": "my_clock",
+                  "score": -4.9806007234780765,
+                  "independent": -4.7734701779469075
+                }
+              ],
+              "passes": [],
+              "input": "set the brightness",
+              "soft": false,
+              "query": "set the brightness",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.3005144610526127,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 3.9,
+            "audio_ms": null
+          },
+          {
+            "type": "transcript",
+            "revision": 2,
+            "transcript": "set the brightness to 42 percent",
+            "audio_ms": null,
+            "received_ms": 5.3
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": false,
+            "ms": 6.534,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.842019700182814,
+                  "independent": 2.7288861181199238
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.24301682905034,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.2766889189705726,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 10.9,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 2,
+            "final": true,
+            "ms": 6.534,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 3.842019700182814,
+                  "independent": 2.7288861181199238
+                },
+                {
+                  "name": "my_clock",
+                  "score": -8.24301682905034,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 2.074885550798854,
+              "no_call_score": 2.2766889189705726,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 11.3,
+            "audio_ms": null
+          }
+        ]
+      },
+      "missing": {
+        "expected": {
+          "status": "no_call"
+        },
+        "correct": true,
+        "end_sent_ms": 1.1,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "set the brightness to 42 percent",
+            "audio_ms": null,
+            "received_ms": 1.0
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 0.764,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -7.383609655837969,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.1,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "no_call"
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 0.764,
+            "trace": {
+              "reason": "no_call",
+              "candidates": [
+                {
+                  "name": "my_clock",
+                  "score": -7.383609655837969,
+                  "independent": -7.383609655837969
+                }
+              ],
+              "passes": [],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 1.4,
+            "audio_ms": null
+          }
+        ]
+      },
+      "single": {
+        "expected": {
+          "status": "call",
+          "tool": "my_screen",
+          "arguments": {
+            "amount": 42
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 6.4,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "set the brightness to 42 percent",
+            "audio_ms": null,
+            "received_ms": 0.9
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 5.896,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 2.7288861181199238,
+                  "independent": 2.7288861181199238
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 6.4,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "set the brightness to 42 percent",
+            "prediction": {
+              "status": "call",
+              "tool": "my_screen",
+              "arguments": {
+                "amount": 42
+              }
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 5.896,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "my_screen",
+                  "score": 2.7288861181199238,
+                  "independent": 2.7288861181199238
+                }
+              ],
+              "passes": [
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                },
+                {
+                  "amount": 42
+                }
+              ],
+              "input": "set the brightness to 42 percent",
+              "soft": false,
+              "query": "set the brightness to 42 percent",
+              "threshold": 0.4794421461599914,
+              "no_call_score": 2.220417468889239,
+              "pair_null": 2.220417468889239,
+              "contrast_weight": 0.0
+            },
+            "received_ms": 6.8,
+            "audio_ms": null
+          }
+        ]
+      },
+      "corrected": {
+        "expected": {
+          "status": "call",
+          "tool": "set_light",
+          "arguments": {
+            "room": "kitchen",
+            "on": true
+          }
+        },
+        "correct": true,
+        "end_sent_ms": 10.7,
+        "first": 0,
+        "events": [
+          {
+            "type": "transcript",
+            "revision": 0,
+            "transcript": "light up the lights in the kitchen",
+            "audio_ms": null,
+            "received_ms": 3.7
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights in the kitchen",
+            "prediction": {
+              "status": "call",
+              "tool": "set_light",
+              "arguments": {
+                "room": "kitchen",
+                "on": true
+              }
+            },
+            "revision": 0,
+            "final": false,
+            "ms": 10.09,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 3.8333839452719043,
+                  "independent": 2.680955023750529
+                },
+                {
+                  "name": "get_weather",
+                  "score": -9.309695324830347,
+                  "independent": -6.0654342405989095
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -9.512517365422207,
+                  "independent": -6.424559652363179
+                }
+              ],
+              "passes": [
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                }
+              ],
+              "input": "light up the lights in the kitchen",
+              "soft": false,
+              "query": "turn on the lights in the kitchen",
+              "threshold": 1.3285061618892082,
+              "no_call_score": 2.0629759474483413,
+              "pair_null": 2.0747634039646656,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 10.6,
+            "audio_ms": null
+          },
+          {
+            "type": "revision",
+            "transcript": "light up the lights in the kitchen",
+            "prediction": {
+              "status": "call",
+              "tool": "set_light",
+              "arguments": {
+                "room": "kitchen",
+                "on": true
+              }
+            },
+            "revision": 0,
+            "final": true,
+            "ms": 10.09,
+            "trace": {
+              "reason": "selected",
+              "candidates": [
+                {
+                  "name": "set_light",
+                  "score": 3.8333839452719043,
+                  "independent": 2.680955023750529
+                },
+                {
+                  "name": "get_weather",
+                  "score": -9.309695324830347,
+                  "independent": -6.0654342405989095
+                },
+                {
+                  "name": "list_alarms",
+                  "score": -9.512517365422207,
+                  "independent": -6.424559652363179
+                }
+              ],
+              "passes": [
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                },
+                {
+                  "room": "kitchen",
+                  "on": true
+                }
+              ],
+              "input": "light up the lights in the kitchen",
+              "soft": false,
+              "query": "turn on the lights in the kitchen",
+              "threshold": 1.3285061618892082,
+              "no_call_score": 2.0629759474483413,
+              "pair_null": 2.0747634039646656,
+              "contrast_weight": 0.9
+            },
+            "received_ms": 11.0,
+            "audio_ms": null
+          }
+        ]
+      }
+    }
+  }
+}

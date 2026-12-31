@@ -1,0 +1,781 @@
+{
+  "en": {
+    "inputs": "29882cb8152905067f031c82329a5cc1dd84a503d0f7f59d65e767214333a4e2",
+    "stats": {
+      "15": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 14,
+        "selected": 20,
+        "strict": 14,
+        "correct": 132,
+        "neg_attempt": 10,
+        "neg_false": 9,
+        "neg_reject": 118,
+        "neg_foreign": 0,
+        "neg_incomplete": 1,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 1,
+        "both": 12,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 14,
+            "selected": 20,
+            "strict": 14,
+            "correct": 14,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 61,
+            "neg_attempt": 3,
+            "neg_false": 2,
+            "neg_reject": 61,
+            "neg_foreign": 0,
+            "neg_incomplete": 1,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 1
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 57,
+            "neg_attempt": 7,
+            "neg_false": 7,
+            "neg_reject": 57,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "32": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 19,
+        "selected": 20,
+        "strict": 19,
+        "correct": 142,
+        "neg_attempt": 5,
+        "neg_false": 4,
+        "neg_reject": 123,
+        "neg_foreign": 0,
+        "neg_incomplete": 1,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 1,
+        "both": 19,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 19,
+            "selected": 20,
+            "strict": 19,
+            "correct": 19,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 64,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 64,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 59,
+            "neg_attempt": 5,
+            "neg_false": 4,
+            "neg_reject": 59,
+            "neg_foreign": 0,
+            "neg_incomplete": 1,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 1
+          }
+        }
+      },
+      "34": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 18,
+        "selected": 19,
+        "strict": 18,
+        "correct": 141,
+        "neg_attempt": 5,
+        "neg_false": 5,
+        "neg_reject": 123,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0,
+        "both": 18,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 18,
+            "selected": 19,
+            "strict": 18,
+            "correct": 18,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 62,
+            "neg_attempt": 2,
+            "neg_false": 2,
+            "neg_reject": 62,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 61,
+            "neg_attempt": 3,
+            "neg_false": 3,
+            "neg_reject": 61,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "34-balanced": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 19,
+        "selected": 20,
+        "strict": 19,
+        "correct": 141,
+        "neg_attempt": 6,
+        "neg_false": 6,
+        "neg_reject": 122,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0,
+        "both": 19,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 19,
+            "selected": 20,
+            "strict": 19,
+            "correct": 19,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 62,
+            "neg_attempt": 2,
+            "neg_false": 2,
+            "neg_reject": 62,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 60,
+            "neg_attempt": 4,
+            "neg_false": 4,
+            "neg_reject": 60,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "TACT": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 28,
+        "selected": 37,
+        "strict": 25,
+        "correct": 48,
+        "neg_attempt": 108,
+        "neg_false": 83,
+        "neg_reject": 20,
+        "neg_foreign": 25,
+        "neg_incomplete": 0,
+        "foreign": 30,
+        "invalid": 30,
+        "multiple": 3,
+        "incomplete": 0,
+        "both": 2,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 28,
+            "selected": 37,
+            "strict": 25,
+            "correct": 28,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 5,
+            "invalid": 5,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 11,
+            "neg_attempt": 53,
+            "neg_false": 39,
+            "neg_reject": 11,
+            "neg_foreign": 14,
+            "neg_incomplete": 0,
+            "foreign": 14,
+            "invalid": 14,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 9,
+            "neg_attempt": 55,
+            "neg_false": 44,
+            "neg_reject": 9,
+            "neg_foreign": 11,
+            "neg_incomplete": 0,
+            "foreign": 11,
+            "invalid": 11,
+            "multiple": 3,
+            "incomplete": 0
+          }
+        }
+      }
+    },
+    "paired": {
+      "15→32": {
+        "hit": {
+          "gained": 9,
+          "lost": 4
+        },
+        "false": {
+          "gained": 3,
+          "lost": 8
+        }
+      },
+      "15→34": {
+        "hit": {
+          "gained": 8,
+          "lost": 4
+        },
+        "false": {
+          "gained": 4,
+          "lost": 8
+        }
+      },
+      "15→34-balanced": {
+        "hit": {
+          "gained": 9,
+          "lost": 4
+        },
+        "false": {
+          "gained": 5,
+          "lost": 8
+        }
+      },
+      "TACT→32": {
+        "hit": {
+          "gained": 6,
+          "lost": 15
+        },
+        "false": {
+          "gained": 3,
+          "lost": 82
+        }
+      },
+      "TACT→34": {
+        "hit": {
+          "gained": 6,
+          "lost": 16
+        },
+        "false": {
+          "gained": 3,
+          "lost": 81
+        }
+      },
+      "TACT→34-balanced": {
+        "hit": {
+          "gained": 6,
+          "lost": 15
+        },
+        "false": {
+          "gained": 4,
+          "lost": 81
+        }
+      }
+    }
+  },
+  "ru": {
+    "inputs": "911700a8685ada51729ca11379be05437ee0c7a084b1cf5e7a7bd7d34208e8df",
+    "stats": {
+      "15": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 9,
+        "selected": 11,
+        "strict": 9,
+        "correct": 128,
+        "neg_attempt": 9,
+        "neg_false": 7,
+        "neg_reject": 119,
+        "neg_foreign": 0,
+        "neg_incomplete": 2,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 3,
+        "both": 9,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 9,
+            "selected": 11,
+            "strict": 9,
+            "correct": 9,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 1
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 62,
+            "neg_attempt": 2,
+            "neg_false": 2,
+            "neg_reject": 62,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 57,
+            "neg_attempt": 7,
+            "neg_false": 5,
+            "neg_reject": 57,
+            "neg_foreign": 0,
+            "neg_incomplete": 2,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 2
+          }
+        }
+      },
+      "32": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 7,
+        "selected": 8,
+        "strict": 7,
+        "correct": 132,
+        "neg_attempt": 3,
+        "neg_false": 3,
+        "neg_reject": 125,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0,
+        "both": 7,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 7,
+            "selected": 8,
+            "strict": 7,
+            "correct": 7,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 63,
+            "neg_attempt": 1,
+            "neg_false": 1,
+            "neg_reject": 63,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 62,
+            "neg_attempt": 2,
+            "neg_false": 2,
+            "neg_reject": 62,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "34": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 9,
+        "selected": 9,
+        "strict": 9,
+        "correct": 134,
+        "neg_attempt": 3,
+        "neg_false": 3,
+        "neg_reject": 125,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0,
+        "both": 9,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 9,
+            "selected": 9,
+            "strict": 9,
+            "correct": 9,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 64,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 64,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 61,
+            "neg_attempt": 3,
+            "neg_false": 3,
+            "neg_reject": 61,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "34-balanced": {
+        "n": 192,
+        "calls": 64,
+        "negatives": 128,
+        "hits": 9,
+        "selected": 9,
+        "strict": 9,
+        "correct": 134,
+        "neg_attempt": 3,
+        "neg_false": 3,
+        "neg_reject": 125,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0,
+        "both": 9,
+        "groups": {
+          "call": {
+            "n": 64,
+            "calls": 64,
+            "negatives": 0,
+            "hits": 9,
+            "selected": 9,
+            "strict": 9,
+            "correct": 9,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 64,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 64,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 64,
+            "calls": 0,
+            "negatives": 64,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 61,
+            "neg_attempt": 3,
+            "neg_false": 3,
+            "neg_reject": 61,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      }
+    },
+    "paired": {
+      "15→32": {
+        "hit": {
+          "gained": 4,
+          "lost": 6
+        },
+        "false": {
+          "gained": 2,
+          "lost": 6
+        }
+      },
+      "15→34": {
+        "hit": {
+          "gained": 3,
+          "lost": 3
+        },
+        "false": {
+          "gained": 2,
+          "lost": 6
+        }
+      },
+      "15→34-balanced": {
+        "hit": {
+          "gained": 3,
+          "lost": 3
+        },
+        "false": {
+          "gained": 2,
+          "lost": 6
+        }
+      }
+    }
+  }
+}

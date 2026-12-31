@@ -1,0 +1,190 @@
+# Each entry is one concept. Adjacent actions contrast, other rows are independent.
+# Verb inventory for compositional training and morphology features. No tool IDs.
++ start begin run launch initiate kick_off fire_up | запустить запусти начни начать приступи запусти запуск начинай
++ stop end terminate finish halt shut_down | остановить останови закончи завершить остановка заверши прекрати остановить прерви
++ enable activate on enabled turn_on switch_on power_on | включить включи включай активировать активируй зажги вруби включение
++ disable deactivate off disabled turn_off switch_off power_off | выключить отключить выключи отключи выключай деактивировать деактивируй погаси выруби выключение
++ open access unfold | открыть открой распахни открывай раскрой открыть открытие
++ close shut quit exit fold | закрыть закрой закройте выйди выйти закрывай закрытие
++ add insert append create new include put_in register put_on | добавить вставить добавь вставь создай создать добавление занеси внеси заведи поставь новая новый новую
++ delete remove erase drop discard eliminate get_rid_of take_out take_off | удалить убрать сотри стереть удали убери удаление исключи сними выброси вычеркни
++ increase raise up boost louder more higher increment turn_up | повысить увеличить поднять подними повысь увеличь прибавь громче больше выше
++ decrease reduce lower down less quieter softer smaller drop_by turn_down | понизить снизить уменьшить опустить опусти снизь понизь уменьши убавь тише меньше ниже
++ pause hold suspend interrupt freeze put_on_hold | приостановить приостанови приостановка пауза паузу заморозь временно
++ resume continue restart unpause proceed carry_on | возобновить продолжить возобнови продолжи продолжай возобновление запусти_заново
++ lock secure seal arm | закрыть_на_замок заблокировать заблокируй запри запереть блокировка поставь_на_охрану
++ unlock unseal release disarm | разблокировать разблокируй отопри отпереть разблокировка сними_с_охраны
++ show reveal display list view see visible unhide bring_up | показать покажи отобразить отобрази верни видимым выведи вывести покажите список
++ hide conceal dismiss invisible | спрятать скрыть скрой спрячь невидимым скрытие не_показывать
++ accept approve confirm allow grant authorize permit agree admit answer pick_up | принять одобрить разрешить подтвердить прими одобри подтверди разреши допусти ответить ответь
++ decline reject refuse deny dismiss_call ban disallow | отклонить отказать запретить отклони запрети отвергни откажи сбрось
++ save store keep preserve retain | сохранить сохрани запомни запомнить сбереги сохранение
++ reset clear wipe purge empty forget flush | очистить сбросить очисти обнули сбрось забудь сотри_все очистка
++ connect attach link pair join plug_in | подключить соединить привязать присоединить подключи подсоедини соедини привяжи прикрепи
++ disconnect detach unlink unpair leave unplug | отсоединить отвязать отключиться отсоедини отвяжи отключись покинь открепи
++ install setup | установить установи инсталлировать установка
++ uninstall deinstall | деинсталлировать деинсталлируй удали_приложение
++ upload publish post push | загрузить опубликовать опубликуй загрузи выложи залей публикация
++ download fetch pull retrieve | скачать скачать_файл скачай скачивание получи забери
++ send share forward deliver transmit submit | отправить послать отправь перешли пошли передай отошли поделись отправка
++ receive collect get obtain | получить получи принять_данные забрать
++ buy purchase order pay acquire | купить заказать купи закажи оплати покупка
++ sell refund return reimburse | продать продай верни_деньги возврат вернуть
++ subscribe follow enroll sign_up | подписаться подпишись подписка вступи
++ unsubscribe unfollow opt_out | отписаться отпишись отписка отмени_подписку
++ mute silence hush quiet silent | заглушить заглуши выключи_звук отключи_звук беззвучный обеззвучь
++ unmute unsilence audible | верни_звук включи_звук восстанови_звук
++ zoom_in enlarge expand maximize magnify stretch grow | приблизить развернуть приблизь увеличь_масштаб разверни растяни расширь
++ zoom_out shrink collapse minimize compress narrow | отдалить свернуть отдали уменьши_масштаб сверни сузь сожми
++ pin stick fasten | закрепить закрепи зафиксируй приколи закрепление
++ unpin unstick unfasten | открепить открепи отцепи сними_закрепление
++ import load read_in | импортировать загрузить_из импортируй импорт загрузи_из
++ export write_out dump | экспортировать выгрузить экспортируй выгрузи экспорт
++ archive | архивировать архивируй заархивируй архивирование
++ unarchive extract unpack restore recover | разархивировать восстановить восстанови распакуй разархивируй верни_из_архива
++ undo revert roll_back reverse | отменить отмени откатить откати отмена откат
++ redo repeat reapply again | повторить повтори вернуть_изменение примени_снова повтор заново
++ schedule book reserve plan arrange | запланировать забронировать назначить запланируй забронируй назначь запиши_на бронь
++ cancel abort revoke withdraw | отменить отмени аннулируй отменяю отзови прерви отменить_бронь
++ check inspect query read tell report status look_up verify get_status find_out | проверить проверь прочитай скажи узнать узнай назови сообщи проверка статус
++ set adjust change configure modify update edit switch make | задать изменить задай выставь поставь установи настрой отрегулируй измени поменяй обнови изменение настройка
++ find search locate seek look_for browse | найти искать найди поищи разыщи поиск
++ replace rename substitute overwrite | заменить переименовать переименуй замени назови_по_новому перезапиши
++ play listen reproduce hear | воспроизвести играть включи_проигрывание воспроизведи проиграй сыграй послушать слушать
++ record log track capture write note | записать отметить записать_в записывай запиши отметь зафиксируй занеси учти внеси запись
++ copy duplicate clone replicate | скопировать копировать дублировать скопируй дублируй копия копию
++ move shift drag relocate transfer navigate go | переместить перенести перемести сдвинь передвинь перенеси перейди перейти отправь_в
++ mark flag label tag star select highlight choose | пометить отметить выбрать пометь отметь поставь_метку выдели выбери выбор
++ unmark deselect unflag untag unstar | снять_метку снять_выделение сними_метку убери_метку отмени_выбор
++ turn rotate spin tilt rotation pivot | повернуть вращать поверни покрути крути наклони поворот
++ flip mirror invert swap exchange | отразить перевернуть отрази переверни инвертируй поменяй_местами
++ sort arrange_by order_by organize group | отсортировать сортировать отсортируй упорядочь сгруппируй сортировка
++ shuffle mix randomize random | перемешать перемешай случайный случайно
++ call dial ring phone_call | позвонить набрать позвони набери звони вызови
++ hang_up end_call disconnect_call | положить_трубку повесь_трубку заверши_звонок сбрось_звонок
++ print publish_copy | напечатать печатать распечатай напечатай печать
++ scan detect recognize | сканировать распознать отсканируй распознай сканирование
++ allowlist whitelist trust unblock | разблокируй_доступ доверь разреши_доступ
++ block blacklist restrict limit cap | заблокировать_доступ ограничить ограничь ограничение предел лимит
++ synchronize sync refresh reload | синхронизировать обновить синхронизируй обнови перезагрузи
++ eject expel pop_out | извлечь выдвинуть извлеки выдвинь
++ brighten lighter brighten_up | осветлить ярче добавь_яркости повысь_яркость
++ dim darken darker | затемнить приглушить затемни приглуши темнее тусклее
++ rewind backtrack | отмотать отмотай перемотай_назад
++ skip advance fast_forward | пропустить пропусти промотай перемотай_вперед
++ extend lengthen prolong | продлить продли удлини
++ shorten trim cut crop | сократить обрезать сократи обрежь урежь
++ define explain meaning definition mean means | определить объяснить объясни значение значит определение означает
++ translate convert transform | перевести преобразовать переведи преобразуй конвертируй
++ remind alert notify warn | напомнить уведомить напомни предупреди сообщи_когда уведоми
++ snooze delay postpone defer later | отложить перенести_на отложи отсрочь попозже
++ sign_in log_in login enter | войти авторизоваться войди авторизуйся вход
++ sign_out log_out logout | выйти выйди выход
++ encrypt protect | зашифровать защитить зашифруй защити
++ decrypt unprotect | расшифровать расшифруй сними_защиту
++ charge recharge refill fill | зарядить заправить заряди наполни
++ drain discharge empty_out | разрядить слить разряди слей
++ merge combine unite group_together | объединить соединить объедини совмести
++ split separate divide | разделить разъединить раздели разбей
++ next forward ahead following after | следующий следующая следующую вперед далее дальше
++ previous back backward backwards prior earlier before | предыдущий предыдущая предыдущую назад обратно
++ left counterclockwise anticlockwise | влево налево слева против_часовой_стрелки
++ right clockwise | вправо направо справа по_часовой_стрелке
++ top above first upward beginning | вверх вверху наверх выше первый первое начало
++ bottom below last downward final | вниз внизу ниже последний последнее конец
++ ascending earliest oldest | возрастанию возрастающий старые
++ descending latest newest recent | убыванию убывающий новые последние
+# Nouns.
+= image picture photo photograph pic shot drawing | изображение фото фотография фотографии снимок рисунок картинка снимка картинку фотоизображение
+= video film movie footage | видео фильм ролик
+= audio sound | аудио звук звука
+= light lamp lighting bulb | свет освещение лампу лампа лампочку света
+= song track tune | песня трек песню композицию
+= speaker loudspeaker | колонка динамик колонку
+= display screen monitor | экран дисплей монитор
+= phone telephone mobile smartphone handset | телефон смартфон телефона мобильный
+= laptop notebook | ноутбук ноутбука
+= computer pc desktop | компьютер компьютера
+= app application program software | приложение программа приложение программу
+= tv television | телевизор тв
+= mic microphone | микрофон микрофона
+= chat conversation thread dialog | чат беседа диалог переписка чата
+= message text sms | сообщение смс сообщения
+= mail email inbox | почта письмо почту почты
+= contact person recipient user | контакт пользователя пользователь адресат
+= directory folder | каталог папка папку директория
+= document file | файл документ файла
+= word term | слово слова термин
+= table sheet spreadsheet worksheet | таблица таблице таблицы лист листе
+= line row | строка строку строки строчка
+= tag label | метка тег метку ярлык
+= work labor working job | работа работы труд рабочий
+= break rest timeout | перерыв перерыва отдых отдыха
+= task todo assignment | задача задачу дело
+= calendar agenda planner | календарь календаря расписание
+= appointment event meeting | встречу встреча событие мероприятие
+= joke laugh funny | шутку анекдот шутка рассмеши анекдоты
+= time clock hour | время времени час часов
+= volume loudness | громкость громкости
+= weather forecast | погода погоду прогноз погоды
+= alarm alarms | будильник будильники будильника будильников
+= timer countdown | таймер таймера отсчет
+= duration length | длительность длина продолжительность
+= car vehicle auto | машина автомобиль авто
+= door gate entrance | дверь ворота двери
+= fan ventilator | вентилятор вентилятора
+= heat heating heater | отопление обогрев обогреватель
+= temp temperature | температура температуру температуры
+= train railway rail | поезд поезда электричка
+= airplane plane aircraft flight | самолет рейс полет
+= money funds cash | деньги средства наличные
+= account profile | счет профиль аккаунт
+= news headlines | новости новостей
+= notification alert reminder | уведомление уведомления напоминание
+= camera webcam | камера камеру камеры
+= location position place | место местоположение позиция
+= route path way | маршрут дорога путь
+= item product entry | товар элемент пункт
+= list collection | список списка коллекция
+= shopping cart basket | корзина корзину покупки
+= order purchase | заказ покупка
+= password passcode | пароль пароля
+= site page website | сайт страница страницу
+= tab panel window | вкладка вкладку окно панель
+= bookmark favorite favourite | закладка закладку избранное
+= playlist queue | плейлист очередь плейлиста
+= network wifi internet | сеть интернет вайфай
+= report summary | отчет сводка сводку
+= battery power energy | батарея аккумулятор батареи заряд
+= mode setting settings | режим настройка настройки
+= channel station | канал станция станцию
+= storage memory space | память хранилище место
+= home house | дом дома квартира
+= speed rate | скорость скорости
+= address destination | адрес назначение
+= service subscription | сервис подписка услуга
+= notice announcement | объявление объявлений
+= version revision edit | версия правка изменение
+= level amount value | уровень количество значение
+= brightness intensity | яркость яркости
+= size scale zoom | размер масштаб масштаба
+= server host device | сервер устройство устройства
+= link url | ссылка ссылку
+= printer copier | принтер принтера
+= game match | игра игру матч
+= room area zone | комната комнату зона
+= book ebook | книга книгу книги
+= store shop | магазин магазина
+= tasklist checklist | перечень чеклист
+= number id | номер номера идентификатор
+= code key | код ключ
+= recipe dish | рецепт блюдо
+= button switch | кнопка кнопку переключатель
+= project workspace | проект проекта
+= note memo | заметка заметку заметке
+= slide presentation | слайд презентация слайда
+= disc disk drive | диск диска дисковод
+= clip recording | клип аудиоклип запись
+= tray drawer | лоток выдвижной
+= dishwasher dishwashing | посудомойка посудомойки посудомойку
+= cycle session | цикл сеанс

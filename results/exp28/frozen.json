@@ -1,0 +1,61 @@
+{
+  "models": {
+    "en": {
+      "tag": "topic"
+    },
+    "ru": {
+      "tag": "topic"
+    }
+  },
+  "sizes": {
+    "results/models/choice26/en.npz": 76473,
+    "results/models/choice26/ru.npz": 75671,
+    "results/models/small20/en.xz": 695672,
+    "results/models/small20/ru.xz": 661392,
+    "results/models/slots20/en.npz": 14585,
+    "results/models/slots20/ru.npz": 14628,
+    "results/models/relation20/en.xz": 146792,
+    "results/models/relation20/ru.xz": 118708,
+    "results/models/choice28/en.npz": 19485,
+    "results/models/choice28/ru.npz": 19522
+  },
+  "bytes": 1842928,
+  "extra_source": 208017,
+  "primary": "strict",
+  "hashes": {
+    "benchmarks/pair28.py": "0a196aa31482e28506cf410e817915a97cbcc0a8e5bf4a740b4ad0f886eff8cf",
+    "benchmarks/fit28.py": "7697cb9c88cbdbf9ae516125e711fc9a995ac233f6a226737228886945ee81e5",
+    "benchmarks/cal28.py": "93bcbc288630e83ebf9d5ccbc0f1a9dd03234340a72f3b4d8cc55cbb24d872c5",
+    "benchmarks/freeze28.py": "f36530774462a402b8e75d7024a993d681e714f82e262d9164ff7c6f5d97437d",
+    "docs/protocol28.md": "d8d4c61b8dbf1d36cde7e712a20b7a7db0e684c99cc904e6a097f93e1c4f2aad",
+    "results/exp28/dev-en.json": "391b2d94eae99ac36b765ced0c20e000a98a96b89721d13866367b7652824473",
+    "results/exp28/dev-ru.json": "11364e00d0019757af575eec10f4d076e61858f0a86687e3721d1811b4c3eac3",
+    "results/exp26/frozen.json": "4e9fdfb800bba1dcf2557345cbcf31c1db0e882ee476b272615f7cb42511a115",
+    "results/models/ablation28/en-context.npz": "53d61c81c8f93179a4de28ee3d5e68d37f03a59c3750526638d95eb50e09b5f3",
+    "results/models/ablation28/en-mixed.npz": "651401c8616a2b754847dde0651c5403785f6e12d9a8a93f4815d99a805251e0",
+    "results/models/ablation28/en-noexpert.npz": "adeeedd346308418357dbe5a8f0fa1b45065bff526390a1584f62ee9778dcf10",
+    "results/models/ablation28/en-nofloor.npz": "3d3d5de91633ba30b52361cff68d44af3143cc9e65771c5972dda752e855c174",
+    "results/models/ablation28/en-paired.npz": "0cddc4cb6cfd290d798ff16475193b6fe42fd8457c58686d96db8836ef5139e6",
+    "results/models/ablation28/en-raw26.npz": "c19fed2e10c64a74cca6a97b390de668556c5cdf8a628883f70b15e51c6cbd6d",
+    "results/models/ablation28/en-selective.npz": "89fbf1f04bb9f3dbb8cffe15caeae2cd53f4d57d3f0e188e2545f18b7061b34f",
+    "results/models/ablation28/en-topic.npz": "d7b7d7dd77875782905dddbbb426ce6cb9a7102c8560ec5288e7987d30a985a7",
+    "results/models/ablation28/ru-context.npz": "b65ca1766f2fd0fc150b38e71b3449e793e822632b22d511ce1585e169a6df88",
+    "results/models/ablation28/ru-mixed.npz": "760bc4f928055fffca07289b3247f0d10e0e1ddaa618b082c26b92d2edd01ed1",
+    "results/models/ablation28/ru-noexpert.npz": "9ff7f78050b2130afc024c8679368b3b0d64e79172dcb3309d245eba9c622a9d",
+    "results/models/ablation28/ru-nofloor.npz": "7f9c2f316bbf5643ba580673ce2657ff4508cb7dda44de6a8ed4f5f2d83e251f",
+    "results/models/ablation28/ru-paired.npz": "a5495724c3e85bb030bb1587fc67477a0d82fa88a5c3a993815850672f9b1b0e",
+    "results/models/ablation28/ru-raw26.npz": "d229a863f07763799536b15a5c15d9a504c7526dec3c60f1dd8e250e06dd2c98",
+    "results/models/ablation28/ru-selective.npz": "1277e3e8606e219dcf5bcd69ba51a6e7a82982437225e607fdff3783a5b941b6",
+    "results/models/ablation28/ru-topic.npz": "bc86e148547d5a1f45f51dd2ac362b0a80ed96cf1b66e77fb8ed66e5c7ac1385",
+    "results/models/choice26/en.npz": "98bb528a782573c59d93e4136cce812ecd9ba528c4054e63454be4f83b4fbc0c",
+    "results/models/choice26/ru.npz": "bef0fae4d7a4b919d0f7f804715e5f5d4d3a5ebebcacf6805bc4387d66595bda",
+    "results/models/small20/en.xz": "dac273fbd3b3c00f55c792f117c39d506c712ed46a2c7ac97466229cbd883904",
+    "results/models/small20/ru.xz": "38b946eb671011ea15a80bb87c506e9dcd4e4df1dbd149c4d303924535a9db3f",
+    "results/models/slots20/en.npz": "cb5d949bec5b349fbac87869312aed8f16ad2a06eb8e1488f21f3a2da5a742ca",
+    "results/models/slots20/ru.npz": "4480a0963f1282a4094be40cf7cb6690b2941e4383d20fae8385cd8fe8126a97",
+    "results/models/relation20/en.xz": "33b354dd4e128559b9fc2e0d64960018e50ea2a6ac0e0719c22e26d9e9e50daf",
+    "results/models/relation20/ru.xz": "d54b228e3206b1e16c24ce87cbf2227c8df2c43950f0f5f376cfe0071172c7d4",
+    "results/models/choice28/en.npz": "d7b7d7dd77875782905dddbbb426ce6cb9a7102c8560ec5288e7987d30a985a7",
+    "results/models/choice28/ru.npz": "bc86e148547d5a1f45f51dd2ac362b0a80ed96cf1b66e77fb8ed66e5c7ac1385"
+  }
+}

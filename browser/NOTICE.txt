@@ -1,0 +1,14 @@
+This static demo includes unmodified Pyodide 0.28.3 (MPL 2.0),
+CPython 3.13.2 including lzma, and NumPy 2.2.5.
+For their license terms see LICENSE-pyodide.txt, LICENSE-python.txt,
+and LICENSE-numpy.txt in this directory. The NumPy wheel also contains
+component-specific licenses.
+
+Sources and build recipes
+https://github.com/pyodide/pyodide/tree/0.28.3
+https://github.com/python/cpython/tree/v3.13.2
+https://github.com/numpy/numpy/tree/v2.2.5
+https://github.com/tukaani-project/xz
+
+The mlx directory in backend.zip contains an independent implementation
+of a subset of operations in NumPy. Apple MLX is not embedded in this demo.

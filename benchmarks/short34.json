@@ -1,0 +1,430 @@
+{
+  "en": [
+    {
+      "name": "available_lists",
+      "description": "Show me all the lists on this device",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "named_list_contents",
+      "description": "Read me what’s on the list I name",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "List name"
+          }
+        }
+      }
+    },
+    {
+      "name": "personal_agenda",
+      "description": "Show me my schedule for that day or period",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "period"
+        ],
+        "properties": {
+          "period": {
+            "type": "string",
+            "description": "Date or period"
+          }
+        }
+      }
+    },
+    {
+      "name": "clear_entire_calendar",
+      "description": "Delete all events from my calendar",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "pending_reminders",
+      "description": "Show me my pending reminders",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "check_new_mail",
+      "description": "Check for new email",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "company_share_price",
+      "description": "Tell me the company’s current share price",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "company"
+        ],
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Company name"
+          }
+        }
+      }
+    },
+    {
+      "name": "currency_pair_rate",
+      "description": "Check the exchange rate between these two currencies",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "base",
+          "quote"
+        ],
+        "properties": {
+          "base": {
+            "type": "string",
+            "description": "Base currency"
+          },
+          "quote": {
+            "type": "string",
+            "description": "Quote currency"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_businesses",
+      "description": "Find businesses like this nearby",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Business type"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_events",
+      "description": "Find events like this nearby",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Type of event"
+          }
+        }
+      }
+    },
+    {
+      "name": "play_artist_music",
+      "description": "Put on some music by this artist or band",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "artist"
+        ],
+        "properties": {
+          "artist": {
+            "type": "string",
+            "description": "Artist or band"
+          }
+        }
+      }
+    },
+    {
+      "name": "start_named_playlist",
+      "description": "Play my playlist with that name",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "playlist"
+        ],
+        "properties": {
+          "playlist": {
+            "type": "string",
+            "description": "Playlist name"
+          }
+        }
+      }
+    },
+    {
+      "name": "next_podcast_episode",
+      "description": "Play the next episode of this podcast",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "resume_named_audiobook",
+      "description": "Play that audiobook from where I left off",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Audiobook title"
+          }
+        }
+      }
+    },
+    {
+      "name": "brew_default_coffee",
+      "description": "Make coffee now with the default settings",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "mute_speakers",
+      "description": "Mute my speakers",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    }
+  ],
+  "ru": [
+    {
+      "name": "available_lists",
+      "description": "Покажи все списки на этом устройстве",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "named_list_contents",
+      "description": "Прочитай, что в списке, который я назову",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Название списка"
+          }
+        }
+      }
+    },
+    {
+      "name": "personal_agenda",
+      "description": "Покажи мои планы на этот день или период",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "period"
+        ],
+        "properties": {
+          "period": {
+            "type": "string",
+            "description": "Дата или период"
+          }
+        }
+      }
+    },
+    {
+      "name": "clear_entire_calendar",
+      "description": "Удали все события из моего календаря",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "pending_reminders",
+      "description": "Покажи мои активные напоминания",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "check_new_mail",
+      "description": "Проверь, есть ли новые письма",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "company_share_price",
+      "description": "Скажи, сколько сейчас стоит акция компании",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "company"
+        ],
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Название компании"
+          }
+        }
+      }
+    },
+    {
+      "name": "currency_pair_rate",
+      "description": "Узнай курс одной валюты к другой",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "base",
+          "quote"
+        ],
+        "properties": {
+          "base": {
+            "type": "string",
+            "description": "Исходная валюта"
+          },
+          "quote": {
+            "type": "string",
+            "description": "Валюта котировки"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_businesses",
+      "description": "Найди такие заведения рядом",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Тип заведения"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_events",
+      "description": "Найди такие мероприятия рядом",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Вид мероприятия"
+          }
+        }
+      }
+    },
+    {
+      "name": "play_artist_music",
+      "description": "Включи музыку этого исполнителя или группы",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "artist"
+        ],
+        "properties": {
+          "artist": {
+            "type": "string",
+            "description": "Исполнитель или группа"
+          }
+        }
+      }
+    },
+    {
+      "name": "start_named_playlist",
+      "description": "Включи мой плейлист с таким названием",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "playlist"
+        ],
+        "properties": {
+          "playlist": {
+            "type": "string",
+            "description": "Название плейлиста"
+          }
+        }
+      }
+    },
+    {
+      "name": "next_podcast_episode",
+      "description": "Включи следующий выпуск этого подкаста",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "resume_named_audiobook",
+      "description": "Включи эту аудиокнигу с того места, где мы остановились",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Название аудиокниги"
+          }
+        }
+      }
+    },
+    {
+      "name": "brew_default_coffee",
+      "description": "Свари кофе сейчас со стандартными настройками",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "mute_speakers",
+      "description": "Выключи звук на колонках",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    }
+  ]
+}

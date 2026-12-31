@@ -1,0 +1,294 @@
+{
+  "en": {
+    "eject_disc": {
+      "positive": [
+        "Pop open the DVD drive.",
+        "Eject the CD for me.",
+        "Slide the disc tray out so I can put a disc in."
+      ],
+      "negative": [
+        "Slide the disc tray back in.",
+        "Eject my USB drive.",
+        "Show me the files on the DVD."
+      ]
+    },
+    "close_tray": {
+      "positive": [
+        "Pull the CD tray back in.",
+        "I'm done loading the disc, shut the drive.",
+        "Close the tray on my DVD drive."
+      ],
+      "negative": [
+        "Pop the CD tray out.",
+        "Close the printer's paper tray.",
+        "Shut down the DVD player."
+      ]
+    },
+    "accept_call": {
+      "positive": [
+        "Pick up the phone.",
+        "Go ahead and take this call.",
+        "Answer that, please."
+      ],
+      "negative": [
+        "Turn down this incoming call.",
+        "Answer the phone on speaker.",
+        "Call back the last person who rang."
+      ]
+    },
+    "reject_call": {
+      "positive": [
+        "Decline this call.",
+        "Reject the call that's coming in.",
+        "My phone's ringing, hit decline."
+      ],
+      "negative": [
+        "Take the incoming call.",
+        "Mute the ringtone and let the call keep ringing.",
+        "Block this caller from calling again."
+      ]
+    },
+    "tag_note": {
+      "positive": [
+        "Tag this note with travel.",
+        "Give the open note the label urgent.",
+        "Add recipes to this note's tags."
+      ],
+      "negative": [
+        "Take the travel tag off this note.",
+        "Add the tag budget to all my notes.",
+        "Label the current email receipts."
+      ]
+    },
+    "untag_note": {
+      "positive": [
+        "Remove the work tag from this note.",
+        "Take grocery off the list of tags on the open note.",
+        "Clear the draft label on this note."
+      ],
+      "negative": [
+        "Put the work tag on this note.",
+        "Remove the archive label from every note.",
+        "Delete the note tagged ideas."
+      ]
+    },
+    "rotate_left": {
+      "positive": [
+        "Turn the photo ninety degrees left.",
+        "Rotate this picture counterclockwise by 15 degrees.",
+        "Give the image a 45 degree turn to the left."
+      ],
+      "negative": [
+        "Turn the photo ninety degrees right.",
+        "Rotate the video 30 degrees counterclockwise.",
+        "Move this picture 20 pixels to the left."
+      ]
+    },
+    "rotate_right": {
+      "positive": [
+        "Rotate the photo 30 degrees clockwise.",
+        "Turn this image to the right by sixty degrees.",
+        "Tilt the picture 5 degrees to the right."
+      ],
+      "negative": [
+        "Rotate the photo 30 degrees counterclockwise.",
+        "Turn the screen 90 degrees to the right.",
+        "Rotate every photo in the album clockwise by 45 degrees."
+      ]
+    },
+    "insert_row": {
+      "positive": [
+        "Add a new row at position 8 on this sheet.",
+        "Insert an empty row at row twelve.",
+        "Make room in the spreadsheet by adding a blank row at 25."
+      ],
+      "negative": [
+        "Delete row 8 from this sheet.",
+        "Insert an empty column at position four.",
+        "Add three blank rows starting at row 16."
+      ]
+    },
+    "delete_row": {
+      "positive": [
+        "Delete row 14 in this spreadsheet.",
+        "Take out the fifth row of the table.",
+        "Remove the entire row numbered 32 from the sheet."
+      ],
+      "negative": [
+        "Insert a blank row at row 14.",
+        "Clear the contents of row nine but keep the row.",
+        "Delete column 3 from this spreadsheet."
+      ]
+    },
+    "log_work": {
+      "positive": [
+        "Log 35 minutes of work on Atlas.",
+        "Put me down for fifty minutes working on Cedar.",
+        "Add 18 minutes to my work time for the Beacon project."
+      ],
+      "negative": [
+        "Log a 35 minute break on Atlas.",
+        "Start a 20 minute work timer for Delta.",
+        "Subtract 10 minutes from the hours I worked on River."
+      ]
+    },
+    "log_break": {
+      "positive": [
+        "Record a 12 minute break for Orion.",
+        "I took ten minutes off while working on Maple, put that down as a break.",
+        "Add 25 minutes to the break time for project Finch."
+      ],
+      "negative": [
+        "Record 12 minutes of work for Orion.",
+        "Schedule a fifteen minute break on Quartz for tomorrow.",
+        "Start a 5 minute break timer for Harbor."
+      ]
+    }
+  },
+  "ru": {
+    "eject_disc": {
+      "positive": [
+        "Открой дисковод, я вставлю диск.",
+        "Извлеки компакт-диск.",
+        "Выдвини лоток DVD-привода, пожалуйста."
+      ],
+      "negative": [
+        "Задвинь лоток DVD-привода.",
+        "Безопасно извлеки внешний жёсткий диск.",
+        "Открой папку с файлами на компакт-диске."
+      ]
+    },
+    "close_tray": {
+      "positive": [
+        "Закрой дисковод.",
+        "Убери лоток для диска обратно внутрь.",
+        "Диск уже на месте, задвинь лоток привода."
+      ],
+      "negative": [
+        "Открой лоток дисковода.",
+        "Задвинь лоток принтера.",
+        "Закрой окно с содержимым DVD."
+      ]
+    },
+    "accept_call": {
+      "positive": [
+        "Возьми трубку.",
+        "Прими этот вызов.",
+        "Телефон звонит, ответь, пожалуйста."
+      ],
+      "negative": [
+        "Сбрось входящий вызов.",
+        "Ответь на звонок по громкой связи.",
+        "Перезвони тому, кто сейчас звонил."
+      ]
+    },
+    "reject_call": {
+      "positive": [
+        "Отклони этот вызов.",
+        "Мне сейчас звонят, сбрось.",
+        "Отбей входящий звонок, я на встрече."
+      ],
+      "negative": [
+        "Прими входящий звонок.",
+        "Просто выключи звук звонка, пусть вызов идёт.",
+        "Заблокируй номер того, кто звонит."
+      ]
+    },
+    "tag_note": {
+      "positive": [
+        "Поставь на эту заметку метку «Дом».",
+        "Добавь тег «Срочно» к открытой заметке.",
+        "Пометь эту запись тегом «Рецепты»."
+      ],
+      "negative": [
+        "Убери метку «Дом» с этой заметки.",
+        "Поставь тег «Лето» на все заметки.",
+        "Добавь метку «Счета» к этому письму."
+      ]
+    },
+    "untag_note": {
+      "positive": [
+        "Сними с этой заметки тег «Планы».",
+        "Удали метку «Личное» у открытой заметки.",
+        "Убери «Покупки» из тегов этой записи."
+      ],
+      "negative": [
+        "Присвой этой заметке тег «Планы».",
+        "Удали заметку с меткой «Черновик».",
+        "Сними тег «Архив» со всех записей."
+      ]
+    },
+    "rotate_left": {
+      "positive": [
+        "Поверни фото на 90 градусов влево.",
+        "Разверни картинку против часовой стрелки на сорок пять градусов.",
+        "Наклони снимок влево на 7 градусов."
+      ],
+      "negative": [
+        "Поверни фото на 90 градусов вправо.",
+        "Разверни видео на 30 градусов против часовой стрелки.",
+        "Сдвинь картинку влево на 15 пикселей."
+      ]
+    },
+    "rotate_right": {
+      "positive": [
+        "Поверни снимок по часовой стрелке на 60 градусов.",
+        "Разверни изображение на тридцать градусов вправо.",
+        "Чуть наклони фото вправо, на 4 градуса."
+      ],
+      "negative": [
+        "Поверни снимок против часовой стрелки на 60 градусов.",
+        "Разверни экран на 90 градусов вправо.",
+        "Поверни все картинки в папке на 15 градусов по часовой стрелке."
+      ]
+    },
+    "insert_row": {
+      "positive": [
+        "Вставь в таблицу новую строку под номером 17.",
+        "Добавь пустую строку на пятое место в таблице.",
+        "На листе в позиции 23 вставь чистую строку."
+      ],
+      "negative": [
+        "Удали из таблицы строку номер 17.",
+        "Вставь пустой столбец на шестое место.",
+        "Добавь две пустые строки начиная с десятой."
+      ]
+    },
+    "delete_row": {
+      "positive": [
+        "Удали восьмую строку из таблицы.",
+        "Убери с листа строку номер 26.",
+        "В таблице удали строку 13 целиком."
+      ],
+      "negative": [
+        "Вставь пустую строку на восьмое место в таблице.",
+        "Очисти содержимое строки 19, саму строку оставь.",
+        "Удали третий столбец таблицы."
+      ]
+    },
+    "log_work": {
+      "positive": [
+        "Запиши 40 минут работы над проектом «Маяк».",
+        "Я работала над проектом «Сосна» двадцать пять минут, внеси в отчёт.",
+        "В проекте «Гранит» прибавь 55 минут к рабочему времени."
+      ],
+      "negative": [
+        "Запиши 40 минут перерыва по проекту «Маяк».",
+        "Запусти таймер работы на 20 минут для проекта «Кедр».",
+        "Вычти 15 минут из рабочего времени по проекту «Река»."
+      ]
+    },
+    "log_break": {
+      "positive": [
+        "Отметь перерыв на 10 минут в проекте «Волна».",
+        "По проекту «Атлас» запиши пятнадцать минут на отдых.",
+        "Добавь 7 минут к перерывам в проекте «Лотос»."
+      ],
+      "negative": [
+        "Отметь 10 минут работы в проекте «Волна».",
+        "Запланируй на завтра перерыв на 30 минут по проекту «Ветер».",
+        "Поставь таймер на пять минут отдыха для проекта «Клён»."
+      ]
+    }
+  }
+}

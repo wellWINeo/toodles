@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try Toodles Compact 32. A bilingual model that turns English and Russian speech into structured tool calls directly in a browser.">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Toodles · Compact 32</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="microphone" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M9 22h6"/></symbol>
+    <symbol id="stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" fill="currentColor" rx="2"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m3 13 6 6L21 5"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M2 7h3m6 0h11M2 17h11m6 0h3"/><circle cx="8" cy="7" r="3"/><circle cx="16" cy="17" r="3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m6 4 14 8-14 8Z"/></symbol>
+  </svg>
+<header class="wrap">
+    <a class="brand" href="./"><img src="mark.svg" alt="" width="34" height="34">Toodles</a>
+    <nav>
+      <a href="#demo" data-ru="Демо">Demo</a>
+      <a href="#benchmarks" data-ru="Результаты">Benchmarks</a>
+      <a href="https://github.com/wellWINeo/toodles">GitHub<svg><use href="#out"/></svg></a>
+      <a id="hub" href="https://github.com/wellWINeo/toodles/blob/main/hub/README.md"><span data-ru="Карточка модели">Model card</span><svg><use href="#out"/></svg></a>
+    </nav>
+    <div class="langs"><button id="en" lang="en" aria-pressed="true">EN</button><button id="ru" lang="ru" aria-pressed="false">RU</button></div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow"><span class="dash"></span>Compact 32 <span class="divider">/</span> 1.93 MB</div>
+        <h1><span data-ru="От речи к">Speech in.</span><br><span data-ru="вызову функции">Tool calls out</span><em>.</em></h1>
+        <p data-ru="Компактная модель выбирает функцию и заполняет аргументы прямо во время речи. Английский и русский, всё в браузере.">A small model that selects a tool and fills in its arguments as you speak. Runs in your browser in English and Russian.</p>
+      </div>
+      <div class="art" aria-hidden="true"><canvas id="wave"></canvas></div>
+    </section>
+    <section id="demo">
+      <div class="heading">
+        <h2 data-ru="Попробовать">Live demo</h2>
+        <div class="indicator"><i></i><span id="status" role="status">Loading model…</span></div>
+      </div>
+<div class="console">
+        <div class="input-pane">
+          <div class="row"><label for="phrase" data-ru="Команда">Command</label>
+            <button id="tools" disabled><svg><use href="#sliders"/></svg><span id="tool-count">8 tools</span></button>
+          </div>
+          <div class="editor">
+            <textarea id="phrase" rows="2" maxlength="512" spellcheck="false" aria-describedby="hint">Set timer for fifteen minutes</textarea>
+            <button id="clear" aria-label="Clear"><svg><use href="#close"/></svg></button>
+          </div>
+          <div class="row actions">
+            <button id="mic" class="accent" disabled><svg><use href="#microphone"/></svg><span data-ru="Говорить">Speak</span></button>
+            <button id="replay" disabled><svg><use href="#play"/></svg><span data-ru="По словам">Word by word</span></button>
+          </div>
+          <div class="examples" id="examples"></div>
+        </div>
+        <div class="output-pane">
+          <div class="row tabs">
+            <button id="json-tab" aria-pressed="true">JSON</button>
+            <button id="trace-tab" aria-pressed="false" data-ru="Разбор">Trace</button>
+            <span id="elapsed"></span>
+            <button id="copy-result" disabled aria-label="Copy JSON"><svg><use href="#copy"/></svg></button>
+          </div>
+          <pre id="result" aria-live="polite"></pre>
+          <div id="trace" hidden></div>
+        </div>
+      </div>
+      <p class="hint" id="hint" data-ru="При первом включении микрофона загрузится Vosk (~50 МБ). Звук остаётся в браузере. Демо показывает вызов без исполнения.">First mic use downloads Vosk (~45 MB). Audio stays in this tab. The demo only proposes calls.</p>
+      <p id="notice" role="alert" hidden></p>
+    </section>
+    <section id="benchmarks">
+      <div class="heading">
+        <h2 data-ru="Новые инструменты">Unseen tools</h2>
+        <a href="https://github.com/wellWINeo/toodles/blob/main/docs/benchmarks.md"><span data-ru="Методика">Methodology</span><svg><use href="#out"/></svg></a>
+      </div>
+      <p data-ru="64 новые функции, по 10 схем в каждом меню. На каждом языке проверили 512 выполнимых команд и 896 случаев, где нужен отказ. Измеряли по тексту, без ошибок распознавания речи.">64 new functions, 10 schemas per menu. We tested 512 supported requests and 896 cases that should be declined in each language, using text to isolate the model from speech errors.</p>
+      <table>
+        <thead><tr><th data-ru="Модель">Model</th><th data-ru="Точный вызов ↑">Exact call ↑</th><th data-ru="Ложный вызов ↓">False call ↓</th><th data-ru="Верные пары ↑">Correct pairs ↑</th></tr></thead>
+        <tbody>
+          <tr class="ours"><th>Toodles <small>EN</small></th><td>43.9%</td><td>6.03%</td><td>220 / 512</td></tr>
+          <tr><th><a href="https://huggingface.co/Glimmer-X/TACT-tiny-function-calling-model">TACT<svg><use href="#out"/></svg></a> <small>EN</small></th><td>42.8%</td><td>91.07%</td><td>3 / 512</td></tr>
+          <tr class="ours"><th>Toodles <small>RU</small></th><td>52.0%</td><td>6.25%</td><td>253 / 512</td></tr>
+        </tbody>
+      </table>
+<p class="hint" data-ru="Верная пара требует точного вызова и отказа на той же фразе после удаления нужной функции. В синтетическом тесте преимущество по точности на английском статистически не подтверждено. На 64 естественных командах MASSIVE у TACT 28 точных вызовов, у Toodles 19.">A correct pair requires an exact call and a refusal on the same text after removing the tool. The English accuracy gap on these synthetic catalogs is inconclusive. On 64 natural English commands from MASSIVE, TACT got 28 exact calls and Toodles got 19.</p>
+    </section>
+  </main>
+  <footer class="wrap"><span>Toodles · Compact 32</span><a href="NOTICE.txt" data-ru="Источники и лицензии">Credits &amp; licenses</a><a href="https://github.com/wellWINeo/toodles/blob/main/results/exp32/compact32.zip"><span data-ru="Скачать модель">Model download</span><svg><use href="#out"/></svg></a></footer>
+  <dialog id="catalog">
+    <form id="edit-tools">
+      <div class="row"><h2 data-ru="Инструменты">Tool schemas</h2><button id="dismiss" type="button" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+      <p class="hint" data-ru="От 1 до 32 схем. До трёх обязательных полей на функцию. Типы — integer, boolean и string из одного слова.">Use 1–32 localized schemas with up to 3 required fields each. Supported types are integer, boolean and single-word string.</p>
+      <textarea id="schemas" maxlength="131072" rows="17" spellcheck="false" aria-label="JSON"></textarea>
+      <p id="schema-error" role="alert" hidden></p>
+      <div class="row"><button id="reset" type="button" data-ru="По умолчанию">Restore defaults</button><button class="accent" type="submit" data-ru="Применить">Apply tools</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

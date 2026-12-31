@@ -1,0 +1,1424 @@
+{
+  "first": {
+    "en": {
+      "catalogs": [
+        32,
+        33
+      ],
+      "inputs": "f545c59902b5cddfb3378f6e381d51021b1481ae4f7ad5a315eb7c5b6e79e584",
+      "stats": {
+        "15": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 100,
+          "selected": 127,
+          "strict": 100,
+          "correct": 486,
+          "neg_attempt": 62,
+          "neg_false": 60,
+          "neg_reject": 386,
+          "neg_foreign": 0,
+          "neg_incomplete": 2,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 9,
+          "both": 90,
+          "pass_false": false,
+          "pass_accuracy": true,
+          "beat_tact": true
+        },
+        "32": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 99,
+          "selected": 116,
+          "strict": 99,
+          "correct": 514,
+          "neg_attempt": 33,
+          "neg_false": 33,
+          "neg_reject": 415,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 8,
+          "both": 95,
+          "pass_false": false,
+          "pass_accuracy": false,
+          "beat_tact": false
+        },
+        "TACT": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 99,
+          "selected": 136,
+          "strict": 79,
+          "correct": 127,
+          "neg_attempt": 416,
+          "neg_false": 400,
+          "neg_reject": 28,
+          "neg_foreign": 15,
+          "neg_incomplete": 0,
+          "foreign": 20,
+          "invalid": 28,
+          "multiple": 6,
+          "incomplete": 0,
+          "both": 3,
+          "pass_false": false,
+          "pass_accuracy": false,
+          "beat_tact": false
+        }
+      },
+      "paired": {
+        "TACT→32": {
+          "hit": {
+            "gained": 55,
+            "lost": 55,
+            "diff_pp": 0.0,
+            "per_pair": [
+              2.0,
+              -1.0,
+              1.0,
+              -4.0,
+              -3.0,
+              -2.0,
+              3.0,
+              -12.0,
+              3.0,
+              1.0,
+              2.0,
+              4.0,
+              2.0,
+              -7.0,
+              6.0,
+              5.0
+            ],
+            "interval_pp": [
+              -14.844,
+              12.891
+            ]
+          },
+          "false": {
+            "gained": 3,
+            "lost": 370,
+            "diff_pp": -81.92,
+            "per_pair": [
+              -25.0,
+              -24.0,
+              -24.0,
+              -24.0,
+              -27.0,
+              -23.0,
+              -26.0,
+              -27.0,
+              -23.0,
+              -24.0,
+              -18.0,
+              -16.0,
+              -23.0,
+              -15.0,
+              -27.0,
+              -21.0
+            ],
+            "interval_pp": [
+              -87.723,
+              -75.446
+            ]
+          }
+        },
+        "15→32": {
+          "hit": {
+            "gained": 30,
+            "lost": 31,
+            "diff_pp": -0.391,
+            "per_pair": [
+              -3.0,
+              1.0,
+              9.0,
+              -2.0,
+              -3.0,
+              1.0,
+              -1.0,
+              -1.0,
+              1.0,
+              -1.0,
+              2.0,
+              -5.0,
+              0.0,
+              -6.0,
+              7.0,
+              0.0
+            ],
+            "interval_pp": [
+              -10.938,
+              11.328
+            ]
+          },
+          "false": {
+            "gained": 13,
+            "lost": 40,
+            "diff_pp": -6.027,
+            "per_pair": [
+              -3.0,
+              -3.0,
+              -2.0,
+              -5.0,
+              -2.0,
+              0.0,
+              -4.0,
+              0.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -5.0,
+              0.0,
+              2.0,
+              0.0,
+              -1.0
+            ],
+            "interval_pp": [
+              -9.375,
+              -2.679
+            ]
+          }
+        }
+      }
+    },
+    "ru": {
+      "catalogs": [
+        32,
+        33
+      ],
+      "inputs": "e33657c3745c6b23d2b9185981ed0cf7e20452d60bba8c6a831fa5ec4084e1b4",
+      "stats": {
+        "15": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 112,
+          "selected": 137,
+          "strict": 112,
+          "correct": 493,
+          "neg_attempt": 67,
+          "neg_false": 64,
+          "neg_reject": 381,
+          "neg_foreign": 0,
+          "neg_incomplete": 3,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 11,
+          "both": 96,
+          "pass_false": false,
+          "pass_accuracy": true
+        },
+        "32": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 128,
+          "selected": 146,
+          "strict": 128,
+          "correct": 540,
+          "neg_attempt": 36,
+          "neg_false": 35,
+          "neg_reject": 412,
+          "neg_foreign": 0,
+          "neg_incomplete": 1,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 9,
+          "both": 119,
+          "pass_false": false,
+          "pass_accuracy": true
+        }
+      },
+      "paired": {
+        "15→32": {
+          "hit": {
+            "gained": 38,
+            "lost": 22,
+            "diff_pp": 6.25,
+            "per_pair": [
+              0.0,
+              -4.0,
+              3.0,
+              3.0,
+              5.0,
+              -2.0,
+              -1.0,
+              0.0,
+              0.0,
+              -1.0,
+              4.0,
+              0.0,
+              0.0,
+              2.0,
+              4.0,
+              3.0
+            ],
+            "interval_pp": [
+              -1.172,
+              13.672
+            ]
+          },
+          "false": {
+            "gained": 14,
+            "lost": 43,
+            "diff_pp": -6.473,
+            "per_pair": [
+              -3.0,
+              -5.0,
+              -2.0,
+              -1.0,
+              -5.0,
+              -3.0,
+              -7.0,
+              0.0,
+              1.0,
+              -1.0,
+              2.0,
+              -5.0,
+              2.0,
+              4.0,
+              -6.0,
+              0.0
+            ],
+            "interval_pp": [
+              -11.83,
+              -1.116
+            ]
+          }
+        }
+      }
+    }
+  },
+  "next": {
+    "en": {
+      "catalogs": [
+        34,
+        35
+      ],
+      "inputs": "09e6a10417d64c74c5df4082edf6658500b86d6d55db79f7bed67c598a96de70",
+      "stats": {
+        "15": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 97,
+          "selected": 116,
+          "strict": 97,
+          "correct": 512,
+          "neg_attempt": 33,
+          "neg_false": 33,
+          "neg_reject": 415,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 6,
+          "both": 94,
+          "pass_false": false,
+          "pass_accuracy": true,
+          "beat_tact": false
+        },
+        "32": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 126,
+          "selected": 138,
+          "strict": 126,
+          "correct": 553,
+          "neg_attempt": 21,
+          "neg_false": 21,
+          "neg_reject": 427,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 3,
+          "both": 125,
+          "pass_false": true,
+          "pass_accuracy": true,
+          "beat_tact": true
+        },
+        "34": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 116,
+          "selected": 127,
+          "strict": 116,
+          "correct": 543,
+          "neg_attempt": 21,
+          "neg_false": 21,
+          "neg_reject": 427,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 3,
+          "both": 116,
+          "pass_false": true,
+          "pass_accuracy": true,
+          "beat_tact": false
+        },
+        "34-balanced": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 122,
+          "selected": 134,
+          "strict": 122,
+          "correct": 548,
+          "neg_attempt": 22,
+          "neg_false": 22,
+          "neg_reject": 426,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 3,
+          "both": 122,
+          "pass_false": true,
+          "pass_accuracy": true,
+          "beat_tact": true
+        },
+        "TACT": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 120,
+          "selected": 162,
+          "strict": 77,
+          "correct": 139,
+          "neg_attempt": 424,
+          "neg_false": 416,
+          "neg_reject": 19,
+          "neg_foreign": 7,
+          "neg_incomplete": 0,
+          "foreign": 13,
+          "invalid": 19,
+          "multiple": 8,
+          "incomplete": 0,
+          "both": 0,
+          "pass_false": false,
+          "pass_accuracy": true,
+          "beat_tact": false
+        }
+      },
+      "paired": {
+        "TACT→32": {
+          "hit": {
+            "gained": 58,
+            "lost": 52,
+            "diff_pp": 2.344,
+            "per_pair": [
+              0.0,
+              -2.0,
+              6.0,
+              -1.0,
+              6.0,
+              -4.0,
+              4.0,
+              -6.0,
+              -1.0,
+              -1.0,
+              5.0,
+              -6.0,
+              6.0,
+              -7.0,
+              0.0,
+              7.0
+            ],
+            "interval_pp": [
+              -11.328,
+              16.406
+            ]
+          },
+          "false": {
+            "gained": 2,
+            "lost": 397,
+            "diff_pp": -88.17,
+            "per_pair": [
+              -23.0,
+              -25.0,
+              -25.0,
+              -25.0,
+              -26.0,
+              -24.0,
+              -25.0,
+              -26.0,
+              -24.0,
+              -25.0,
+              -26.0,
+              -22.0,
+              -23.0,
+              -26.0,
+              -27.0,
+              -23.0
+            ],
+            "interval_pp": [
+              -90.407,
+              -85.714
+            ]
+          }
+        },
+        "TACT→34": {
+          "hit": {
+            "gained": 48,
+            "lost": 52,
+            "diff_pp": -1.562,
+            "per_pair": [
+              -1.0,
+              -3.0,
+              5.0,
+              -1.0,
+              1.0,
+              -5.0,
+              4.0,
+              -6.0,
+              -1.0,
+              -1.0,
+              5.0,
+              -7.0,
+              5.0,
+              -6.0,
+              0.0,
+              7.0
+            ],
+            "interval_pp": [
+              -14.453,
+              11.719
+            ]
+          },
+          "false": {
+            "gained": 1,
+            "lost": 396,
+            "diff_pp": -88.17,
+            "per_pair": [
+              -23.0,
+              -25.0,
+              -25.0,
+              -25.0,
+              -26.0,
+              -23.0,
+              -25.0,
+              -26.0,
+              -24.0,
+              -25.0,
+              -26.0,
+              -22.0,
+              -23.0,
+              -26.0,
+              -27.0,
+              -24.0
+            ],
+            "interval_pp": [
+              -90.402,
+              -85.714
+            ]
+          }
+        },
+        "TACT→34-balanced": {
+          "hit": {
+            "gained": 53,
+            "lost": 51,
+            "diff_pp": 0.781,
+            "per_pair": [
+              0.0,
+              -2.0,
+              5.0,
+              0.0,
+              3.0,
+              -5.0,
+              4.0,
+              -6.0,
+              -1.0,
+              -1.0,
+              5.0,
+              -7.0,
+              5.0,
+              -5.0,
+              0.0,
+              7.0
+            ],
+            "interval_pp": [
+              -12.109,
+              13.672
+            ]
+          },
+          "false": {
+            "gained": 1,
+            "lost": 395,
+            "diff_pp": -87.946,
+            "per_pair": [
+              -23.0,
+              -25.0,
+              -25.0,
+              -25.0,
+              -26.0,
+              -23.0,
+              -25.0,
+              -26.0,
+              -24.0,
+              -24.0,
+              -26.0,
+              -22.0,
+              -23.0,
+              -26.0,
+              -27.0,
+              -24.0
+            ],
+            "interval_pp": [
+              -90.402,
+              -85.491
+            ]
+          }
+        },
+        "15→32": {
+          "hit": {
+            "gained": 41,
+            "lost": 12,
+            "diff_pp": 11.328,
+            "per_pair": [
+              -2.0,
+              3.0,
+              3.0,
+              -1.0,
+              4.0,
+              2.0,
+              1.0,
+              0.0,
+              -4.0,
+              4.0,
+              5.0,
+              2.0,
+              3.0,
+              1.0,
+              5.0,
+              3.0
+            ],
+            "interval_pp": [
+              3.516,
+              18.359
+            ]
+          },
+          "false": {
+            "gained": 6,
+            "lost": 18,
+            "diff_pp": -2.679,
+            "per_pair": [
+              -2.0,
+              0.0,
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              -1.0,
+              0.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "interval_pp": [
+              -4.464,
+              -0.893
+            ]
+          }
+        },
+        "15→34": {
+          "hit": {
+            "gained": 32,
+            "lost": 13,
+            "diff_pp": 7.422,
+            "per_pair": [
+              -3.0,
+              2.0,
+              2.0,
+              -1.0,
+              -1.0,
+              1.0,
+              1.0,
+              0.0,
+              -4.0,
+              4.0,
+              5.0,
+              1.0,
+              2.0,
+              2.0,
+              5.0,
+              3.0
+            ],
+            "interval_pp": [
+              -0.391,
+              14.844
+            ]
+          },
+          "false": {
+            "gained": 5,
+            "lost": 17,
+            "diff_pp": -2.679,
+            "per_pair": [
+              -2.0,
+              0.0,
+              -1.0,
+              -1.0,
+              0.0,
+              1.0,
+              -1.0,
+              0.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "interval_pp": [
+              -4.464,
+              -1.116
+            ]
+          }
+        },
+        "15→34-balanced": {
+          "hit": {
+            "gained": 35,
+            "lost": 10,
+            "diff_pp": 9.766,
+            "per_pair": [
+              -2.0,
+              3.0,
+              2.0,
+              0.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              -4.0,
+              4.0,
+              5.0,
+              1.0,
+              2.0,
+              3.0,
+              5.0,
+              3.0
+            ],
+            "interval_pp": [
+              2.344,
+              16.406
+            ]
+          },
+          "false": {
+            "gained": 6,
+            "lost": 17,
+            "diff_pp": -2.455,
+            "per_pair": [
+              -2.0,
+              0.0,
+              -1.0,
+              -1.0,
+              0.0,
+              1.0,
+              -1.0,
+              0.0,
+              -2.0,
+              -1.0,
+              -2.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "interval_pp": [
+              -4.018,
+              -0.893
+            ]
+          }
+        }
+      }
+    },
+    "ru": {
+      "catalogs": [
+        34,
+        35
+      ],
+      "inputs": "791c4597fdf3b7647ba575abd553b2d6af01da8355d65612bbb42d8cfe0292b0",
+      "stats": {
+        "15": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 127,
+          "selected": 149,
+          "strict": 127,
+          "correct": 527,
+          "neg_attempt": 48,
+          "neg_false": 47,
+          "neg_reject": 400,
+          "neg_foreign": 0,
+          "neg_incomplete": 1,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 7,
+          "both": 125,
+          "pass_false": false,
+          "pass_accuracy": true
+        },
+        "32": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 138,
+          "selected": 158,
+          "strict": 138,
+          "correct": 565,
+          "neg_attempt": 21,
+          "neg_false": 21,
+          "neg_reject": 427,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 5,
+          "both": 134,
+          "pass_false": true,
+          "pass_accuracy": true
+        },
+        "34": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 123,
+          "selected": 137,
+          "strict": 123,
+          "correct": 560,
+          "neg_attempt": 11,
+          "neg_false": 11,
+          "neg_reject": 437,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 4,
+          "both": 123,
+          "pass_false": true,
+          "pass_accuracy": false
+        },
+        "34-balanced": {
+          "n": 704,
+          "calls": 256,
+          "negatives": 448,
+          "hits": 128,
+          "selected": 146,
+          "strict": 128,
+          "correct": 563,
+          "neg_attempt": 13,
+          "neg_false": 13,
+          "neg_reject": 435,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 5,
+          "both": 128,
+          "pass_false": true,
+          "pass_accuracy": true
+        }
+      },
+      "paired": {
+        "15→32": {
+          "hit": {
+            "gained": 29,
+            "lost": 18,
+            "diff_pp": 4.297,
+            "per_pair": [
+              -2.0,
+              1.0,
+              -4.0,
+              2.0,
+              0.0,
+              4.0,
+              5.0,
+              1.0,
+              0.0,
+              -2.0,
+              2.0,
+              -1.0,
+              3.0,
+              0.0,
+              0.0,
+              2.0
+            ],
+            "interval_pp": [
+              -2.734,
+              11.328
+            ]
+          },
+          "false": {
+            "gained": 3,
+            "lost": 29,
+            "diff_pp": -5.804,
+            "per_pair": [
+              -4.0,
+              -1.0,
+              -5.0,
+              -3.0,
+              -2.0,
+              0.0,
+              0.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "interval_pp": [
+              -8.482,
+              -3.348
+            ]
+          }
+        },
+        "15→34": {
+          "hit": {
+            "gained": 18,
+            "lost": 22,
+            "diff_pp": -1.562,
+            "per_pair": [
+              -5.0,
+              0.0,
+              -4.0,
+              2.0,
+              0.0,
+              4.0,
+              4.0,
+              0.0,
+              -1.0,
+              -2.0,
+              1.0,
+              -2.0,
+              0.0,
+              -2.0,
+              0.0,
+              1.0
+            ],
+            "interval_pp": [
+              -8.984,
+              5.859
+            ]
+          },
+          "false": {
+            "gained": 2,
+            "lost": 38,
+            "diff_pp": -8.036,
+            "per_pair": [
+              -6.0,
+              -2.0,
+              -5.0,
+              -2.0,
+              -2.0,
+              -3.0,
+              0.0,
+              -2.0,
+              -2.0,
+              -3.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              -1.0,
+              0.0
+            ],
+            "interval_pp": [
+              -10.714,
+              -5.58
+            ]
+          }
+        },
+        "15→34-balanced": {
+          "hit": {
+            "gained": 22,
+            "lost": 21,
+            "diff_pp": 0.391,
+            "per_pair": [
+              -4.0,
+              0.0,
+              -4.0,
+              2.0,
+              0.0,
+              4.0,
+              5.0,
+              1.0,
+              -1.0,
+              -2.0,
+              2.0,
+              -2.0,
+              0.0,
+              -1.0,
+              0.0,
+              1.0
+            ],
+            "interval_pp": [
+              -6.641,
+              7.812
+            ]
+          },
+          "false": {
+            "gained": 2,
+            "lost": 36,
+            "diff_pp": -7.589,
+            "per_pair": [
+              -6.0,
+              -2.0,
+              -5.0,
+              -2.0,
+              -2.0,
+              -3.0,
+              0.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              -1.0,
+              -1.0,
+              0.0
+            ],
+            "interval_pp": [
+              -10.268,
+              -5.134
+            ]
+          }
+        }
+      }
+    }
+  },
+  "all": {
+    "en": {
+      "catalogs": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "inputs": "6e65cd80ee97aca655d98f865bab95ad948b675828ece5357407c439672c31e9",
+      "stats": {
+        "15": {
+          "n": 1408,
+          "calls": 512,
+          "negatives": 896,
+          "hits": 197,
+          "selected": 243,
+          "strict": 197,
+          "correct": 998,
+          "neg_attempt": 95,
+          "neg_false": 93,
+          "neg_reject": 801,
+          "neg_foreign": 0,
+          "neg_incomplete": 2,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 15,
+          "both": 184,
+          "pass_false": false,
+          "pass_accuracy": true,
+          "beat_tact": false
+        },
+        "32": {
+          "n": 1408,
+          "calls": 512,
+          "negatives": 896,
+          "hits": 225,
+          "selected": 254,
+          "strict": 225,
+          "correct": 1067,
+          "neg_attempt": 54,
+          "neg_false": 54,
+          "neg_reject": 842,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 11,
+          "both": 220,
+          "pass_false": false,
+          "pass_accuracy": true,
+          "beat_tact": true
+        },
+        "TACT": {
+          "n": 1408,
+          "calls": 512,
+          "negatives": 896,
+          "hits": 219,
+          "selected": 298,
+          "strict": 156,
+          "correct": 266,
+          "neg_attempt": 840,
+          "neg_false": 816,
+          "neg_reject": 47,
+          "neg_foreign": 22,
+          "neg_incomplete": 0,
+          "foreign": 33,
+          "invalid": 47,
+          "multiple": 14,
+          "incomplete": 0,
+          "both": 3,
+          "pass_false": false,
+          "pass_accuracy": true,
+          "beat_tact": false
+        }
+      },
+      "paired": {
+        "TACT→32": {
+          "hit": {
+            "gained": 113,
+            "lost": 107,
+            "diff_pp": 1.172,
+            "per_pair": [
+              2.0,
+              -1.0,
+              1.0,
+              -4.0,
+              -3.0,
+              -2.0,
+              3.0,
+              -12.0,
+              3.0,
+              1.0,
+              2.0,
+              4.0,
+              2.0,
+              -7.0,
+              6.0,
+              5.0,
+              0.0,
+              -2.0,
+              6.0,
+              -1.0,
+              6.0,
+              -4.0,
+              4.0,
+              -6.0,
+              -1.0,
+              -1.0,
+              5.0,
+              -6.0,
+              6.0,
+              -7.0,
+              0.0,
+              7.0
+            ],
+            "interval_pp": [
+              -9.18,
+              10.742
+            ]
+          },
+          "false": {
+            "gained": 5,
+            "lost": 767,
+            "diff_pp": -85.045,
+            "per_pair": [
+              -25.0,
+              -24.0,
+              -24.0,
+              -24.0,
+              -27.0,
+              -23.0,
+              -26.0,
+              -27.0,
+              -23.0,
+              -24.0,
+              -18.0,
+              -16.0,
+              -23.0,
+              -15.0,
+              -27.0,
+              -21.0,
+              -23.0,
+              -25.0,
+              -25.0,
+              -25.0,
+              -26.0,
+              -24.0,
+              -25.0,
+              -26.0,
+              -24.0,
+              -25.0,
+              -26.0,
+              -22.0,
+              -23.0,
+              -26.0,
+              -27.0,
+              -23.0
+            ],
+            "interval_pp": [
+              -88.393,
+              -81.473
+            ]
+          }
+        },
+        "15→32": {
+          "hit": {
+            "gained": 71,
+            "lost": 43,
+            "diff_pp": 5.469,
+            "per_pair": [
+              -3.0,
+              1.0,
+              9.0,
+              -2.0,
+              -3.0,
+              1.0,
+              -1.0,
+              -1.0,
+              1.0,
+              -1.0,
+              2.0,
+              -5.0,
+              0.0,
+              -6.0,
+              7.0,
+              0.0,
+              -2.0,
+              3.0,
+              3.0,
+              -1.0,
+              4.0,
+              2.0,
+              1.0,
+              0.0,
+              -4.0,
+              4.0,
+              5.0,
+              2.0,
+              3.0,
+              1.0,
+              5.0,
+              3.0
+            ],
+            "interval_pp": [
+              -1.562,
+              12.695
+            ]
+          },
+          "false": {
+            "gained": 19,
+            "lost": 58,
+            "diff_pp": -4.353,
+            "per_pair": [
+              -3.0,
+              -3.0,
+              -2.0,
+              -5.0,
+              -2.0,
+              0.0,
+              -4.0,
+              0.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -5.0,
+              0.0,
+              2.0,
+              0.0,
+              -1.0,
+              -2.0,
+              0.0,
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              -1.0,
+              0.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -2.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "interval_pp": [
+              -6.362,
+              -2.455
+            ]
+          }
+        }
+      }
+    },
+    "ru": {
+      "catalogs": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "inputs": "5436c200250f64d88450687139078657a3e04e77eb2ce570ea9b671c5f831e62",
+      "stats": {
+        "15": {
+          "n": 1408,
+          "calls": 512,
+          "negatives": 896,
+          "hits": 239,
+          "selected": 286,
+          "strict": 239,
+          "correct": 1020,
+          "neg_attempt": 115,
+          "neg_false": 111,
+          "neg_reject": 781,
+          "neg_foreign": 0,
+          "neg_incomplete": 4,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 18,
+          "both": 221,
+          "pass_false": false,
+          "pass_accuracy": true
+        },
+        "32": {
+          "n": 1408,
+          "calls": 512,
+          "negatives": 896,
+          "hits": 266,
+          "selected": 304,
+          "strict": 266,
+          "correct": 1105,
+          "neg_attempt": 57,
+          "neg_false": 56,
+          "neg_reject": 839,
+          "neg_foreign": 0,
+          "neg_incomplete": 1,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 14,
+          "both": 253,
+          "pass_false": false,
+          "pass_accuracy": true
+        }
+      },
+      "paired": {
+        "15→32": {
+          "hit": {
+            "gained": 67,
+            "lost": 40,
+            "diff_pp": 5.273,
+            "per_pair": [
+              0.0,
+              -4.0,
+              3.0,
+              3.0,
+              5.0,
+              -2.0,
+              -1.0,
+              0.0,
+              0.0,
+              -1.0,
+              4.0,
+              0.0,
+              0.0,
+              2.0,
+              4.0,
+              3.0,
+              -2.0,
+              1.0,
+              -4.0,
+              2.0,
+              0.0,
+              4.0,
+              5.0,
+              1.0,
+              0.0,
+              -2.0,
+              2.0,
+              -1.0,
+              3.0,
+              0.0,
+              0.0,
+              2.0
+            ],
+            "interval_pp": [
+              0.195,
+              10.352
+            ]
+          },
+          "false": {
+            "gained": 17,
+            "lost": 72,
+            "diff_pp": -6.138,
+            "per_pair": [
+              -3.0,
+              -5.0,
+              -2.0,
+              -1.0,
+              -5.0,
+              -3.0,
+              -7.0,
+              0.0,
+              1.0,
+              -1.0,
+              2.0,
+              -5.0,
+              2.0,
+              4.0,
+              -6.0,
+              0.0,
+              -4.0,
+              -1.0,
+              -5.0,
+              -3.0,
+              -2.0,
+              0.0,
+              0.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -2.0,
+              -2.0,
+              -2.0,
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "interval_pp": [
+              -9.263,
+              -3.125
+            ]
+          }
+        }
+      }
+    }
+  }
+}

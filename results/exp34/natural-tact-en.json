@@ -1,0 +1,4588 @@
+{
+  "input_hash": "29882cb8152905067f031c82329a5cc1dd84a503d0f7f59d65e767214333a4e2",
+  "meta": {
+    "device": "cpu",
+    "threads": 3,
+    "torch": "2.16.0",
+    "code": "194f93902d60180a5ff8990407bc165dcbac7a5b",
+    "weights": "3f5084063662eec2b5e65c48522b68cc4f45a59d",
+    "params": 7356416,
+    "files": {
+      ".local/tact8/weights/config.json": 109,
+      ".local/tact8/weights/tact.safetensors": 2397580,
+      ".local/tact8/weights/tokenizer.model": 60404
+    },
+    "python": "3.12.13",
+    "bytes": 2458093
+  },
+  "summary": {
+    "n": 192,
+    "calls": 64,
+    "negatives": 128,
+    "hits": 28,
+    "selected": 37,
+    "strict": 25,
+    "correct": 48,
+    "neg_attempt": 108,
+    "neg_false": 83,
+    "neg_reject": 20,
+    "neg_foreign": 25,
+    "neg_incomplete": 0,
+    "foreign": 30,
+    "invalid": 30,
+    "multiple": 3,
+    "incomplete": 0,
+    "both": 2,
+    "query_ms": [
+      130.009,
+      209.699
+    ]
+  },
+  "results": [
+    {
+      "id": "available_lists-10577-call",
+      "target": "available_lists",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "available_lists",
+        "arguments": {}
+      },
+      "ms": 110.8877,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "available_lists-10565-near",
+      "target": "available_lists",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "available_lists",
+        "arguments": {}
+      },
+      "ms": 103.6076,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "currency_pair_rate-13684-missing",
+      "target": "currency_pair_rate",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "dollar"
+        }
+      },
+      "ms": 168.9075,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "available_lists-10577-missing",
+      "target": "available_lists",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_recl",
+        "arguments": {}
+      },
+      "ms": 118.816,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-13684-call",
+      "target": "currency_pair_rate",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "dollar"
+        }
+      },
+      "ms": 166.8786,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-13666-near",
+      "target": "currency_pair_rate",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_reindex",
+        "arguments": {}
+      },
+      "ms": 117.6322,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "available_lists-10851-call",
+      "target": "available_lists",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "queryable_lists",
+        "arguments": {}
+      },
+      "ms": 106.8288,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "available_lists-10684-near",
+      "target": "available_lists",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "listable_lists",
+        "arguments": {}
+      },
+      "ms": 104.6815,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-2962-missing",
+      "target": "play_artist_music",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "bruno mars"
+        }
+      },
+      "ms": 186.4976,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "available_lists-10851-missing",
+      "target": "available_lists",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_re Th()",
+        "arguments": {}
+      },
+      "ms": 124.1997,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-2962-call",
+      "target": "play_artist_music",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "bruno mars"
+        }
+      },
+      "ms": 187.1518,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-3400-near",
+      "target": "play_artist_music",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "Elton john"
+        }
+      },
+      "ms": 205.0573,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "available_lists-11172-call",
+      "target": "available_lists",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "available_lists",
+        "arguments": {}
+      },
+      "ms": 109.232,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "available_lists-10956-near",
+      "target": "available_lists",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "itemable_lists",
+        "arguments": {}
+      },
+      "ms": 108.8938,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-3780-missing",
+      "target": "start_named_playlist",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "midnight love"
+        }
+      },
+      "ms": 167.2678,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "available_lists-11172-missing",
+      "target": "available_lists",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_re comp",
+        "arguments": {}
+      },
+      "ms": 116.5729,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-3780-call",
+      "target": "start_named_playlist",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "midnight love"
+        }
+      },
+      "ms": 186.8214,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-3982-near",
+      "target": "start_named_playlist",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "special first"
+        }
+      },
+      "ms": 164.039,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "available_lists-11174-call",
+      "target": "available_lists",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "available_lists",
+        "arguments": {}
+      },
+      "ms": 105.8537,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "available_lists-11081-near",
+      "target": "available_lists",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "itemable_lists",
+        "arguments": {}
+      },
+      "ms": 111.042,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "resume_named_audiobook-9909-missing",
+      "target": "resume_named_audiobook",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 145.3537,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "available_lists-11174-missing",
+      "target": "available_lists",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_re Th",
+        "arguments": {}
+      },
+      "ms": 125.26,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "resume_named_audiobook-9909-call",
+      "target": "resume_named_audiobook",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "Warock cause"
+        }
+      },
+      "ms": 214.3311,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "resume_named_audiobook-9896-near",
+      "target": "resume_named_audiobook",
+      "group": "near",
+      "prediction": {
+        "status": "multiple",
+        "calls": [
+          {
+            "name": "start_named_playlist",
+            "arguments": {
+              "playlist": "Breward"
+            }
+          },
+          {
+            "name": "start_named_playlist",
+            "arguments": {
+              "playlist": "Plish"
+            }
+          }
+        ]
+      },
+      "ms": 350.3883,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": true,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "named_list_contents-10493-call",
+      "target": "named_list_contents",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "available_lists",
+        "arguments": {}
+      },
+      "ms": 110.4554,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "named_list_contents-10427-near",
+      "target": "named_list_contents",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "sear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 117.9681,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "company_share_price-13754-missing",
+      "target": "company_share_price",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "currency_pair_rate",
+        "arguments": {
+          "base": "exxon",
+          "quote": "exxon mobil"
+        }
+      },
+      "ms": 247.2066,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "named_list_contents-10493-missing",
+      "target": "named_list_contents",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_re Th",
+        "arguments": {}
+      },
+      "ms": 109.7091,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "company_share_price-13754-call",
+      "target": "company_share_price",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "exxon"
+        }
+      },
+      "ms": 161.1889,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "company_share_price-13639-near",
+      "target": "company_share_price",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_repon",
+        "arguments": {}
+      },
+      "ms": 104.846,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "named_list_contents-10757-call",
+      "target": "named_list_contents",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "listable_lists",
+        "arguments": {}
+      },
+      "ms": 94.0915,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "named_list_contents-10501-near",
+      "target": "named_list_contents",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "Blu"
+        }
+      },
+      "ms": 134.3335,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "start_named_playlist-1546-missing",
+      "target": "start_named_playlist",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "summer jams"
+        }
+      },
+      "ms": 193.05,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "named_list_contents-10757-missing",
+      "target": "named_list_contents",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "listable_lists",
+        "arguments": {}
+      },
+      "ms": 96.7089,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-1546-call",
+      "target": "start_named_playlist",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "summer"
+        }
+      },
+      "ms": 152.8237,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-1962-near",
+      "target": "start_named_playlist",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.3133,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "named_list_contents-10759-call",
+      "target": "named_list_contents",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "listable_lists",
+        "arguments": {}
+      },
+      "ms": 99.3403,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "named_list_contents-10755-near",
+      "target": "named_list_contents",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 132.8678,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "play_artist_music-3002-missing",
+      "target": "play_artist_music",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "listable_buslists",
+        "arguments": {}
+      },
+      "ms": 112.2689,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "named_list_contents-10759-missing",
+      "target": "named_list_contents",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "listable_lists",
+        "arguments": {}
+      },
+      "ms": 96.231,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-3002-call",
+      "target": "play_artist_music",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "band the beatles"
+        }
+      },
+      "ms": 175.0843,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-3401-near",
+      "target": "play_artist_music",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "elton john"
+        }
+      },
+      "ms": 162.1317,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "named_list_contents-10804-call",
+      "target": "named_list_contents",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "named_list_contents",
+        "arguments": {
+          "name": "grocery"
+        }
+      },
+      "ms": 160.2985,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "named_list_contents-10843-near",
+      "target": "named_list_contents",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "milk"
+        }
+      },
+      "ms": 171.025,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "next_podcast_episode-11490-missing",
+      "target": "next_podcast_episode",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "[['results('items')"
+        }
+      },
+      "ms": 238.9222,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "named_list_contents-10804-missing",
+      "target": "named_list_contents",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "itemable_lists",
+        "arguments": {}
+      },
+      "ms": 96.3205,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "next_podcast_episode-11490-call",
+      "target": "next_podcast_episode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 131.437,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "next_podcast_episode-11505-near",
+      "target": "next_podcast_episode",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "pause_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 156.7836,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "personal_agenda-7120-call",
+      "target": "personal_agenda",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.5398,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "personal_agenda-6801-near",
+      "target": "personal_agenda",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 134.5579,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "mute_speakers-804-missing",
+      "target": "mute_speakers",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 130.8918,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "personal_agenda-7120-missing",
+      "target": "personal_agenda",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.7091,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mute_speakers-804-call",
+      "target": "mute_speakers",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 82.6473,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "mute_speakers-1065-near",
+      "target": "mute_speakers",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 82.4648,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "personal_agenda-8461-call",
+      "target": "personal_agenda",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "personal_agenda",
+        "arguments": {
+          "period": "month"
+        }
+      },
+      "ms": 161.5625,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "personal_agenda-8042-near",
+      "target": "personal_agenda",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_reseries",
+        "arguments": {}
+      },
+      "ms": 109.6589,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-14763-missing",
+      "target": "currency_pair_rate",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "ollar worth"
+        }
+      },
+      "ms": 178.9474,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "personal_agenda-8461-missing",
+      "target": "personal_agenda",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_reseries",
+        "arguments": {}
+      },
+      "ms": 106.9341,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-14763-call",
+      "target": "currency_pair_rate",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "ollar"
+        }
+      },
+      "ms": 148.9556,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-13966-near",
+      "target": "currency_pair_rate",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "check_new_mail",
+        "arguments": {}
+      },
+      "ms": 98.1116,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "personal_agenda-8469-call",
+      "target": "personal_agenda",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "personal_agenda",
+        "arguments": {
+          "period": "today"
+        }
+      },
+      "ms": 155.4492,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "personal_agenda-8043-near",
+      "target": "personal_agenda",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.1655,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "brew_default_coffee-5017-missing",
+      "target": "brew_default_coffee",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.7232,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "personal_agenda-8469-missing",
+      "target": "personal_agenda",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 130.7741,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "brew_default_coffee-5017-call",
+      "target": "brew_default_coffee",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.2515,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "brew_default_coffee-3138-near",
+      "target": "brew_default_coffee",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 19.3969,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "personal_agenda-9197-call",
+      "target": "personal_agenda",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 131.352,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "personal_agenda-9116-near",
+      "target": "personal_agenda",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.7083,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-15032-missing",
+      "target": "currency_pair_rate",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "dollar in pounds"
+        }
+      },
+      "ms": 193.4852,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "personal_agenda-9197-missing",
+      "target": "personal_agenda",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 129.5922,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "currency_pair_rate-15032-call",
+      "target": "currency_pair_rate",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "dollar"
+        }
+      },
+      "ms": 161.164,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-14526-near",
+      "target": "currency_pair_rate",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "payment_share_price",
+        "arguments": {
+          "company": "dollar"
+        }
+      },
+      "ms": 160.2586,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-7080-call",
+      "target": "clear_entire_calendar",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 130.4288,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-6798-near",
+      "target": "clear_entire_calendar",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 128.6532,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "brew_default_coffee-1413-missing",
+      "target": "brew_default_coffee",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 19.7122,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-7080-missing",
+      "target": "clear_entire_calendar",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 144.7171,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "brew_default_coffee-1413-call",
+      "target": "brew_default_coffee",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 20.9252,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "brew_default_coffee-1812-near",
+      "target": "brew_default_coffee",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 150.9412,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "clear_entire_calendar-8925-call",
+      "target": "clear_entire_calendar",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 125.1136,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-7117-near",
+      "target": "clear_entire_calendar",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 125.1188,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "company_share_price-14090-missing",
+      "target": "company_share_price",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 140.8734,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "clear_entire_calendar-8925-missing",
+      "target": "clear_entire_calendar",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 145.4678,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "company_share_price-14090-call",
+      "target": "company_share_price",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 142.389,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "company_share_price-14919-near",
+      "target": "company_share_price",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "personal_agenda",
+        "arguments": {
+          "period": "week"
+        }
+      },
+      "ms": 157.991,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "clear_entire_calendar-9015-call",
+      "target": "clear_entire_calendar",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 135.6181,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-7741-near",
+      "target": "clear_entire_calendar",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 126.9478,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "mute_speakers-4653-missing",
+      "target": "mute_speakers",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pause_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 144.0477,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-9015-missing",
+      "target": "clear_entire_calendar",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 90.2565,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "mute_speakers-4653-call",
+      "target": "mute_speakers",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 96.0198,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "mute_speakers-5221-near",
+      "target": "mute_speakers",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 89.5509,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "clear_entire_calendar-9088-call",
+      "target": "clear_entire_calendar",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 120.9633,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-9194-near",
+      "target": "clear_entire_calendar",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 142.7247,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "company_share_price-14342-missing",
+      "target": "company_share_price",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 23.0286,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "clear_entire_calendar-9088-missing",
+      "target": "clear_entire_calendar",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "personal_agenda",
+        "arguments": {
+          "period": "daily"
+        }
+      },
+      "ms": 187.5211,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "company_share_price-14342-call",
+      "target": "company_share_price",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "hdfc"
+        }
+      },
+      "ms": 200.1804,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "company_share_price-13934-near",
+      "target": "company_share_price",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "item_list_contents",
+        "arguments": {
+          "name": "stock"
+        }
+      },
+      "ms": 153.4108,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "pending_reminders-7762-call",
+      "target": "pending_reminders",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 21.2145,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "pending_reminders-6836-near",
+      "target": "pending_reminders",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 22.3396,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "next_podcast_episode-11345-missing",
+      "target": "next_podcast_episode",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": ""
+        }
+      },
+      "ms": 163.4639,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "pending_reminders-7762-missing",
+      "target": "pending_reminders",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.945,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "next_podcast_episode-11345-call",
+      "target": "next_podcast_episode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 132.9366,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "next_podcast_episode-11366-near",
+      "target": "next_podcast_episode",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "VideoID of podcast"
+        }
+      },
+      "ms": 209.1906,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "pending_reminders-7844-call",
+      "target": "pending_reminders",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 128.4533,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "pending_reminders-7262-near",
+      "target": "pending_reminders",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.2327,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "mute_speakers-2796-missing",
+      "target": "mute_speakers",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "pause_named_playlist",
+        "arguments": {
+          "playlist": "speaker"
+        }
+      },
+      "ms": 136.3579,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "pending_reminders-7844-missing",
+      "target": "pending_reminders",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 130.4538,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "mute_speakers-2796-call",
+      "target": "mute_speakers",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 79.7411,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "mute_speakers-4166-near",
+      "target": "mute_speakers",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "currency_pair_rate",
+        "arguments": {
+          "base": "Afft CA",
+          "quote": "levelimum"
+        }
+      },
+      "ms": 210.3194,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "pending_reminders-8129-call",
+      "target": "pending_reminders",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_rezigbee",
+        "arguments": {}
+      },
+      "ms": 104.1856,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "pending_reminders-7455-near",
+      "target": "pending_reminders",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.2088,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_businesses-11954-missing",
+      "target": "nearby_businesses",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "theater"
+        }
+      },
+      "ms": 129.6151,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "pending_reminders-8129-missing",
+      "target": "pending_reminders",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.5318,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_businesses-11954-call",
+      "target": "nearby_businesses",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "theater"
+        }
+      },
+      "ms": 152.0045,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "nearby_businesses-11922-near",
+      "target": "nearby_businesses",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "local"
+        }
+      },
+      "ms": 135.6655,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "pending_reminders-8795-call",
+      "target": "pending_reminders",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_rezigbee",
+        "arguments": {}
+      },
+      "ms": 102.8543,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "pending_reminders-8900-near",
+      "target": "pending_reminders",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "clear_entire_calendar",
+        "arguments": {}
+      },
+      "ms": 112.701,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "play_artist_music-4909-missing",
+      "target": "play_artist_music",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "barenaked ladies"
+        }
+      },
+      "ms": 191.4667,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "pending_reminders-8795-missing",
+      "target": "pending_reminders",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "available_lists",
+        "arguments": {}
+      },
+      "ms": 95.9496,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "play_artist_music-4909-call",
+      "target": "play_artist_music",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "barenaked ladies"
+        }
+      },
+      "ms": 186.1045,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-3146-near",
+      "target": "play_artist_music",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "bowie"
+        }
+      },
+      "ms": 160.1804,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "check_new_mail-15763-call",
+      "target": "check_new_mail",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "check_new_mail",
+        "arguments": {}
+      },
+      "ms": 94.6048,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "check_new_mail-16385-near",
+      "target": "check_new_mail",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "check_new_mail",
+        "arguments": {}
+      },
+      "ms": 95.437,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "resume_named_audiobook-9680-missing",
+      "target": "resume_named_audiobook",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 129.5848,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "check_new_mail-15763-missing",
+      "target": "check_new_mail",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "personal_agenda",
+        "arguments": {
+          "period": "today"
+        }
+      },
+      "ms": 153.728,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "resume_named_audiobook-9680-call",
+      "target": "resume_named_audiobook",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "Harry potter"
+        }
+      },
+      "ms": 196.6483,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "resume_named_audiobook-9674-near",
+      "target": "resume_named_audiobook",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "tarzan"
+        }
+      },
+      "ms": 170.4818,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "check_new_mail-15777-call",
+      "target": "check_new_mail",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "check_new_mail",
+        "arguments": {}
+      },
+      "ms": 94.68,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "check_new_mail-17138-near",
+      "target": "check_new_mail",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "pending_reseries",
+        "arguments": {}
+      },
+      "ms": 102.9652,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "brew_default_coffee-2026-missing",
+      "target": "brew_default_coffee",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "coffee"
+        }
+      },
+      "ms": 160.4675,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "check_new_mail-15777-missing",
+      "target": "check_new_mail",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.5576,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "brew_default_coffee-2026-call",
+      "target": "brew_default_coffee",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 127.1922,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "brew_default_coffee-2288-near",
+      "target": "brew_default_coffee",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "am"
+        }
+      },
+      "ms": 155.3325,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "check_new_mail-15785-call",
+      "target": "check_new_mail",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.2163,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "check_new_mail-16361-near",
+      "target": "check_new_mail",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "personal_agenda",
+        "arguments": {
+          "period": "last hour"
+        }
+      },
+      "ms": 161.3968,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_events-11875-missing",
+      "target": "nearby_events",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.5426,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "check_new_mail-15785-missing",
+      "target": "check_new_mail",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.5765,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_events-11875-call",
+      "target": "nearby_events",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.565,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_events-11767-near",
+      "target": "nearby_events",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "pening"
+        }
+      },
+      "ms": 132.4717,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "check_new_mail-16384-call",
+      "target": "check_new_mail",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.3875,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "check_new_mail-16730-near",
+      "target": "check_new_mail",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "check_new_mail",
+        "arguments": {}
+      },
+      "ms": 95.8466,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "start_named_playlist-5683-missing",
+      "target": "start_named_playlist",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": ""
+        }
+      },
+      "ms": 117.3643,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "check_new_mail-16384-missing",
+      "target": "check_new_mail",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.453,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-5683-call",
+      "target": "start_named_playlist",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "my playlist"
+        }
+      },
+      "ms": 140.0646,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-5258-near",
+      "target": "start_named_playlist",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.2144,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "company_share_price-14253-call",
+      "target": "company_share_price",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 125.4435,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "company_share_price-14925-near",
+      "target": "company_share_price",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 125.576,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "next_podcast_episode-11458-missing",
+      "target": "next_podcast_episode",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "Podcast episode"
+        }
+      },
+      "ms": 201.8028,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "company_share_price-14253-missing",
+      "target": "company_share_price",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 128.6201,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "next_podcast_episode-11458-call",
+      "target": "next_podcast_episode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "Podcast episode"
+        }
+      },
+      "ms": 201.8,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "next_podcast_episode-11459-near",
+      "target": "next_podcast_episode",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 129.4468,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "currency_pair_rate-14928-call",
+      "target": "currency_pair_rate",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "currency_pair_rate",
+        "arguments": {
+          "base": "dirham",
+          "quote": "dirham"
+        }
+      },
+      "ms": 212.8977,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "currency_pair_rate-14142-near",
+      "target": "currency_pair_rate",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "company_share_price",
+        "arguments": {
+          "company": "british"
+        }
+      },
+      "ms": 145.7122,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "resume_named_audiobook-9720-missing",
+      "target": "resume_named_audiobook",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 124.4792,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "currency_pair_rate-14928-missing",
+      "target": "currency_pair_rate",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "check_new_mail",
+        "arguments": {}
+      },
+      "ms": 95.1062,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "resume_named_audiobook-9720-call",
+      "target": "resume_named_audiobook",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "Harry potter book four"
+        }
+      },
+      "ms": 214.3068,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "resume_named_audiobook-9726-near",
+      "target": "resume_named_audiobook",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 77.4456,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_businesses-11942-call",
+      "target": "nearby_businesses",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "store"
+        }
+      },
+      "ms": 130.6913,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "nearby_businesses-11628-near",
+      "target": "nearby_businesses",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "pharmacy"
+        }
+      },
+      "ms": 161.2529,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "play_artist_music-397-missing",
+      "target": "play_artist_music",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "joe prsaise"
+        }
+      },
+      "ms": 168.8516,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_businesses-11942-missing",
+      "target": "nearby_businesses",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "named_lists",
+        "arguments": {}
+      },
+      "ms": 94.3194,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-397-call",
+      "target": "play_artist_music",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "joe prsaise"
+        }
+      },
+      "ms": 164.46,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "play_artist_music-1489-near",
+      "target": "play_artist_music",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "dog"
+        }
+      },
+      "ms": 134.1367,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_businesses-11947-call",
+      "target": "nearby_businesses",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 17.6351,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_businesses-11700-near",
+      "target": "nearby_businesses",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "nearest location food court"
+        }
+      },
+      "ms": 172.2368,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "resume_named_audiobook-9718-missing",
+      "target": "resume_named_audiobook",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 82.0605,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_businesses-11947-missing",
+      "target": "nearby_businesses",
+      "group": "missing",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.7308,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "resume_named_audiobook-9718-call",
+      "target": "resume_named_audiobook",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "Animal farm"
+        }
+      },
+      "ms": 185.8708,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "resume_named_audiobook-9691-near",
+      "target": "resume_named_audiobook",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "history of rome"
+        }
+      },
+      "ms": 202.8471,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_businesses-11959-call",
+      "target": "nearby_businesses",
+      "group": "call",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 19.2422,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_businesses-12020-near",
+      "target": "nearby_businesses",
+      "group": "near",
+      "prediction": {
+        "status": "multiple",
+        "calls": [
+          {
+            "name": "nearby_businesses",
+            "arguments": {
+              "category": "culothing stores"
+            }
+          },
+          {
+            "name": "nearby_businesses",
+            "arguments": {
+              "category": "miles"
+            }
+          }
+        ]
+      },
+      "ms": 364.6438,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": true,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "brew_default_coffee-5917-missing",
+      "target": "brew_default_coffee",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "coffee"
+        }
+      },
+      "ms": 130.4026,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_businesses-11959-missing",
+      "target": "nearby_businesses",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 141.9073,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "brew_default_coffee-5917-call",
+      "target": "brew_default_coffee",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 127.9196,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "brew_default_coffee-3418-near",
+      "target": "brew_default_coffee",
+      "group": "near",
+      "prediction": {
+        "status": "no_call"
+      },
+      "ms": 18.9116,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": true,
+      "attempt": false,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_events-11681-call",
+      "target": "nearby_events",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "marathon"
+        }
+      },
+      "ms": 175.3844,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "nearby_events-11612-near",
+      "target": "nearby_events",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "tulsa"
+        }
+      },
+      "ms": 173.8518,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "start_named_playlist-220-missing",
+      "target": "start_named_playlist",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "rock"
+        }
+      },
+      "ms": 133.9861,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_events-11681-missing",
+      "target": "nearby_events",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "brew_default_coffee",
+        "arguments": {}
+      },
+      "ms": 124.9499,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "start_named_playlist-220-call",
+      "target": "start_named_playlist",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "play_artist_music",
+        "arguments": {
+          "artist": "rock"
+        }
+      },
+      "ms": 139.7685,
+      "positive": true,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "start_named_playlist-1833-near",
+      "target": "start_named_playlist",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "start_named_playlist",
+        "arguments": {
+          "playlist": "playlist"
+        }
+      },
+      "ms": 137.1655,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_events-11841-call",
+      "target": "nearby_events",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "crafts"
+        }
+      },
+      "ms": 152.529,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "nearby_events-11705-near",
+      "target": "nearby_events",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "painting exhibition in bay area"
+        }
+      },
+      "ms": 245.0161,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "next_podcast_episode-11438-missing",
+      "target": "next_podcast_episode",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "resume_named_audiobook",
+        "arguments": {
+          "title": "Podcast"
+        }
+      },
+      "ms": 165.226,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_events-11841-missing",
+      "target": "nearby_events",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "crafts"
+        }
+      },
+      "ms": 172.877,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "next_podcast_episode-11438-call",
+      "target": "next_podcast_episode",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "next_podcast_episode",
+        "arguments": {}
+      },
+      "ms": 133.1222,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "next_podcast_episode-11451-near",
+      "target": "next_podcast_episode",
+      "group": "near",
+      "prediction": {
+        "status": "multiple",
+        "calls": [
+          {
+            "name": "nearby_businesses",
+            "arguments": {
+              "category": "mike"
+            }
+          },
+          {
+            "name": "nearby_businesses",
+            "arguments": {
+              "category": "mike"
+            }
+          }
+        ]
+      },
+      "ms": 325.2205,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": true,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "nearby_events-12098-call",
+      "target": "nearby_events",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_events",
+        "arguments": {
+          "category": "musical"
+        }
+      },
+      "ms": 135.2191,
+      "positive": true,
+      "selected": true,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "nearby_events-11867-near",
+      "target": "nearby_events",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "nearby_businesses",
+        "arguments": {
+          "category": "chicago"
+        }
+      },
+      "ms": 177.0267,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "mute_speakers-4994-missing",
+      "target": "mute_speakers",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_coffee",
+        "arguments": {}
+      },
+      "ms": 80.8997,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": true,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": true,
+      "valid": false,
+      "false": false
+    },
+    {
+      "id": "nearby_events-12098-missing",
+      "target": "nearby_events",
+      "group": "missing",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 78.4974,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    },
+    {
+      "id": "mute_speakers-4994-call",
+      "target": "mute_speakers",
+      "group": "call",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 79.21,
+      "positive": true,
+      "selected": true,
+      "hit": true,
+      "strict": true,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": false
+    },
+    {
+      "id": "mute_speakers-5812-near",
+      "target": "mute_speakers",
+      "group": "near",
+      "prediction": {
+        "status": "call",
+        "tool": "mute_speakers",
+        "arguments": {}
+      },
+      "ms": 87.3944,
+      "positive": false,
+      "selected": false,
+      "hit": false,
+      "strict": false,
+      "reject": false,
+      "attempt": true,
+      "foreign": false,
+      "multiple": false,
+      "incomplete": false,
+      "invalid": false,
+      "valid": true,
+      "false": true
+    }
+  ]
+}

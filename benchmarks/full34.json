@@ -1,0 +1,430 @@
+{
+  "en": [
+    {
+      "name": "available_lists",
+      "description": "Show me every list I can access on this device",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "named_list_contents",
+      "description": "Find a list by name and read out the items on it",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "List name"
+          }
+        }
+      }
+    },
+    {
+      "name": "personal_agenda",
+      "description": "Show my schedule from the calendar for a specific date or period",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "period"
+        ],
+        "properties": {
+          "period": {
+            "type": "string",
+            "description": "Date or period"
+          }
+        }
+      }
+    },
+    {
+      "name": "clear_entire_calendar",
+      "description": "Clear my entire calendar by deleting all its events",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "pending_reminders",
+      "description": "Tell me which of my reminders are still pending",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "check_new_mail",
+      "description": "Check my inbox to see if any new emails have arrived",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "company_share_price",
+      "description": "Find out how much one share of a company’s stock costs right now",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "company"
+        ],
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Company name"
+          }
+        }
+      }
+    },
+    {
+      "name": "currency_pair_rate",
+      "description": "Look up the exchange rate from one currency to another",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "base",
+          "quote"
+        ],
+        "properties": {
+          "base": {
+            "type": "string",
+            "description": "Currency to convert from"
+          },
+          "quote": {
+            "type": "string",
+            "description": "Currency to express the rate in"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_businesses",
+      "description": "Find businesses of the requested type near my current location",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Business type"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_events",
+      "description": "Find out what events of the requested type are happening nearby",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Type of event"
+          }
+        }
+      }
+    },
+    {
+      "name": "play_artist_music",
+      "description": "Put on music or songs by a particular artist or band",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "artist"
+        ],
+        "properties": {
+          "artist": {
+            "type": "string",
+            "description": "Artist or band name"
+          }
+        }
+      }
+    },
+    {
+      "name": "start_named_playlist",
+      "description": "Find one of my playlists by name and start playing it",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "playlist"
+        ],
+        "properties": {
+          "playlist": {
+            "type": "string",
+            "description": "Playlist name"
+          }
+        }
+      }
+    },
+    {
+      "name": "next_podcast_episode",
+      "description": "Skip ahead and play the next episode of the podcast I’m listening to",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "resume_named_audiobook",
+      "description": "Resume playing the audiobook specified by title from where I left off",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Audiobook title"
+          }
+        }
+      }
+    },
+    {
+      "name": "brew_default_coffee",
+      "description": "Start brewing coffee right now with the default settings",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "mute_speakers",
+      "description": "Mute the speakers so no sound comes out",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    }
+  ],
+  "ru": [
+    {
+      "name": "available_lists",
+      "description": "Перечислить все списки, которые можно открыть на этом устройстве",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "named_list_contents",
+      "description": "Найти список по названию и прочитать вслух его пункты",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Название списка"
+          }
+        }
+      }
+    },
+    {
+      "name": "personal_agenda",
+      "description": "Показать в моём календаре, что запланировано на указанную дату или период",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "period"
+        ],
+        "properties": {
+          "period": {
+            "type": "string",
+            "description": "Дата или период"
+          }
+        }
+      }
+    },
+    {
+      "name": "clear_entire_calendar",
+      "description": "Полностью очистить мой календарь, удалив из него все события",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "pending_reminders",
+      "description": "Перечислить все мои напоминания, которые ещё действуют",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "check_new_mail",
+      "description": "Проверить почту и сообщить, пришли ли новые письма",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "company_share_price",
+      "description": "Узнать, сколько сейчас стоит одна акция указанной компании",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "company"
+        ],
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Название компании"
+          }
+        }
+      }
+    },
+    {
+      "name": "currency_pair_rate",
+      "description": "Узнать по обменному курсу, сколько стоит единица одной валюты в другой",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "base",
+          "quote"
+        ],
+        "properties": {
+          "base": {
+            "type": "string",
+            "description": "Валюта, курс которой нужно узнать"
+          },
+          "quote": {
+            "type": "string",
+            "description": "Валюта, в которой выражается курс"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_businesses",
+      "description": "Найти заведения нужного типа рядом со мной",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Тип заведения"
+          }
+        }
+      }
+    },
+    {
+      "name": "nearby_events",
+      "description": "Узнать, какие мероприятия нужного типа проходят поблизости",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "category"
+        ],
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Вид мероприятия"
+          }
+        }
+      }
+    },
+    {
+      "name": "play_artist_music",
+      "description": "Поставить музыку или песни выбранного исполнителя или группы",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "artist"
+        ],
+        "properties": {
+          "artist": {
+            "type": "string",
+            "description": "Имя исполнителя или название группы"
+          }
+        }
+      }
+    },
+    {
+      "name": "start_named_playlist",
+      "description": "Найти мой плейлист по названию и включить его",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "playlist"
+        ],
+        "properties": {
+          "playlist": {
+            "type": "string",
+            "description": "Название плейлиста"
+          }
+        }
+      }
+    },
+    {
+      "name": "next_podcast_episode",
+      "description": "Включить следующий выпуск подкаста, который я сейчас слушаю",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "resume_named_audiobook",
+      "description": "Найти аудиокнигу по названию и продолжить воспроизведение с сохранённого места",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Название аудиокниги"
+          }
+        }
+      }
+    },
+    {
+      "name": "brew_default_coffee",
+      "description": "Сразу начать варить кофе с настройками по умолчанию",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    },
+    {
+      "name": "mute_speakers",
+      "description": "Полностью выключить звук в колонках или динамиках",
+      "parameters": {
+        "type": "object",
+        "required": [],
+        "properties": {}
+      }
+    }
+  ]
+}
