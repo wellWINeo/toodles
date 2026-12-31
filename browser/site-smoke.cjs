@@ -154,6 +154,14 @@ async function check(url, english, russian) {
     await page.fill('#schemas','[]')
     await page.click('[type=submit]')
     await page.waitForSelector('#schema-error:visible')
+    const delay = structuredClone(schemas)
+    delay[0].name='timer_delay'
+    delay[0].description='Delay a timer'
+    await page.fill('#schemas', JSON.stringify(delay))
+    await page.click('[type=submit]')
+    await page.fill('#phrase','set timer for ten secs')
+    await waitFor('no_call')
+    await page.click('#tools')
     schemas[0].name='local_timer'
     await page.fill('#schemas', JSON.stringify(schemas))
     await page.click('[type=submit]')

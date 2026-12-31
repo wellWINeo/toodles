@@ -39,6 +39,21 @@ class Live(unittest.TestCase):
             self.engine.open("en", menu).predict("said timer for ten seconds", trace=trace, voice_rooms=set())
             self.assertNotIn("normalized", trace)
 
+    def test_creation_must_not_pause_an_existing_timer(self):
+        for lang, query, edits in (
+            ("en", "set timer for ten secs", ("pause a timer", "delay a timer", "extend a countdown")),
+            ("ru", "поставь таймер на десять секунд", ("приостановить таймер", "продлить таймер")),
+        ):
+            for desc in edits:
+                tools = deepcopy(MENU[lang])
+                timer = next(t for t in tools if t["name"] == "set_timer")
+                timer.update(name="another_action", description=desc)
+                self.assertEqual(self.engine.open(lang, tools).predict(query), {"status": "no_call"}, desc)
+        tools = deepcopy(MENU["en"])
+        tools[0].update(name="other", description="add a timer")
+        self.assertEqual(self.engine.open("en", tools).predict("set timer for ten secs"),
+                         dict(status="call", tool="other", arguments={"seconds": 10}))
+
     def test_log_matches_adapter(self):
         report = read(ROOT / "results/live/checks.json")
         self.assertEqual(report["adapter"], sha256((ROOT / "benchmarks/live_adapter.py").read_bytes()).hexdigest())

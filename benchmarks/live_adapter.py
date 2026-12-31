@@ -9,6 +9,13 @@ from toodles.data import LENGTH, words
 _ELLIPSIS = re.compile(r"(?:the )?([a-z]+) (on|off) in (.+)")
 _SPOKEN = re.compile(r"((?:turn|switch) (?:on|off) (?:the )?)([a-z]+) (?:and|in) (?:the )?([a-z ]+)")
 _LIGHT_UP = re.compile(r"light up with (lights?) (?:in|n) (?:the )?([a-z ]+)")
+_TIMER_NOUN = re.compile(r"\b(?:timer|countdown|таймер\w*)\b")
+_TIMER_EDIT = re.compile(
+    r"\b(?:paus\w*|resum\w*|stop\w*|extend\w*|shorten\w*|cancel\w*|reset\w*|restart\w*|"
+    r"postpon\w*|delay\w*|snooz\w*|remov\w*|delet\w*|subtract\w*|add .+ to|remaining|"
+    r"приостанов\w*|пауз\w*|продл\w*|возобнов\w*|отмен\w*|останов\w*|удал\w*|"
+    r"отлож\w*|сброс\w*|добав\w* .+ к|перезапуст\w*|оставш\w*)\b"
+)
 _CLOCK = re.compile(r"\b(?:local time|местн\w* врем\w*)\b")
 _WEATHER = re.compile(r"\b(?:weather|погод\w*)\b")
 _OTHER_TIME = re.compile(
@@ -80,9 +87,12 @@ class Engine:
         devices = {t["name"]: d[0] for t in tools if (d := _device(t, lang))}
         # Reuse the unique, seconds-only field check from the router.
         timer = getattr(session.selector, "timer", None)
+        timer_edits = set()
         locations = {}
         for tool in tools:
             desc = tool["description"].casefold()
+            if _TIMER_NOUN.search(desc) and _TIMER_EDIT.search(desc):
+                timer_edits.add(tool["name"])
             props = tool["parameters"]["properties"]
             clock = bool(_CLOCK.search(desc))
             if len(props) == 1 and (clock or _WEATHER.search(desc)):
@@ -106,6 +116,9 @@ class Engine:
                 trace["transcript"] = source
                 trace["normalized"] = query
             name = result.get("tool")
+            # A duration field alone cannot distinguish creation from editing.
+            if name in timer_edits and _duration(query, lang, True):
+                result = {"status": "no_call"}
             if name in locations:
                 key, clock = locations[name]
                 if clock and _OTHER_TIME.search(source):
