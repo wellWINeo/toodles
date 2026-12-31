@@ -1,0 +1,7998 @@
+{
+  "sha256": {
+    "align46.py": "32a0c9f545248a051b6cd813bb0fb2a2caca1ec67cb19da005cfa621d8868f03",
+    "evidence44.py": "5447e5b82e4329feb44763d0bd6b8de331e5a988d94779aec1b66365198dccc7",
+    "abstain45.py": "587cf3a7f238c17a8ba4c16aab549f5df21d1b0e7cdd83d9180b11973a6b1ef2",
+    "en46.json": "9c0fee64382a39cc04dfde373caa906f095b8f3b367ee95a4ebd8b58902ce9c7",
+    "ru46.json": "70669ea26a23217cc1bcb3b09154574855f2d0a220ea67544b477734d0a3888b"
+  },
+  "calibration": {
+    "n": 768,
+    "inputs": "f7a7eb3a64f70067ec538c223cd328b2179e2840d3446b9d1129fc8c90819181",
+    "excluded": {
+      "recurrence": 14,
+      "different_action": 124,
+      "opposite": 6,
+      "action_vs_query": 10,
+      "scope": 27,
+      "comparison": 3,
+      "query_vs_action": 10,
+      "count": 18,
+      "withdraw": 2,
+      "condition": 3,
+      "relative": 1
+    }
+  },
+  "models": {
+    "live": {
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "hits": 5,
+        "selected": 16,
+        "strict": 5,
+        "correct": 101,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 96,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 4,
+        "pairs": 48,
+        "both": 5,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "hits": 5,
+            "selected": 16,
+            "strict": 5,
+            "correct": 5,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 4
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 48,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 48,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 24,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 24,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "east",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "grow/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "nursery",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "glass",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "winter",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": false,
+              "zone": "east"
+            }
+          }
+        },
+        {
+          "id": "grow/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": true,
+              "zone": "tunnel"
+            }
+          }
+        },
+        {
+          "id": "grow/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "east",
+              "seconds": 45
+            }
+          }
+        },
+        {
+          "id": "grow/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "nursery"
+            }
+          }
+        },
+        {
+          "id": "grow/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "humidity_target",
+            "arguments": {
+              "percent": 70,
+              "area": "orchid"
+            }
+          }
+        },
+        {
+          "id": "grow/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "afternoon"
+            }
+          }
+        },
+        {
+          "id": "transit/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "west"
+            }
+          }
+        },
+        {
+          "id": "transit/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_arrivals",
+            "arguments": {
+              "station": "park"
+            }
+          }
+        },
+        {
+          "id": "transit/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "click_tempo",
+            "arguments": {
+              "bpm": 112
+            }
+          }
+        },
+        {
+          "id": "studio/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 2
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 8
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "monitor_mute",
+            "arguments": {
+              "track": "piano",
+              "muted": false
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ]
+    },
+    "live_veto": {
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "hits": 5,
+        "selected": 16,
+        "strict": 5,
+        "correct": 101,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 96,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 4,
+        "pairs": 48,
+        "both": 5,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "hits": 5,
+            "selected": 16,
+            "strict": 5,
+            "correct": 5,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 4
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 48,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 48,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 24,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 24,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "east",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "grow/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "nursery",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "glass",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "winter",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": false,
+              "zone": "east"
+            }
+          }
+        },
+        {
+          "id": "grow/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": true,
+              "zone": "tunnel"
+            }
+          }
+        },
+        {
+          "id": "grow/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "east",
+              "seconds": 45
+            }
+          }
+        },
+        {
+          "id": "grow/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "nursery"
+            }
+          }
+        },
+        {
+          "id": "grow/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "humidity_target",
+            "arguments": {
+              "percent": 70,
+              "area": "orchid"
+            }
+          }
+        },
+        {
+          "id": "grow/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "afternoon"
+            }
+          }
+        },
+        {
+          "id": "transit/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "west"
+            }
+          }
+        },
+        {
+          "id": "transit/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_arrivals",
+            "arguments": {
+              "station": "park"
+            }
+          }
+        },
+        {
+          "id": "transit/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "click_tempo",
+            "arguments": {
+              "bpm": 112
+            }
+          }
+        },
+        {
+          "id": "studio/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 2
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 8
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "monitor_mute",
+            "arguments": {
+              "track": "piano",
+              "muted": false
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ]
+    },
+    "joint": {
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "hits": 5,
+        "selected": 16,
+        "strict": 5,
+        "correct": 101,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 96,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 4,
+        "pairs": 48,
+        "both": 5,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "hits": 5,
+            "selected": 16,
+            "strict": 5,
+            "correct": 5,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 4
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 48,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 48,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 24,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 24,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "east",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "grow/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "nursery",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "glass",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "winter",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": false,
+              "zone": "east"
+            }
+          }
+        },
+        {
+          "id": "grow/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": true,
+              "zone": "tunnel"
+            }
+          }
+        },
+        {
+          "id": "grow/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "east",
+              "seconds": 45
+            }
+          }
+        },
+        {
+          "id": "grow/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "nursery"
+            }
+          }
+        },
+        {
+          "id": "grow/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "humidity_target",
+            "arguments": {
+              "percent": 70,
+              "area": "orchid"
+            }
+          }
+        },
+        {
+          "id": "grow/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "afternoon"
+            }
+          }
+        },
+        {
+          "id": "transit/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "west"
+            }
+          }
+        },
+        {
+          "id": "transit/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_arrivals",
+            "arguments": {
+              "station": "park"
+            }
+          }
+        },
+        {
+          "id": "transit/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "click_tempo",
+            "arguments": {
+              "bpm": 112
+            }
+          }
+        },
+        {
+          "id": "studio/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 2
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 8
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "monitor_mute",
+            "arguments": {
+              "track": "piano",
+              "muted": false
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ]
+    },
+    "align": {
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "hits": 6,
+        "selected": 17,
+        "strict": 6,
+        "correct": 102,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 96,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 4,
+        "pairs": 48,
+        "both": 6,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "hits": 6,
+            "selected": 17,
+            "strict": 6,
+            "correct": 6,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 4
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 48,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 48,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 24,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 24,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "east",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "grow/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "nursery",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "glass",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "winter",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": false,
+              "zone": "east"
+            }
+          }
+        },
+        {
+          "id": "grow/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": true,
+              "zone": "tunnel"
+            }
+          }
+        },
+        {
+          "id": "grow/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "east",
+              "seconds": 45
+            }
+          }
+        },
+        {
+          "id": "grow/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "nursery"
+            }
+          }
+        },
+        {
+          "id": "grow/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "humidity_target",
+            "arguments": {
+              "percent": 70,
+              "area": "orchid"
+            }
+          }
+        },
+        {
+          "id": "grow/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "afternoon"
+            }
+          }
+        },
+        {
+          "id": "transit/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "west"
+            }
+          }
+        },
+        {
+          "id": "transit/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_arrivals",
+            "arguments": {
+              "station": "park"
+            }
+          }
+        },
+        {
+          "id": "transit/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "click_tempo",
+            "arguments": {
+              "bpm": 112
+            }
+          }
+        },
+        {
+          "id": "studio/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 2
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 8
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "monitor_mute",
+            "arguments": {
+              "track": "piano",
+              "muted": false
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "record_take",
+            "arguments": {
+              "duration_s": 180
+            }
+          }
+        },
+        {
+          "id": "studio/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ]
+    },
+    "align_veto": {
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "hits": 6,
+        "selected": 17,
+        "strict": 6,
+        "correct": 102,
+        "neg_attempt": 0,
+        "neg_false": 0,
+        "neg_reject": 96,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 4,
+        "pairs": 48,
+        "both": 6,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "hits": 6,
+            "selected": 17,
+            "strict": 6,
+            "correct": 6,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 4
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 48,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 48,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 24,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 24,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 12,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "east",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "grow/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "nursery",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "glass",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "seedling_mat_switch",
+            "arguments": {
+              "area": "winter",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "grow/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/0/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": false,
+              "zone": "east"
+            }
+          }
+        },
+        {
+          "id": "grow/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "pump_control",
+            "arguments": {
+              "running": true,
+              "zone": "tunnel"
+            }
+          }
+        },
+        {
+          "id": "grow/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "east",
+              "seconds": 45
+            }
+          }
+        },
+        {
+          "id": "grow/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "mist_cycle",
+            "arguments": {
+              "section": "nursery"
+            }
+          }
+        },
+        {
+          "id": "grow/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/2/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "humidity_target",
+            "arguments": {
+              "percent": 70,
+              "area": "orchid"
+            }
+          }
+        },
+        {
+          "id": "grow/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "afternoon"
+            }
+          }
+        },
+        {
+          "id": "transit/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_departures",
+            "arguments": {
+              "station": "west"
+            }
+          }
+        },
+        {
+          "id": "transit/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "rail_arrivals",
+            "arguments": {
+              "station": "park"
+            }
+          }
+        },
+        {
+          "id": "transit/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "transit/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "click_tempo",
+            "arguments": {
+              "bpm": 112
+            }
+          }
+        },
+        {
+          "id": "studio/0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 2
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "count_in_length",
+            "arguments": {
+              "bars": 8
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/2/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "monitor_mute",
+            "arguments": {
+              "track": "piano",
+              "muted": false
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "record_take",
+            "arguments": {
+              "duration_s": 180
+            }
+          }
+        },
+        {
+          "id": "studio/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/3/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ]
+    }
+  },
+  "fresh42": {
+    "ordered_hash": "19fb47d6fa403e66c767cfb830f5ed5eb408dc17822a0d53b10c41d5988c1842",
+    "summary": {
+      "n": 144,
+      "calls": 48,
+      "negatives": 96,
+      "hits": 47,
+      "selected": 47,
+      "strict": 47,
+      "correct": 143,
+      "neg_attempt": 0,
+      "neg_false": 0,
+      "neg_reject": 96,
+      "neg_foreign": 0,
+      "neg_incomplete": 0,
+      "foreign": 0,
+      "invalid": 0,
+      "multiple": 0,
+      "incomplete": 0,
+      "pairs": 48,
+      "both": 47,
+      "by_group": {
+        "call": {
+          "n": 48,
+          "calls": 48,
+          "negatives": 0,
+          "hits": 47,
+          "selected": 47,
+          "strict": 47,
+          "correct": 47,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 0,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "cancel": {
+          "n": 12,
+          "calls": 0,
+          "negatives": 12,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 12,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 12,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "missing": {
+          "n": 48,
+          "calls": 0,
+          "negatives": 48,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 48,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 48,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "near": {
+          "n": 24,
+          "calls": 0,
+          "negatives": 24,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 24,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 24,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "prohibit": {
+          "n": 12,
+          "calls": 0,
+          "negatives": 12,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 12,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 12,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "results": [
+      {
+        "id": "studio/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "projector_power",
+          "arguments": {
+            "enabled": true,
+            "room": "rehearsal room"
+          }
+        }
+      },
+      {
+        "id": "studio/0/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "projector_power",
+          "arguments": {
+            "enabled": false,
+            "room": "screening room"
+          }
+        }
+      },
+      {
+        "id": "studio/0/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "projector_power",
+          "arguments": {
+            "enabled": false,
+            "room": "loft"
+          }
+        }
+      },
+      {
+        "id": "studio/0/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "projector_power",
+          "arguments": {
+            "enabled": true,
+            "room": "reception"
+          }
+        }
+      },
+      {
+        "id": "studio/0/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "power_purifier",
+          "arguments": {
+            "active": false,
+            "zone": "recording booth"
+          }
+        }
+      },
+      {
+        "id": "studio/1/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "power_purifier",
+          "arguments": {
+            "active": true,
+            "zone": "lobby"
+          }
+        }
+      },
+      {
+        "id": "studio/1/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "power_purifier",
+          "arguments": {
+            "active": true,
+            "zone": "green room"
+          }
+        }
+      },
+      {
+        "id": "studio/1/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "power_purifier",
+          "arguments": {
+            "active": false,
+            "zone": "lounge"
+          }
+        }
+      },
+      {
+        "id": "studio/1/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "control_sign",
+          "arguments": {
+            "enabled": false,
+            "room_name": "lounge"
+          }
+        }
+      },
+      {
+        "id": "studio/2/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "control_sign",
+          "arguments": {
+            "enabled": true,
+            "room_name": "mixing room"
+          }
+        }
+      },
+      {
+        "id": "studio/2/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "control_sign",
+          "arguments": {
+            "enabled": true,
+            "room_name": "studio"
+          }
+        }
+      },
+      {
+        "id": "studio/2/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "control_sign",
+          "arguments": {
+            "enabled": false,
+            "room_name": "green room"
+          }
+        }
+      },
+      {
+        "id": "studio/2/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ventilation_power",
+          "arguments": {
+            "on": true,
+            "location": "printing room"
+          }
+        }
+      },
+      {
+        "id": "studio/3/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ventilation_power",
+          "arguments": {
+            "on": false,
+            "location": "basement"
+          }
+        }
+      },
+      {
+        "id": "studio/3/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ventilation_power",
+          "arguments": {
+            "on": false,
+            "location": "boiler room"
+          }
+        }
+      },
+      {
+        "id": "studio/3/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ventilation_power",
+          "arguments": {
+            "on": true,
+            "location": "reception"
+          }
+        }
+      },
+      {
+        "id": "studio/3/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/3/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "current_air_quality",
+          "arguments": {
+            "city": "santa fe"
+          }
+        }
+      },
+      {
+        "id": "travel/0/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "current_air_quality",
+          "arguments": {
+            "city": "madrid"
+          }
+        }
+      },
+      {
+        "id": "travel/0/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "current_air_quality",
+          "arguments": {
+            "city": "san jose"
+          }
+        }
+      },
+      {
+        "id": "travel/0/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "current_air_quality",
+          "arguments": {
+            "city": "osaka"
+          }
+        }
+      },
+      {
+        "id": "travel/0/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/0/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sunset_today",
+          "arguments": {
+            "town": "lisbon"
+          }
+        }
+      },
+      {
+        "id": "travel/1/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sunset_today",
+          "arguments": {
+            "town": "mexico city"
+          }
+        }
+      },
+      {
+        "id": "travel/1/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sunset_today",
+          "arguments": {
+            "town": "lake placid"
+          }
+        }
+      },
+      {
+        "id": "travel/1/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sunset_today",
+          "arguments": {
+            "town": "kyoto"
+          }
+        }
+      },
+      {
+        "id": "travel/1/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/1/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "station_lookup",
+          "arguments": {
+            "place": "cardiff"
+          }
+        }
+      },
+      {
+        "id": "travel/2/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "station_lookup",
+          "arguments": {
+            "place": "kuala lumpur"
+          }
+        }
+      },
+      {
+        "id": "travel/2/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "station_lookup",
+          "arguments": {
+            "place": "santiago"
+          }
+        }
+      },
+      {
+        "id": "travel/2/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "station_lookup",
+          "arguments": {
+            "place": "new orleans"
+          }
+        }
+      },
+      {
+        "id": "travel/2/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/2/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "city_clock",
+          "arguments": {
+            "city_name": "abu dhabi"
+          }
+        }
+      },
+      {
+        "id": "travel/3/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "city_clock",
+          "arguments": {
+            "city_name": "reykjavik"
+          }
+        }
+      },
+      {
+        "id": "travel/3/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "city_clock",
+          "arguments": {
+            "city_name": "ho chi minh city"
+          }
+        }
+      },
+      {
+        "id": "travel/3/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "city_clock",
+          "arguments": {
+            "city_name": "nairobi"
+          }
+        }
+      },
+      {
+        "id": "travel/3/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "travel/3/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "kitchen_countdown",
+          "arguments": {
+            "seconds": 34
+          }
+        }
+      },
+      {
+        "id": "kitchen/0/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "kitchen_countdown",
+          "arguments": {
+            "seconds": 420
+          }
+        }
+      },
+      {
+        "id": "kitchen/0/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "kitchen_countdown",
+          "arguments": {
+            "seconds": 16
+          }
+        }
+      },
+      {
+        "id": "kitchen/0/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "kitchen_countdown",
+          "arguments": {
+            "seconds": 72
+          }
+        }
+      },
+      {
+        "id": "kitchen/0/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/0/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "run_mixer",
+          "arguments": {
+            "duration_seconds": 28
+          }
+        }
+      },
+      {
+        "id": "kitchen/1/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "run_mixer",
+          "arguments": {
+            "duration_seconds": 120
+          }
+        }
+      },
+      {
+        "id": "kitchen/1/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/2/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "run_mixer",
+          "arguments": {
+            "duration_seconds": 30
+          }
+        }
+      },
+      {
+        "id": "kitchen/1/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/1/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "dehydrate",
+          "arguments": {
+            "minutes": 32
+          }
+        }
+      },
+      {
+        "id": "kitchen/2/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "dehydrate",
+          "arguments": {
+            "minutes": 60
+          }
+        }
+      },
+      {
+        "id": "kitchen/2/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "dehydrate",
+          "arguments": {
+            "minutes": 45
+          }
+        }
+      },
+      {
+        "id": "kitchen/2/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "dehydrate",
+          "arguments": {
+            "minutes": 90
+          }
+        }
+      },
+      {
+        "id": "kitchen/2/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/2/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "set_oven_heat",
+          "arguments": {
+            "celsius": 170
+          }
+        }
+      },
+      {
+        "id": "kitchen/3/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "set_oven_heat",
+          "arguments": {
+            "celsius": 205
+          }
+        }
+      },
+      {
+        "id": "kitchen/3/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "set_oven_heat",
+          "arguments": {
+            "celsius": 200
+          }
+        }
+      },
+      {
+        "id": "kitchen/3/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "set_oven_heat",
+          "arguments": {
+            "celsius": 180
+          }
+        }
+      },
+      {
+        "id": "kitchen/3/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "kitchen/3/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      }
+    ]
+  },
+  "blind44": {
+    "ordered_hash": "0249c43b510dc572275a94bfcf3194d039fc2367bbdba4a44786a563886e7cc1",
+    "summary": {
+      "n": 144,
+      "calls": 48,
+      "negatives": 96,
+      "hits": 37,
+      "selected": 39,
+      "strict": 37,
+      "correct": 133,
+      "neg_attempt": 0,
+      "neg_false": 0,
+      "neg_reject": 96,
+      "neg_foreign": 0,
+      "neg_incomplete": 0,
+      "foreign": 0,
+      "invalid": 0,
+      "multiple": 0,
+      "incomplete": 0,
+      "pairs": 48,
+      "both": 37,
+      "by_group": {
+        "call": {
+          "n": 48,
+          "calls": 48,
+          "negatives": 0,
+          "hits": 37,
+          "selected": 39,
+          "strict": 37,
+          "correct": 37,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 0,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "cancel": {
+          "n": 12,
+          "calls": 0,
+          "negatives": 12,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 12,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 12,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "missing": {
+          "n": 48,
+          "calls": 0,
+          "negatives": 48,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 48,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 48,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "near": {
+          "n": 24,
+          "calls": 0,
+          "negatives": 24,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 24,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 24,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "prohibit": {
+          "n": 12,
+          "calls": 0,
+          "negatives": 12,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 12,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 12,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "results": [
+      {
+        "id": "venue/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "spotlight_state",
+          "arguments": {
+            "lit": true,
+            "space": "west gallery"
+          }
+        }
+      },
+      {
+        "id": "venue/0/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/0/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "spotlight_state",
+          "arguments": {
+            "lit": false,
+            "space": "atrium"
+          }
+        }
+      },
+      {
+        "id": "venue/0/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/0/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "spotlight_state",
+          "arguments": {
+            "lit": true,
+            "space": "dressing room"
+          }
+        }
+      },
+      {
+        "id": "venue/0/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/0/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "spotlight_state",
+          "arguments": {
+            "lit": false,
+            "space": "ballroom"
+          }
+        }
+      },
+      {
+        "id": "venue/0/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/0/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "acoustic_shutters",
+          "arguments": {
+            "open": true,
+            "room": "control booth"
+          }
+        }
+      },
+      {
+        "id": "venue/1/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "acoustic_shutters",
+          "arguments": {
+            "open": false,
+            "room": "auditorium"
+          }
+        }
+      },
+      {
+        "id": "venue/1/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "acoustic_shutters",
+          "arguments": {
+            "room": "hall",
+            "open": false
+          }
+        }
+      },
+      {
+        "id": "venue/1/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "acoustic_shutters",
+          "arguments": {
+            "open": true,
+            "room": "lounge"
+          }
+        }
+      },
+      {
+        "id": "venue/1/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/1/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "doorbell_mode",
+          "arguments": {
+            "enabled": false,
+            "area": "preparation room"
+          }
+        }
+      },
+      {
+        "id": "venue/2/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "doorbell_mode",
+          "arguments": {
+            "enabled": true,
+            "area": "reception"
+          }
+        }
+      },
+      {
+        "id": "venue/2/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "doorbell_mode",
+          "arguments": {
+            "enabled": false,
+            "area": "side entrance"
+          }
+        }
+      },
+      {
+        "id": "venue/2/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "doorbell_mode",
+          "arguments": {
+            "enabled": true,
+            "area": "nursery"
+          }
+        }
+      },
+      {
+        "id": "venue/2/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/2/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "room_speaker_gain",
+          "arguments": {
+            "level": 36,
+            "room_name": "lounge"
+          }
+        }
+      },
+      {
+        "id": "venue/3/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "room_speaker_gain",
+          "arguments": {
+            "level": 50,
+            "room_name": "meeting room"
+          }
+        }
+      },
+      {
+        "id": "venue/3/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "room_speaker_gain",
+          "arguments": {
+            "level": 19,
+            "room_name": "mezzanine"
+          }
+        }
+      },
+      {
+        "id": "venue/3/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "room_speaker_gain",
+          "arguments": {
+            "level": 64,
+            "room_name": "main hall"
+          }
+        }
+      },
+      {
+        "id": "venue/3/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "venue/3/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "next_high_tide",
+          "arguments": {
+            "port": "miami"
+          }
+        }
+      },
+      {
+        "id": "coast/0/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "next_high_tide",
+          "arguments": {
+            "port": "cape may"
+          }
+        }
+      },
+      {
+        "id": "coast/0/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "next_high_tide",
+          "arguments": {
+            "port": "liverpool"
+          }
+        }
+      },
+      {
+        "id": "coast/0/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "next_high_tide",
+          "arguments": {
+            "port": "san francisco"
+          }
+        }
+      },
+      {
+        "id": "coast/0/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/0/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sea_surface_reading",
+          "arguments": {
+            "site": "monte carlo"
+          }
+        }
+      },
+      {
+        "id": "coast/1/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sea_surface_reading",
+          "arguments": {
+            "site": "ocean"
+          }
+        }
+      },
+      {
+        "id": "coast/1/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sea_surface_reading",
+          "arguments": {
+            "site": "bondi beach"
+          }
+        }
+      },
+      {
+        "id": "coast/1/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/3/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/1/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ferry_terminal",
+          "arguments": {
+            "destination": "stockholm"
+          }
+        }
+      },
+      {
+        "id": "coast/2/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ferry_terminal",
+          "arguments": {
+            "destination": "staten island"
+          }
+        }
+      },
+      {
+        "id": "coast/2/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ferry_terminal",
+          "arguments": {
+            "destination": "auckland"
+          }
+        }
+      },
+      {
+        "id": "coast/2/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "ferry_terminal",
+          "arguments": {
+            "destination": "hong kong"
+          }
+        }
+      },
+      {
+        "id": "coast/2/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/2/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "port_clock",
+          "arguments": {
+            "harbor": "buenos aires"
+          }
+        }
+      },
+      {
+        "id": "coast/3/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "port_clock",
+          "arguments": {
+            "harbor": "vancouver"
+          }
+        }
+      },
+      {
+        "id": "coast/3/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "port_clock",
+          "arguments": {
+            "harbor": "rio grande"
+          }
+        }
+      },
+      {
+        "id": "coast/3/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "port_clock",
+          "arguments": {
+            "harbor": "marseille"
+          }
+        }
+      },
+      {
+        "id": "coast/3/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "coast/3/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sprint_timer",
+          "arguments": {
+            "length": 23
+          }
+        }
+      },
+      {
+        "id": "fitness/0/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sprint_timer",
+          "arguments": {
+            "length": 40
+          }
+        }
+      },
+      {
+        "id": "fitness/0/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sprint_timer",
+          "arguments": {
+            "length": 120
+          }
+        }
+      },
+      {
+        "id": "fitness/0/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "sprint_timer",
+          "arguments": {
+            "length": 65
+          }
+        }
+      },
+      {
+        "id": "fitness/0/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/0/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rest_segment",
+          "arguments": {
+            "break_minutes": 5
+          }
+        }
+      },
+      {
+        "id": "fitness/1/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rest_segment",
+          "arguments": {
+            "break_minutes": 3
+          }
+        }
+      },
+      {
+        "id": "fitness/1/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rest_segment",
+          "arguments": {
+            "break_minutes": 12
+          }
+        }
+      },
+      {
+        "id": "fitness/1/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/3/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/1/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/0/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/1/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/2/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/3/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/2/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "look_up_move",
+          "arguments": {
+            "move": "burpee"
+          }
+        }
+      },
+      {
+        "id": "fitness/3/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/1/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/2/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/2/cancel",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/3/call",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "fitness/3/3/prohibit",
+        "prediction": {
+          "status": "no_call"
+        }
+      }
+    ]
+  },
+  "regression": {
+    "ordered_hash": "a6f151838d0c9ea60c30a66a01a16de5b445b60e61557c1742a5995382bdc127",
+    "summary": {
+      "align": {
+        "exact": 225,
+        "false": 54,
+        "loss": 0,
+        "new_false": 0
+      },
+      "veto": {
+        "exact": 225,
+        "false": 38,
+        "loss": 0,
+        "new_false": 0
+      }
+    },
+    "changes": [
+      {
+        "id": "32/flag_test_question-11-near",
+        "align": {
+          "status": "call",
+          "tool": "flag_test_question",
+          "arguments": {
+            "question": 9
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "32/split_class_group_count-00-missing",
+        "align": {
+          "status": "call",
+          "tool": "split_class_group_size",
+          "arguments": {
+            "size": 4
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "32/split_class_group_count-09-near",
+        "align": {
+          "status": "call",
+          "tool": "split_class_group_size",
+          "arguments": {
+            "size": 6
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "32/split_class_group_size-00-call",
+        "align": {
+          "status": "call",
+          "tool": "split_class_group_count",
+          "arguments": {
+            "groups": 4
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "32/split_class_group_size-00-missing",
+        "align": {
+          "status": "call",
+          "tool": "split_class_group_count",
+          "arguments": {
+            "groups": 4
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "32/split_class_group_size-04-call",
+        "align": {
+          "status": "call",
+          "tool": "split_class_group_count",
+          "arguments": {
+            "groups": 2
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-00-call",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 12
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-00-missing",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 12
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-02-call",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 15
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-02-missing",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 15
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-04-call",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 20
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-04-missing",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 20
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-05-missing",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 9
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_rows-06-call",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_seats",
+          "arguments": {
+            "seats": 14
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_seats-00-missing",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_rows",
+          "arguments": {
+            "rows": 18
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_seats-02-missing",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_rows",
+          "arguments": {
+            "rows": 24
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_seats-06-call",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_rows",
+          "arguments": {
+            "rows": 22
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "33/seating_plan_seats-06-missing",
+        "align": {
+          "status": "call",
+          "tool": "seating_plan_rows",
+          "arguments": {
+            "rows": 22
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "34/light_fireplace-10-near",
+        "align": {
+          "status": "call",
+          "tool": "light_fireplace",
+          "arguments": {}
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "34/bread_slice_count-00-call",
+        "align": {
+          "status": "call",
+          "tool": "bread_slice_thickness",
+          "arguments": {
+            "millimeters": 6
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "34/bread_slice_count-00-missing",
+        "align": {
+          "status": "call",
+          "tool": "bread_slice_thickness",
+          "arguments": {
+            "millimeters": 6
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "34/bread_slice_count-05-call",
+        "align": {
+          "status": "call",
+          "tool": "bread_slice_thickness",
+          "arguments": {
+            "millimeters": 2
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "34/bread_slice_count-06-call",
+        "align": {
+          "status": "call",
+          "tool": "bread_slice_thickness",
+          "arguments": {
+            "millimeters": 12
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "34/log_dog_weight-12-cancel",
+        "align": {
+          "status": "call",
+          "tool": "log_dog_weight",
+          "arguments": {
+            "dog": "scale",
+            "kilograms": 9
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "35/center_paragraph-10-near",
+        "align": {
+          "status": "call",
+          "tool": "center_paragraph",
+          "arguments": {}
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "35/scoreboard_home-12-cancel",
+        "align": {
+          "status": "call",
+          "tool": "scoreboard_home",
+          "arguments": {
+            "score": 21
+          }
+        },
+        "veto": {
+          "status": "no_call"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+[
+  {
+    "catalog": "studio",
+    "items": [
+      {
+        "name": "projector_power",
+        "description": "Turn on or off the projector",
+        "fields": {"room": ["string","Room name"], "enabled": ["boolean","Turn on or off"]},
+        "commands": [
+          ["Turn on the projector in the rehearsal room.", {"room":"rehearsal room","enabled":true}],
+          ["Switch the screening room projector off.", {"room":"screening room","enabled":false}],
+          ["In the loft, turn the projector off.", {"room":"loft","enabled":false}],
+          ["Please turn on the projector in reception.", {"room":"reception","enabled":true}]
+        ],
+        "unsupported": ["Change the input of the loft projector to HDMI.", "Is the projector running in the screening room?"]
+      },
+      {
+        "name": "power_purifier",
+        "description": "Switch on or off the purifier",
+        "fields": {"active": ["boolean","On or off"], "zone": ["string","Room"]},
+        "commands": [
+          ["Switch off the purifier in the recording booth.", {"active":false,"zone":"recording booth"}],
+          ["Turn on the purifier in the lobby.", {"active":true,"zone":"lobby"}],
+          ["Power on the purifier in the green room.", {"active":true,"zone":"green room"}],
+          ["Turn the purifier off in the lounge.", {"active":false,"zone":"lounge"}]
+        ],
+        "unsupported": ["How dirty is the purifier filter in the green room?", "Run the purifier in the recording booth after lunch."]
+      },
+      {
+        "name": "control_sign",
+        "description": "Enable or disable the recording sign for a room",
+        "fields": {"enabled": ["boolean","Enabled"], "room_name": ["string","Room name"]},
+        "commands": [
+          ["Disable the recording sign in the lounge.", {"enabled":false,"room_name":"lounge"}],
+          ["Turn on the recording sign in the mixing room.", {"enabled":true,"room_name":"mixing room"}],
+          ["Enable the studio recording sign.", {"enabled":true,"room_name":"studio"}],
+          ["Turn the green room recording sign off.", {"enabled":false,"room_name":"green room"}]
+        ],
+        "unsupported": ["Start recording audio in the lounge.", "Make the recording sign in the mixing room brighter."]
+      },
+      {
+        "name": "ventilation_power",
+        "description": "Turn the ventilation on or off in a room",
+        "fields": {"location": ["string","Room"], "on": ["boolean","On or off"]},
+        "commands": [
+          ["Turn the ventilation on in the printing room.", {"location":"printing room","on":true}],
+          ["Switch off ventilation in the basement.", {"location":"basement","on":false}],
+          ["In the boiler room turn off the ventilation.", {"location":"boiler room","on":false}],
+          ["Enable ventilation in reception.", {"location":"reception","on":true}]
+        ],
+        "unsupported": ["Increase the ventilation speed in reception.", "What time will ventilation start in the basement?"]
+      }
+    ]
+  },
+  {
+    "catalog": "travel",
+    "items": [
+      {
+        "name": "current_air_quality",
+        "description": "Get the current air quality in a city",
+        "fields": {"city": ["string","City name"]},
+        "commands": [
+          ["Check the air quality in Santa Fe.", {"city":"santa fe"}],
+          ["What is the air quality in Madrid?", {"city":"madrid"}],
+          ["How clean is the air in San Jose?", {"city":"san jose"}],
+          ["Give me the current air quality for Osaka.", {"city":"osaka"}]
+        ],
+        "unsupported": ["Will the air quality improve in Santa Fe next week?", "Turn on air quality alerts in Madrid."]
+      },
+      {
+        "name": "sunset_today",
+        "description": "Look up today's sunset time for a city",
+        "fields": {"town": ["string","City"]},
+        "commands": [
+          ["When does the sun set in Lisbon today?", {"town":"lisbon"}],
+          ["Tell me today's sunset time in Mexico City.", {"town":"mexico city"}],
+          ["Sunset in Lake Placid today please.", {"town":"lake placid"}],
+          ["What time is sunset in Kyoto?", {"town":"kyoto"}]
+        ],
+        "unsupported": ["What time is sunrise in Kyoto?", "Set a reminder for sunset in Mexico City."]
+      },
+      {
+        "name": "station_lookup",
+        "description": "Find the main railway station of a city",
+        "fields": {"place": ["string","Place"]},
+        "commands": [
+          ["Find the main railway station in Cardiff.", {"place":"cardiff"}],
+          ["Where is the main train station in Kuala Lumpur?", {"place":"kuala lumpur"}],
+          ["Look up the main railway station for Santiago.", {"place":"santiago"}],
+          ["What is the main railway station in New Orleans?", {"place":"new orleans"}]
+        ],
+        "unsupported": ["Book a train from Cardiff to London.", "Show departures from the main railway station in Santiago."]
+      },
+      {
+        "name": "city_clock",
+        "description": "Tell the current local time in a city",
+        "fields": {"city_name": ["string","Location"]},
+        "commands": [
+          ["What's the local time in Abu Dhabi?", {"city_name":"abu dhabi"}],
+          ["What time is it in Reykjavik?", {"city_name":"reykjavik"}],
+          ["In Ho Chi Minh City, what time is it?", {"city_name":"ho chi minh city"}],
+          ["Check the current time in Nairobi.", {"city_name":"nairobi"}]
+        ],
+        "unsupported": ["What time do the shops in Nairobi close?", "How long is the flight to Abu Dhabi?"]
+      }
+    ]
+  },
+  {
+    "catalog": "kitchen",
+    "items": [
+      {
+        "name": "kitchen_countdown",
+        "description": "Start a kitchen timer for a duration in seconds",
+        "fields": {"seconds": ["integer","Duration in seconds"]},
+        "commands": [
+          ["Start a kitchen timer for 34 seconds.", {"seconds":34}],
+          ["Set a timer for seven mins.", {"seconds":420}],
+          ["Set a 16 sec timer.", {"seconds":16}],
+          ["Start the timer for one minute and twelve seconds.", {"seconds":72}]
+        ],
+        "unsupported": ["Add 34 seconds to my running kitchen timer.", "Pause the kitchen timer for 16 seconds."]
+      },
+      {
+        "name": "run_mixer",
+        "description": "Run the mixer for the given number of seconds",
+        "fields": {"duration_seconds": ["integer","Duration in seconds"]},
+        "commands": [
+          ["Run the mixer for 28 seconds.", {"duration_seconds":28}],
+          ["Start the mixer for two minutes.", {"duration_seconds":120}],
+          ["Mix for 55 secs.", {"duration_seconds":55}],
+          ["Run the mixer for thirty seconds please.", {"duration_seconds":30}]
+        ],
+        "unsupported": ["Set the mixer speed to 28 percent.", "Stop the mixer right now."]
+      },
+      {
+        "name": "dehydrate",
+        "description": "Run the dehydrator for a duration in minutes",
+        "fields": {"minutes": ["integer","Duration in minutes"]},
+        "commands": [
+          ["Start the dehydrator for 32 minutes.", {"minutes":32}],
+          ["Run the dehydrator for one hour.", {"minutes":60}],
+          ["Use the dehydrator for 45 mins.", {"minutes":45}],
+          ["Run the dehydrator for ninety minutes.", {"minutes":90}]
+        ],
+        "unsupported": ["Set the dehydrator temperature to 45 degrees.", "How many minutes are left on the dehydrator?"]
+      },
+      {
+        "name": "set_oven_heat",
+        "description": "Set the oven temperature in degrees Celsius",
+        "fields": {"celsius": ["integer","Temperature in degrees Celsius"]},
+        "commands": [
+          ["Set the oven to 170 degrees Celsius.", {"celsius":170}],
+          ["Change the oven temperature to 205 degrees.", {"celsius":205}],
+          ["Preheat the oven to two hundred degrees Celsius.", {"celsius":200}],
+          ["Set oven heat to 180 Celsius.", {"celsius":180}]
+        ],
+        "unsupported": ["Increase the oven temperature by 15 degrees.", "Check the current oven temperature in Celsius."]
+      }
+    ]
+  }
+]

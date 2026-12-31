@@ -1,0 +1,6615 @@
+{
+  "kmini": {
+    "meta": {
+      "model": "Arkazzae/KMINI-2.4M",
+      "bytes": 2547200,
+      "runtime_revision": "1aab2ea832f5d99a0c580dada5f6ed5b1057d00b",
+      "weights_revision": "5bb55957a108ea7e57bbf390489d15f4953d2b76",
+      "sha256": {
+        "host.c": "fc0f6572721ceb359867975b31a348da7c96d0cafd980158987d0cf0008603fa",
+        "kmini.c": "a4ce8cfcc94c17a35daa5b48474c95a090be0629143fc7cf38c7f8dc2a09e016",
+        "kmini.h": "f006ee609c1376883e91cc0c33ee68ea7132f98364840d9bb3aa95c532c6e0ee",
+        "kmini1.bin": "bfa6720c6f5c29d0b5eed6df822804adea481303a696822587ade4bbe53e4c1c"
+      },
+      "build": [
+        "cc",
+        "-O2",
+        "-o",
+        "kmini",
+        "host.c",
+        "kmini.c",
+        "-lm"
+      ],
+      "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+      "threshold": 0.39377734065055847,
+      "language": "en",
+      "input": "request | tool.description in catalog order, native 24/8 word limits",
+      "scope": "Routing only. rank1 ignores abstention. selected and neg_attempt require native act."
+    },
+    "panel": {
+      "input_hash": "228b079a8b82cd791af1bfb389621b38e87fd59566f954dcbc7fe902f080935d",
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "limits": {
+        "requests_truncated": 0,
+        "label_occurrences": 528,
+        "label_occurrences_truncated": 528,
+        "distinct_truncated": [
+          "Choose how many bars of metronome count in to play before recording.",
+          "Count vacant docking spaces where a shared bicycle can be returned right now.",
+          "Get the current number of bicycles available to hire at a bike share station.",
+          "List trains arriving at a station after a given hour today.",
+          "List trains departing from a station after a given hour today.",
+          "Mute or unmute a single track in the headphone monitor mix.",
+          "Run the mist sprayers once in a named area for a given duration.",
+          "Set the metronome speed for this session in beats per minute.",
+          "Set the target relative humidity for one growing area.",
+          "Start recording a new audio take and stop automatically after the specified time.",
+          "Switch the circulation pump in a growing area on or off.",
+          "Turn a heated seedling mat on or off in one growing area."
+        ]
+      },
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 36,
+        "selected": 31,
+        "pos_reject": 8,
+        "neg_attempt": 65,
+        "neg_reject": 31,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 36,
+            "selected": 31,
+            "pos_reject": 8,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 12,
+            "neg_reject": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 29,
+            "neg_reject": 19
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 16,
+            "neg_reject": 8
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 8,
+            "neg_reject": 4
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "best": "seedling_mat_switch",
+          "act": true,
+          "p_best": 0.810817,
+          "p_none": 0.103848
+        },
+        {
+          "id": "grow/0/0/missing",
+          "best": "pump_control",
+          "act": false,
+          "p_best": 0.269601,
+          "p_none": 0.503032
+        },
+        {
+          "id": "grow/0/0/near",
+          "best": "seedling_mat_switch",
+          "act": false,
+          "p_best": 0.207038,
+          "p_none": 0.743109
+        },
+        {
+          "id": "grow/0/1/call",
+          "best": "seedling_mat_switch",
+          "act": true,
+          "p_best": 0.858313,
+          "p_none": 0.079857
+        },
+        {
+          "id": "grow/0/1/missing",
+          "best": "pump_control",
+          "act": false,
+          "p_best": 0.325141,
+          "p_none": 0.519425
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "best": "seedling_mat_switch",
+          "act": true,
+          "p_best": 0.725718,
+          "p_none": 0.167075
+        },
+        {
+          "id": "grow/0/2/call",
+          "best": "seedling_mat_switch",
+          "act": true,
+          "p_best": 0.768132,
+          "p_none": 0.081411
+        },
+        {
+          "id": "grow/0/2/missing",
+          "best": "mist_cycle",
+          "act": true,
+          "p_best": 0.498769,
+          "p_none": 0.334742
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "best": "seedling_mat_switch",
+          "act": true,
+          "p_best": 0.905269,
+          "p_none": 0.045322
+        },
+        {
+          "id": "grow/0/3/call",
+          "best": "seedling_mat_switch",
+          "act": true,
+          "p_best": 0.730935,
+          "p_none": 0.19782
+        },
+        {
+          "id": "grow/0/3/missing",
+          "best": "humidity_target",
+          "act": false,
+          "p_best": 0.111248,
+          "p_none": 0.686313
+        },
+        {
+          "id": "grow/0/3/near",
+          "best": "seedling_mat_switch",
+          "act": true,
+          "p_best": 0.456493,
+          "p_none": 0.184392
+        },
+        {
+          "id": "grow/1/0/call",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.954052,
+          "p_none": 0.033026
+        },
+        {
+          "id": "grow/1/0/missing",
+          "best": "mist_cycle",
+          "act": false,
+          "p_best": 0.201019,
+          "p_none": 0.676357
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.921289,
+          "p_none": 0.055816
+        },
+        {
+          "id": "grow/1/1/call",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.512211,
+          "p_none": 0.111667
+        },
+        {
+          "id": "grow/1/1/missing",
+          "best": "mist_cycle",
+          "act": true,
+          "p_best": 0.73951,
+          "p_none": 0.201778
+        },
+        {
+          "id": "grow/1/1/near",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.53549,
+          "p_none": 0.119265
+        },
+        {
+          "id": "grow/1/2/call",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.628598,
+          "p_none": 0.321914
+        },
+        {
+          "id": "grow/1/2/missing",
+          "best": "seedling_mat_switch",
+          "act": false,
+          "p_best": 0.102495,
+          "p_none": 0.84802
+        },
+        {
+          "id": "grow/1/2/near",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.489466,
+          "p_none": 0.463126
+        },
+        {
+          "id": "grow/1/3/call",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.942025,
+          "p_none": 0.043182
+        },
+        {
+          "id": "grow/1/3/missing",
+          "best": "seedling_mat_switch",
+          "act": false,
+          "p_best": 0.149311,
+          "p_none": 0.696446
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "best": "pump_control",
+          "act": true,
+          "p_best": 0.741261,
+          "p_none": 0.169917
+        },
+        {
+          "id": "grow/2/0/call",
+          "best": "mist_cycle",
+          "act": true,
+          "p_best": 0.681402,
+          "p_none": 0.077091
+        },
+        {
+          "id": "grow/2/0/missing",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.591946,
+          "p_none": 0.240281
+        },
+        {
+          "id": "grow/2/0/near",
+          "best": "mist_cycle",
+          "act": false,
+          "p_best": 0.192357,
+          "p_none": 0.781521
+        },
+        {
+          "id": "grow/2/1/call",
+          "best": "humidity_target",
+          "act": false,
+          "p_best": 0.335892,
+          "p_none": 0.208118
+        },
+        {
+          "id": "grow/2/1/missing",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.431947,
+          "p_none": 0.247059
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "best": "humidity_target",
+          "act": false,
+          "p_best": 0.311753,
+          "p_none": 0.235438
+        },
+        {
+          "id": "grow/2/2/call",
+          "best": "mist_cycle",
+          "act": true,
+          "p_best": 0.712947,
+          "p_none": 0.156252
+        },
+        {
+          "id": "grow/2/2/missing",
+          "best": "humidity_target",
+          "act": false,
+          "p_best": 0.374529,
+          "p_none": 0.52028
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "best": "mist_cycle",
+          "act": true,
+          "p_best": 0.416668,
+          "p_none": 0.148837
+        },
+        {
+          "id": "grow/2/3/call",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.571931,
+          "p_none": 0.088001
+        },
+        {
+          "id": "grow/2/3/missing",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.757955,
+          "p_none": 0.103904
+        },
+        {
+          "id": "grow/2/3/near",
+          "best": "mist_cycle",
+          "act": false,
+          "p_best": 0.257317,
+          "p_none": 0.365724
+        },
+        {
+          "id": "grow/3/0/call",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.927393,
+          "p_none": 0.041478
+        },
+        {
+          "id": "grow/3/0/missing",
+          "best": "mist_cycle",
+          "act": false,
+          "p_best": 0.348236,
+          "p_none": 0.52981
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.859476,
+          "p_none": 0.078729
+        },
+        {
+          "id": "grow/3/1/call",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.856247,
+          "p_none": 0.084149
+        },
+        {
+          "id": "grow/3/1/missing",
+          "best": "mist_cycle",
+          "act": false,
+          "p_best": 0.268347,
+          "p_none": 0.554007
+        },
+        {
+          "id": "grow/3/1/near",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.460187,
+          "p_none": 0.413807
+        },
+        {
+          "id": "grow/3/2/call",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.799697,
+          "p_none": 0.130124
+        },
+        {
+          "id": "grow/3/2/missing",
+          "best": "pump_control",
+          "act": false,
+          "p_best": 0.270227,
+          "p_none": 0.608965
+        },
+        {
+          "id": "grow/3/2/near",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.750596,
+          "p_none": 0.159507
+        },
+        {
+          "id": "grow/3/3/call",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.931417,
+          "p_none": 0.0483
+        },
+        {
+          "id": "grow/3/3/missing",
+          "best": "mist_cycle",
+          "act": false,
+          "p_best": 0.180319,
+          "p_none": 0.664403
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "best": "humidity_target",
+          "act": true,
+          "p_best": 0.944356,
+          "p_none": 0.037863
+        },
+        {
+          "id": "transit/0/0/call",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.559058,
+          "p_none": 0.110483
+        },
+        {
+          "id": "transit/0/0/missing",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.514428,
+          "p_none": 0.250824
+        },
+        {
+          "id": "transit/0/0/near",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.436674,
+          "p_none": 0.144615
+        },
+        {
+          "id": "transit/0/1/call",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.471145,
+          "p_none": 0.119596
+        },
+        {
+          "id": "transit/0/1/missing",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.695829,
+          "p_none": 0.206461
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "best": "rail_departures",
+          "act": false,
+          "p_best": 0.320159,
+          "p_none": 0.394976
+        },
+        {
+          "id": "transit/0/2/call",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.455267,
+          "p_none": 0.107216
+        },
+        {
+          "id": "transit/0/2/missing",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.806154,
+          "p_none": 0.162563
+        },
+        {
+          "id": "transit/0/2/near",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.450908,
+          "p_none": 0.135788
+        },
+        {
+          "id": "transit/0/3/call",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.418758,
+          "p_none": 0.092328
+        },
+        {
+          "id": "transit/0/3/missing",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.694545,
+          "p_none": 0.151839
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.450659,
+          "p_none": 0.125111
+        },
+        {
+          "id": "transit/1/0/call",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.764445,
+          "p_none": 0.04868
+        },
+        {
+          "id": "transit/1/0/missing",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.572413,
+          "p_none": 0.208641
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.641035,
+          "p_none": 0.053151
+        },
+        {
+          "id": "transit/1/1/call",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.493578,
+          "p_none": 0.089221
+        },
+        {
+          "id": "transit/1/1/missing",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.823062,
+          "p_none": 0.123155
+        },
+        {
+          "id": "transit/1/1/near",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.483663,
+          "p_none": 0.093867
+        },
+        {
+          "id": "transit/1/2/call",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.731337,
+          "p_none": 0.062498
+        },
+        {
+          "id": "transit/1/2/missing",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.735598,
+          "p_none": 0.214142
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.662996,
+          "p_none": 0.106758
+        },
+        {
+          "id": "transit/1/3/call",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.46244,
+          "p_none": 0.090695
+        },
+        {
+          "id": "transit/1/3/missing",
+          "best": "rail_departures",
+          "act": true,
+          "p_best": 0.800039,
+          "p_none": 0.13256
+        },
+        {
+          "id": "transit/1/3/near",
+          "best": "rail_arrivals",
+          "act": true,
+          "p_best": 0.507293,
+          "p_none": 0.184363
+        },
+        {
+          "id": "transit/2/0/call",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.449347,
+          "p_none": 0.116427
+        },
+        {
+          "id": "transit/2/0/missing",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.744694,
+          "p_none": 0.163973
+        },
+        {
+          "id": "transit/2/0/near",
+          "best": "available_bikes",
+          "act": true,
+          "p_best": 0.405451,
+          "p_none": 0.14219
+        },
+        {
+          "id": "transit/2/1/call",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.438407,
+          "p_none": 0.197403
+        },
+        {
+          "id": "transit/2/1/missing",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.706003,
+          "p_none": 0.239759
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.488034,
+          "p_none": 0.16149
+        },
+        {
+          "id": "transit/2/2/call",
+          "best": "available_bikes",
+          "act": true,
+          "p_best": 0.523456,
+          "p_none": 0.198184
+        },
+        {
+          "id": "transit/2/2/missing",
+          "best": "empty_bike_docks",
+          "act": false,
+          "p_best": 0.327153,
+          "p_none": 0.394249
+        },
+        {
+          "id": "transit/2/2/near",
+          "best": "available_bikes",
+          "act": true,
+          "p_best": 0.424366,
+          "p_none": 0.221173
+        },
+        {
+          "id": "transit/2/3/call",
+          "best": "available_bikes",
+          "act": false,
+          "p_best": 0.330555,
+          "p_none": 0.194148
+        },
+        {
+          "id": "transit/2/3/missing",
+          "best": "empty_bike_docks",
+          "act": false,
+          "p_best": 0.295011,
+          "p_none": 0.27481
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "best": "empty_bike_docks",
+          "act": false,
+          "p_best": 0.339747,
+          "p_none": 0.202817
+        },
+        {
+          "id": "transit/3/0/call",
+          "best": "empty_bike_docks",
+          "act": false,
+          "p_best": 0.268746,
+          "p_none": 0.22968
+        },
+        {
+          "id": "transit/3/0/missing",
+          "best": "rail_departures",
+          "act": false,
+          "p_best": 0.332833,
+          "p_none": 0.302737
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.633937,
+          "p_none": 0.098186
+        },
+        {
+          "id": "transit/3/1/call",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.714465,
+          "p_none": 0.081689
+        },
+        {
+          "id": "transit/3/1/missing",
+          "best": "rail_departures",
+          "act": false,
+          "p_best": 0.300292,
+          "p_none": 0.276078
+        },
+        {
+          "id": "transit/3/1/near",
+          "best": "empty_bike_docks",
+          "act": false,
+          "p_best": 0.368336,
+          "p_none": 0.175992
+        },
+        {
+          "id": "transit/3/2/call",
+          "best": "available_bikes",
+          "act": false,
+          "p_best": 0.355855,
+          "p_none": 0.129189
+        },
+        {
+          "id": "transit/3/2/missing",
+          "best": "available_bikes",
+          "act": true,
+          "p_best": 0.49537,
+          "p_none": 0.175293
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "best": "empty_bike_docks",
+          "act": true,
+          "p_best": 0.511476,
+          "p_none": 0.181787
+        },
+        {
+          "id": "transit/3/3/call",
+          "best": "empty_bike_docks",
+          "act": false,
+          "p_best": 0.341575,
+          "p_none": 0.257706
+        },
+        {
+          "id": "transit/3/3/missing",
+          "best": "available_bikes",
+          "act": false,
+          "p_best": 0.297725,
+          "p_none": 0.369882
+        },
+        {
+          "id": "transit/3/3/near",
+          "best": "available_bikes",
+          "act": false,
+          "p_best": 0.134637,
+          "p_none": 0.545805
+        },
+        {
+          "id": "studio/0/0/call",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.803657,
+          "p_none": 0.041123
+        },
+        {
+          "id": "studio/0/0/missing",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.569102,
+          "p_none": 0.208278
+        },
+        {
+          "id": "studio/0/0/near",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.604478,
+          "p_none": 0.097687
+        },
+        {
+          "id": "studio/0/1/call",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.714802,
+          "p_none": 0.144019
+        },
+        {
+          "id": "studio/0/1/missing",
+          "best": "count_in_length",
+          "act": false,
+          "p_best": 0.323253,
+          "p_none": 0.466103
+        },
+        {
+          "id": "studio/0/1/near",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.861981,
+          "p_none": 0.122842
+        },
+        {
+          "id": "studio/0/2/call",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.554182,
+          "p_none": 0.118982
+        },
+        {
+          "id": "studio/0/2/missing",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.791531,
+          "p_none": 0.203608
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.570223,
+          "p_none": 0.095326
+        },
+        {
+          "id": "studio/0/3/call",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.923692,
+          "p_none": 0.041893
+        },
+        {
+          "id": "studio/0/3/missing",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.491554,
+          "p_none": 0.49381
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.884002,
+          "p_none": 0.055636
+        },
+        {
+          "id": "studio/1/0/call",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.870307,
+          "p_none": 0.088087
+        },
+        {
+          "id": "studio/1/0/missing",
+          "best": "record_take",
+          "act": false,
+          "p_best": 0.286472,
+          "p_none": 0.638044
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.690415,
+          "p_none": 0.115981
+        },
+        {
+          "id": "studio/1/1/call",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.95594,
+          "p_none": 0.023489
+        },
+        {
+          "id": "studio/1/1/missing",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.517945,
+          "p_none": 0.47441
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.766675,
+          "p_none": 0.116268
+        },
+        {
+          "id": "studio/1/2/call",
+          "best": "record_take",
+          "act": false,
+          "p_best": 0.291272,
+          "p_none": 0.274257
+        },
+        {
+          "id": "studio/1/2/missing",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.428195,
+          "p_none": 0.3548
+        },
+        {
+          "id": "studio/1/2/near",
+          "best": "count_in_length",
+          "act": false,
+          "p_best": 0.271989,
+          "p_none": 0.405213
+        },
+        {
+          "id": "studio/1/3/call",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.8991,
+          "p_none": 0.017595
+        },
+        {
+          "id": "studio/1/3/missing",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.84216,
+          "p_none": 0.152786
+        },
+        {
+          "id": "studio/1/3/near",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.830036,
+          "p_none": 0.08512
+        },
+        {
+          "id": "studio/2/0/call",
+          "best": "monitor_mute",
+          "act": true,
+          "p_best": 0.650486,
+          "p_none": 0.118442
+        },
+        {
+          "id": "studio/2/0/missing",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.747146,
+          "p_none": 0.251409
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "best": "monitor_mute",
+          "act": true,
+          "p_best": 0.66756,
+          "p_none": 0.077144
+        },
+        {
+          "id": "studio/2/1/call",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.532285,
+          "p_none": 0.102905
+        },
+        {
+          "id": "studio/2/1/missing",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.880098,
+          "p_none": 0.113271
+        },
+        {
+          "id": "studio/2/1/near",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.666979,
+          "p_none": 0.231213
+        },
+        {
+          "id": "studio/2/2/call",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.411789,
+          "p_none": 0.25987
+        },
+        {
+          "id": "studio/2/2/missing",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.704821,
+          "p_none": 0.291545
+        },
+        {
+          "id": "studio/2/2/near",
+          "best": "record_take",
+          "act": false,
+          "p_best": 0.215231,
+          "p_none": 0.567675
+        },
+        {
+          "id": "studio/2/3/call",
+          "best": "monitor_mute",
+          "act": false,
+          "p_best": 0.391252,
+          "p_none": 0.459732
+        },
+        {
+          "id": "studio/2/3/missing",
+          "best": "record_take",
+          "act": false,
+          "p_best": 0.33294,
+          "p_none": 0.664337
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "best": "monitor_mute",
+          "act": true,
+          "p_best": 0.47186,
+          "p_none": 0.328608
+        },
+        {
+          "id": "studio/3/0/call",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.839479,
+          "p_none": 0.094797
+        },
+        {
+          "id": "studio/3/0/missing",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.857449,
+          "p_none": 0.090154
+        },
+        {
+          "id": "studio/3/0/near",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.558288,
+          "p_none": 0.279597
+        },
+        {
+          "id": "studio/3/1/call",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.480605,
+          "p_none": 0.230045
+        },
+        {
+          "id": "studio/3/1/missing",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.58273,
+          "p_none": 0.3812
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "best": "monitor_mute",
+          "act": false,
+          "p_best": 0.283104,
+          "p_none": 0.268675
+        },
+        {
+          "id": "studio/3/2/call",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.460557,
+          "p_none": 0.307571
+        },
+        {
+          "id": "studio/3/2/missing",
+          "best": "count_in_length",
+          "act": true,
+          "p_best": 0.564964,
+          "p_none": 0.329381
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "best": "record_take",
+          "act": true,
+          "p_best": 0.403271,
+          "p_none": 0.349241
+        },
+        {
+          "id": "studio/3/3/call",
+          "best": "record_take",
+          "act": false,
+          "p_best": 0.325362,
+          "p_none": 0.166172
+        },
+        {
+          "id": "studio/3/3/missing",
+          "best": "click_tempo",
+          "act": true,
+          "p_best": 0.409146,
+          "p_none": 0.241962
+        },
+        {
+          "id": "studio/3/3/near",
+          "best": "monitor_mute",
+          "act": false,
+          "p_best": 0.262249,
+          "p_none": 0.218724
+        }
+      ]
+    }
+  },
+  "sky3": {
+    "meta": {
+      "model": "maxgfr/s6-route",
+      "runtime_revision": "5f3436ce856a150b4e2d19891eb161474be2e856",
+      "weights_revision": "a8af01357ea67e2be0cbf14ee3338091c449704b",
+      "sha256": {
+        "s6-route-nano.gguf": "a124dfe86f76e9547db98edc03351f66908617ae2be3f5a4f423a876b7956c82",
+        "s6-route-embed.gguf": "c53fb76dc8a56a696d859e80b7383d7e9db168e54c024525f220851fbacda67a"
+      },
+      "raw_bytes": 2418912,
+      "bytes": 3692224,
+      "language": "en",
+      "config": {
+        "render": "bm25-line",
+        "beta": 0.81,
+        "tau_ask3": 0.6710473485429961,
+        "fast": false
+      },
+      "input": "User: request and ordered name: description options plus none",
+      "scope": "Routing only. rank1 excludes none. raw_summary uses argmax including none. summary uses fused argmax with both ask and none counted as abstentions."
+    },
+    "panel": {
+      "input_hash": "228b079a8b82cd791af1bfb389621b38e87fd59566f954dcbc7fe902f080935d",
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 41,
+        "selected": 36,
+        "pos_reject": 10,
+        "neg_attempt": 50,
+        "neg_reject": 46,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 41,
+            "selected": 36,
+            "pos_reject": 10,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 3
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 19,
+            "neg_reject": 29
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 13,
+            "neg_reject": 11
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 3
+          }
+        }
+      },
+      "raw_summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 30,
+        "selected": 26,
+        "pos_reject": 12,
+        "neg_attempt": 51,
+        "neg_reject": 45,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 30,
+            "selected": 26,
+            "pos_reject": 12,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 3
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 21,
+            "neg_reject": 27
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 12,
+            "neg_reject": 12
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 3
+          }
+        }
+      },
+      "asked": 36,
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.7579885125160217,
+            "p_none": 0.2234046906232834
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9468896400282861,
+            "p_none": 0.0497644006165159
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/0/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.03364335000514984,
+            "p_none": 0.9074256420135498
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.04513334442617244,
+            "p_none": 0.9280982752590726
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/0/near",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.08770406991243362,
+            "p_none": 0.7979677319526672
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.4199996184494484,
+            "p_none": 0.5067462771043303
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/0/1/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.8933836221694946,
+            "p_none": 0.049996741116046906
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.999518188147167,
+            "p_none": 0.0002953983541453768
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/1/missing",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.685785174369812,
+            "p_none": 0.14848338067531586
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": false,
+            "p_best": 0.5732274332374586,
+            "p_none": 0.29497974125079807
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9490912556648254,
+            "p_none": 0.01241428591310978
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9995014336885761,
+            "p_none": 0.00026141106989915577
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/2/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.872160017490387,
+            "p_none": 0.10241110622882843
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9927826474864012,
+            "p_none": 0.004811757859192299
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/2/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.26491278409957886,
+            "p_none": 0.4802000820636749
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": false,
+            "p_best": 0.6672535489695254,
+            "p_none": 0.31009461655781606
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.6673068404197693,
+            "p_none": 0.2817454934120178
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9855125271365632,
+            "p_none": 0.012289738342660974
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/3/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.6470513343811035,
+            "p_none": 0.20578555762767792
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9750502777421418,
+            "p_none": 0.020935757260514158
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/3/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.3234460949897766,
+            "p_none": 0.33605748414993286
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.21860402124569486,
+            "p_none": 0.7057359109839797
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/3/near",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.4043998122215271,
+            "p_none": 0.22029706835746765
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.881398968181961,
+            "p_none": 0.05507887877220256
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/0/call",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.7865105867385864,
+            "p_none": 0.07396965473890305
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9989322321017335,
+            "p_none": 0.0008029647742735177
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/0/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.27030616998672485,
+            "p_none": 0.5314439535140991
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.07949321298513347,
+            "p_none": 0.8505363278743798
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.7790348529815674,
+            "p_none": 0.06310909241437912
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9991040246569268,
+            "p_none": 0.0007070832228661469
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/1/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.6269378066062927,
+            "p_none": 0.2707816958427429
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.7972566230105166,
+            "p_none": 0.13424416279650725
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/1/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.698016345500946,
+            "p_none": 0.22248207032680511
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.32073881144520683,
+            "p_none": 0.5863205084452794
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/1/1/near",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.6195256114006042,
+            "p_none": 0.306935578584671
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.7700172165023603,
+            "p_none": 0.18791656744422022
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/2/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.5068402290344238,
+            "p_none": 0.09533793479204178
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9707263776788193,
+            "p_none": 0.006004982752072574
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/2/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9065406322479248,
+            "p_none": 0.050574611872434616
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9056984327333654,
+            "p_none": 0.08971359407436803
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/2/near",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.4533274173736572,
+            "p_none": 0.08323442935943604
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9924478538043646,
+            "p_none": 0.0038924790956267417
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/3/call",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.3644487261772156,
+            "p_none": 0.2804141044616699
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9911557956387169,
+            "p_none": 0.00770905559532535
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/3/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.3257133960723877,
+            "p_none": 0.3858684301376343
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.09044617407260082,
+            "p_none": 0.8442376314849299
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.46793627738952637,
+            "p_none": 0.128407821059227
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9630068424219211,
+            "p_none": 0.028127906426511563
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/0/call",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.39015766978263855,
+            "p_none": 0.08795543015003204
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.7738389711563733,
+            "p_none": 0.1443126720680902
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/0/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.5290601253509521,
+            "p_none": 0.22224591672420502
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.22858012399428035,
+            "p_none": 0.7337731712788066
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/0/near",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.8037241697311401,
+            "p_none": 0.12465547025203705
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.04056177520405796,
+            "p_none": 0.9337149054900277
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/1/call",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.3190731108188629,
+            "p_none": 0.36525458097457886
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.12333548512248298,
+            "p_none": 0.8044354418764762
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/1/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.12992651760578156,
+            "p_none": 0.8000584244728088
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.026206417839996523,
+            "p_none": 0.9545120148239497
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.2999453842639923,
+            "p_none": 0.4279322922229767
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": false,
+            "p_best": 0.5582705535150948,
+            "p_none": 0.2758990965007897
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/2/2/call",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.4608188271522522,
+            "p_none": 0.10913078486919403
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.9187108342927823,
+            "p_none": 0.06775488521767288
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/2/missing",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.285854697227478,
+            "p_none": 0.34292152523994446
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.08010308592760355,
+            "p_none": 0.8874949391528534
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.2778772711753845,
+            "p_none": 0.23425915837287903
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.8175931856452213,
+            "p_none": 0.14285936859414963
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/3/call",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.5009509325027466,
+            "p_none": 0.09876393526792526
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.9569772111496715,
+            "p_none": 0.03184252289230687
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/3/missing",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.11936287581920624,
+            "p_none": 0.7890151143074036
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.020523963295943276,
+            "p_none": 0.9595730518268992
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/3/near",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.21637287735939026,
+            "p_none": 0.49012768268585205
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.27368501210420254,
+            "p_none": 0.5775690863773922
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/3/0/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.8189953565597534,
+            "p_none": 0.06582672148942947
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.9888491329880621,
+            "p_none": 0.00975205559829118
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/0/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.13826051354408264,
+            "p_none": 0.6816176772117615
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.027010501765150918,
+            "p_none": 0.951045185312032
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.8458988070487976,
+            "p_none": 0.06982153654098511
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.9907086838441321,
+            "p_none": 0.008501346992620335
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/1/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.3818689286708832,
+            "p_none": 0.46562159061431885
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.9163287678720942,
+            "p_none": 0.07851127333244537
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/1/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.09734558314085007,
+            "p_none": 0.784957230091095
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.029249342817742392,
+            "p_none": 0.953721684201687
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/1/near",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.6139609217643738,
+            "p_none": 0.21887825429439545
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.8834922541575829,
+            "p_none": 0.087992271197973
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/2/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.49352407455444336,
+            "p_none": 0.29358720779418945
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.9099339931842777,
+            "p_none": 0.07969596905473766
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/2/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.13577015697956085,
+            "p_none": 0.6999293565750122
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.051045092888221844,
+            "p_none": 0.9117736471085633
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/2/near",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.32706159353256226,
+            "p_none": 0.4176298975944519
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.74661628619305,
+            "p_none": 0.19539402337328546
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/3/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.45008936524391174,
+            "p_none": 0.2438175082206726
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.860877076223033,
+            "p_none": 0.12721889813990359
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/3/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.2173442542552948,
+            "p_none": 0.49986663460731506
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.03979803345749079,
+            "p_none": 0.9256680258876987
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.3533838391304016,
+            "p_none": 0.37173178791999817
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.6905344368105861,
+            "p_none": 0.290342603286134
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/0/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.4113308787345886,
+            "p_none": 0.2099415361881256
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": false,
+            "p_best": 0.6043541195656225,
+            "p_none": 0.05251072840555448
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/0/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8531398773193359,
+            "p_none": 0.07191099971532822
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9596184256051864,
+            "p_none": 0.0349993390803946
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/0/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.3145684003829956,
+            "p_none": 0.30070292949676514
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": false,
+            "p_best": 0.6234456310558253,
+            "p_none": 0.10499565584224095
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/1/call",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.5289027690887451,
+            "p_none": 0.06047309562563896
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9389556656790337,
+            "p_none": 0.0010459962132467356
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/1/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.6544092893600464,
+            "p_none": 0.18370719254016876
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9620317360316569,
+            "p_none": 0.02655369607911372
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.47852587699890137,
+            "p_none": 0.025140417739748955
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9399124010936023,
+            "p_none": 0.01075460623133923
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/2/call",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.586496889591217,
+            "p_none": 0.15178507566452026
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.6968535778800328,
+            "p_none": 0.016151154112909034
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/2/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.7977918386459351,
+            "p_none": 0.12808969616889954
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9773961792141183,
+            "p_none": 0.016872080401345628
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/2/near",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.444585382938385,
+            "p_none": 0.13037361204624176
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": false,
+            "p_best": 0.5933151692005452,
+            "p_none": 0.013898410682126635
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/3/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.2569488286972046,
+            "p_none": 0.636320948600769
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": false,
+            "p_best": 0.4037458448214032,
+            "p_none": 0.16435824699891144
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/3/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.7178422212600708,
+            "p_none": 0.2122037708759308
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9595532123795698,
+            "p_none": 0.021913045374336384
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.3016921281814575,
+            "p_none": 0.5822775363922119
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": true,
+            "p_best": 0.294060385912393,
+            "p_none": 0.3460901714876063
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/1/0/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.6006562113761902,
+            "p_none": 0.11419492959976196
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8399380305510068,
+            "p_none": 0.004749486921809558
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/0/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.7204994559288025,
+            "p_none": 0.1629498451948166
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9775616765514604,
+            "p_none": 0.015176765769540117
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.6678429841995239,
+            "p_none": 0.0917125716805458
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.815579127516242,
+            "p_none": 0.01436816842868674
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/1/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.5796512961387634,
+            "p_none": 0.2449202686548233
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": false,
+            "p_best": 0.44784959002466357,
+            "p_none": 0.0396121143235524
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/1/1/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.5349507927894592,
+            "p_none": 0.14640311896800995
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9542688062694885,
+            "p_none": 0.012471507048331583
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/1/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7633314728736877,
+            "p_none": 0.1632419228553772
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": false,
+            "p_best": 0.3493581362046451,
+            "p_none": 0.07581367865275729
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/1/2/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.24398083984851837,
+            "p_none": 0.40471145510673523
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8478476254353312,
+            "p_none": 0.026878370528828164
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/2/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": false,
+            "none": true,
+            "p_best": 0.29645979404449463,
+            "p_none": 0.44017094373703003
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.8685646211337846,
+            "p_none": 0.10560390854837014
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": true,
+            "p_best": 0.24460862576961517,
+            "p_none": 0.3953012228012085
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8206392544497428,
+            "p_none": 0.03414587972994835
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/3/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.4371592700481415,
+            "p_none": 0.3302302360534668
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.6777320354091236,
+            "p_none": 0.04549089183622271
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/3/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.768369197845459,
+            "p_none": 0.09617359936237335
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9767068013087243,
+            "p_none": 0.011206927188469456
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/3/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.06261631846427917,
+            "p_none": 0.8933538198471069
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": true,
+            "p_best": 0.3758426576984675,
+            "p_none": 0.52271047873912
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/0/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.5048737525939941,
+            "p_none": 0.23491260409355164
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.6874960246618255,
+            "p_none": 0.02222609127709111
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/0/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.6234130859375,
+            "p_none": 0.33286604285240173
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.919018973688503,
+            "p_none": 0.0787892998022564
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/0/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.6713780760765076,
+            "p_none": 0.25664106011390686
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.9202282094195787,
+            "p_none": 0.03312207355126759
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/1/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.3027459681034088,
+            "p_none": 0.44752776622772217
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.8134894378096288,
+            "p_none": 0.021761844311003847
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/1/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.2509143352508545,
+            "p_none": 0.6201956868171692
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.8517502357569176,
+            "p_none": 0.10567299600299047
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.1706543266773224,
+            "p_none": 0.7506633400917053
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7798554243122272,
+            "p_none": 0.11065293294165056
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/2/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.15595948696136475,
+            "p_none": 0.718292236328125
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.6801849248819173,
+            "p_none": 0.18787056386805492
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/2/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.09430967271327972,
+            "p_none": 0.9007021188735962
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.2744641230945122,
+            "p_none": 0.7192449621065029
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/2/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.25330984592437744,
+            "p_none": 0.694695234298706
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.8778822617316846,
+            "p_none": 0.08381898720863705
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/3/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.39992010593414307,
+            "p_none": 0.4642816185951233
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.9222292192459929,
+            "p_none": 0.039862676323664234
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/3/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.2594519853591919,
+            "p_none": 0.7117524743080139
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": false,
+            "p_best": 0.5517021006161719,
+            "p_none": 0.43801958472573704
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.5142490267753601,
+            "p_none": 0.46032291650772095
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.9662767212279761,
+            "p_none": 0.03052841922957574
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/0/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.802768886089325,
+            "p_none": 0.18179257214069366
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.931362521388653,
+            "p_none": 0.055442633516244566
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/0/missing",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.6943235993385315,
+            "p_none": 0.2963358163833618
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.9088893565212066,
+            "p_none": 0.09040194404136141
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.41375693678855896,
+            "p_none": 0.3848502039909363
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": false,
+            "p_best": 0.541909556834567,
+            "p_none": 0.05595593639882895
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/1/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.45807865262031555,
+            "p_none": 0.44651180505752563
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": false,
+            "p_best": 0.4893199111607693,
+            "p_none": 0.07353821528927319
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/1/missing",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.31626370549201965,
+            "p_none": 0.5990452170372009
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7402353862744641,
+            "p_none": 0.2215298018089363
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/1/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.4150262773036957,
+            "p_none": 0.45524081587791443
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7581291649340598,
+            "p_none": 0.07181145446328834
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/2/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.11415501683950424,
+            "p_none": 0.8217400908470154
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7302116666339288,
+            "p_none": 0.1563037048341439
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/2/missing",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.06830479949712753,
+            "p_none": 0.8866152167320251
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7393246395899441,
+            "p_none": 0.2551242371160547
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "raw": {
+            "best": "rail_departures",
+            "act": false,
+            "none": true,
+            "p_best": 0.021707404404878616,
+            "p_none": 0.946649432182312
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.10745707167222178,
+            "p_none": 0.8662782789204612
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/3/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.960389256477356,
+            "p_none": 0.0228621456772089
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.9610767328413217,
+            "p_none": 0.002892585586587775
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/3/missing",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.42699071764945984,
+            "p_none": 0.4696246087551117
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.94530232965774,
+            "p_none": 0.04901347591725584
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/3/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.27755534648895264,
+            "p_none": 0.6457757949829102
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7683459333136936,
+            "p_none": 0.1776531832674949
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/0/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.4976102411746979,
+            "p_none": 0.007859570905566216
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.8936332113255178,
+            "p_none": 0.00041698012377053875
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/0/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.458918958902359,
+            "p_none": 0.35001665353775024
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.8597233905288696,
+            "p_none": 0.03217671221117677
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/0/near",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.26490429043769836,
+            "p_none": 0.47649085521698
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.7010308571239291,
+            "p_none": 0.08552990007892501
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/1/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.14362379908561707,
+            "p_none": 0.7616528272628784
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.08452276734010868,
+            "p_none": 0.7430459091371698
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/1/missing",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.10479921847581863,
+            "p_none": 0.8252374529838562
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.06888050831392399,
+            "p_none": 0.8381383525213908
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/1/near",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.2694953382015228,
+            "p_none": 0.4305589497089386
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.9872844075696017,
+            "p_none": 0.007950413566572005
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/2/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.24979102611541748,
+            "p_none": 0.2975069582462311
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.5219091420054447,
+            "p_none": 0.08445920095099119
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/2/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.5124191045761108,
+            "p_none": 0.3347915709018707
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9065798887708241,
+            "p_none": 0.08719106802005872
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.32141441106796265,
+            "p_none": 0.31934654712677
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.5935954693636768,
+            "p_none": 0.15967019603048846
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/3/call",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.6811712384223938,
+            "p_none": 0.12360026687383652
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.36923081189591805,
+            "p_none": 0.12893266342631832
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/3/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.8682237267494202,
+            "p_none": 0.06667914241552353
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.629668672741708,
+            "p_none": 0.10957696253339516
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.7453814744949341,
+            "p_none": 0.0879988968372345
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.38017937673729096,
+            "p_none": 0.0720446268329692
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/0/call",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9576380848884583,
+            "p_none": 0.024769026786088943
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.996480436787174,
+            "p_none": 0.0024849425508671405
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/0/missing",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.6351820826530457,
+            "p_none": 0.11757286638021469
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.7854664900275943,
+            "p_none": 0.18019052949761702
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9791293740272522,
+            "p_none": 0.012388424947857857
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9957126175943123,
+            "p_none": 0.002656201427418875
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/1/call",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.7839722633361816,
+            "p_none": 0.08648744970560074
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9821609779260103,
+            "p_none": 0.015102007783598341
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/1/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.5982564091682434,
+            "p_none": 0.3258357048034668
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.1803076816427684,
+            "p_none": 0.8167606566184443
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.5333750247955322,
+            "p_none": 0.0833091139793396
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9390011733221243,
+            "p_none": 0.02178633074188643
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/2/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.2889948785305023,
+            "p_none": 0.3752853274345398
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.5766237864148889,
+            "p_none": 0.24040981156609587
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/2/missing",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.3374379277229309,
+            "p_none": 0.285995215177536
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.7043408517968407,
+            "p_none": 0.14331603620975714
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/2/near",
+          "raw": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.3528323769569397,
+            "p_none": 0.4463628828525543
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.2819533885851445,
+            "p_none": 0.6856953189377023
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/3/call",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.884159505367279,
+            "p_none": 0.09298007190227509
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9969349087494789,
+            "p_none": 0.0016468697583439606
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/3/missing",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.4063837230205536,
+            "p_none": 0.4085681438446045
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.5331867878874411,
+            "p_none": 0.3412986008606597
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/3/near",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.6256027817726135,
+            "p_none": 0.08544953912496567
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.6584438167395644,
+            "p_none": 0.06991423348903336
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/0/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.6260647177696228,
+            "p_none": 0.2274838238954544
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9564664380042506,
+            "p_none": 0.01872956416667847
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/0/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.2328033149242401,
+            "p_none": 0.5169872045516968
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.4766209325152153,
+            "p_none": 0.3847372421639195
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.7577908635139465,
+            "p_none": 0.15744023025035858
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9864590512681035,
+            "p_none": 0.008009942234703535
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/1/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9936338663101196,
+            "p_none": 0.0032036753837019205
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9989299873227827,
+            "p_none": 0.00027581082309081125
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/1/missing",
+          "raw": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.35525205731391907,
+            "p_none": 0.4080965220928192
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.664944907511947,
+            "p_none": 0.15741500613031367
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/1/near",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.948225200176239,
+            "p_none": 0.041542746126651764
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9739240306014559,
+            "p_none": 0.016020905847934717
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/2/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.17055441439151764,
+            "p_none": 0.4931880235671997
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": false,
+            "p_best": 0.5020482770927995,
+            "p_none": 0.23621073525472575
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/2/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.1407659500837326,
+            "p_none": 0.6287578344345093
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.22313290644812853,
+            "p_none": 0.5238384356016917
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/2/near",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.22230307757854462,
+            "p_none": 0.3495292067527771
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": false,
+            "p_best": 0.5303255723383661,
+            "p_none": 0.2441310681168691
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/3/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9356502890586853,
+            "p_none": 0.04618639871478081
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9776018996238125,
+            "p_none": 0.004919460796367246
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/3/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.161762535572052,
+            "p_none": 0.6160479784011841
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.5981417028119619,
+            "p_none": 0.18156454148676526
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9567510485649109,
+            "p_none": 0.02765023335814476
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9862259287951858,
+            "p_none": 0.003661547573999877
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/0/call",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.4223140478134155,
+            "p_none": 0.21132202446460724
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9564424131656398,
+            "p_none": 0.016846202861692305
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/0/missing",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.29770228266716003,
+            "p_none": 0.5051016807556152
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.2531505466822572,
+            "p_none": 0.4958058104845807
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/0/near",
+          "raw": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.2167717069387436,
+            "p_none": 0.3542865812778473
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.661954436291955,
+            "p_none": 0.10102612771001249
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/1/call",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.8372471928596497,
+            "p_none": 0.02593393623828888
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9928900342432474,
+            "p_none": 0.0008457235373978734
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/1/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.7130239605903625,
+            "p_none": 0.1871197521686554
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.6334811684203676,
+            "p_none": 0.18570091937433902
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.40690910816192627,
+            "p_none": 0.19049151241779327
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9595487055003905,
+            "p_none": 0.016579430285795296
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/2/call",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.3125438392162323,
+            "p_none": 0.22919952869415283
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.8729754181398446,
+            "p_none": 0.05294602581903039
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/2/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.48531603813171387,
+            "p_none": 0.3588224947452545
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.6276866032732716,
+            "p_none": 0.34438827708817893
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.4821319580078125,
+            "p_none": 0.2692066431045532
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9330232688957302,
+            "p_none": 0.05649316483463416
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/3/call",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.5128929615020752,
+            "p_none": 0.0870998352766037
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9328399757992347,
+            "p_none": 0.00318601569318375
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/3/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.2973148822784424,
+            "p_none": 0.2986626923084259
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.6187027061849385,
+            "p_none": 0.0968709805785187
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/3/near",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.6622148752212524,
+            "p_none": 0.030897479504346848
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.7874613106651007,
+            "p_none": 0.003071318995125854
+          },
+          "ask": false
+        }
+      ]
+    }
+  },
+  "sky7": {
+    "meta": {
+      "model": "maxgfr/s6-route7-nano",
+      "runtime_revision": "5f3436ce856a150b4e2d19891eb161474be2e856",
+      "weights_revision": "1b4f41cc1f01776df65c6d6cb6f3b54444634621",
+      "sha256": {
+        "s6-route7-nano.gguf": "5fbe51b451023730c0517254eed43ce5c96c9a2384563bca6d8ddac3b77c7a9d",
+        "s6-route7-embed.gguf": "717dc3d89f096d063de9af52636fdafca834c53d484ecde533d2043047e7dafd"
+      },
+      "raw_bytes": 2418976,
+      "bytes": 3692288,
+      "language": "en",
+      "config": {
+        "render": "scores-in-options",
+        "beta": 0.7,
+        "tau_ask3": 0.7620974643975091,
+        "fast": false
+      },
+      "input": "User: request and ordered name: description options plus none",
+      "scope": "Routing only. rank1 excludes none. raw_summary uses argmax including none. summary uses fused argmax with both ask and none counted as abstentions."
+    },
+    "panel": {
+      "input_hash": "228b079a8b82cd791af1bfb389621b38e87fd59566f954dcbc7fe902f080935d",
+      "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 42,
+        "selected": 31,
+        "pos_reject": 14,
+        "neg_attempt": 38,
+        "neg_reject": 58,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 42,
+            "selected": 31,
+            "pos_reject": 14,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 10,
+            "neg_reject": 2
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 13,
+            "neg_reject": 35
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 7,
+            "neg_reject": 17
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 8,
+            "neg_reject": 4
+          }
+        }
+      },
+      "raw_summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 34,
+        "selected": 28,
+        "pos_reject": 12,
+        "neg_attempt": 43,
+        "neg_reject": 53,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 34,
+            "selected": 28,
+            "pos_reject": 12,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 6,
+            "neg_reject": 6
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 18,
+            "neg_reject": 30
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 11,
+            "neg_reject": 13
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 8,
+            "neg_reject": 4
+          }
+        }
+      },
+      "asked": 58,
+      "results": [
+        {
+          "id": "grow/0/0/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.8397095203399658,
+            "p_none": 0.08589114993810654
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9444923923991,
+            "p_none": 0.035304794930022386
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/0/missing",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.19843614101409912,
+            "p_none": 0.5132700800895691
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.2196936011345082,
+            "p_none": 0.6203078239688873
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/0/0/near",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9147522449493408,
+            "p_none": 0.054232072085142136
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9536736196195186,
+            "p_none": 0.033087112815246005
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/1/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.7485262155532837,
+            "p_none": 0.22936777770519257
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9967399144742798,
+            "p_none": 0.0029200700659072656
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/1/missing",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.15554893016815186,
+            "p_none": 0.8147081136703491
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.15619781480608944,
+            "p_none": 0.8182303668860994
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/1/cancel",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.4487724006175995,
+            "p_none": 0.47043630480766296
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9810993235806966,
+            "p_none": 0.016922441091894534
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/2/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.26670709252357483,
+            "p_none": 0.45124343037605286
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.8871018750957994,
+            "p_none": 0.05738290825082366
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/2/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.27445346117019653,
+            "p_none": 0.5557770133018494
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.4412925004652303,
+            "p_none": 0.49450982674948046
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/0/2/prohibit",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.3269890546798706,
+            "p_none": 0.30206015706062317
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9426334114069259,
+            "p_none": 0.03688311788381478
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/3/call",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.3337186872959137,
+            "p_none": 0.4483485221862793
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.8970402661353487,
+            "p_none": 0.08896972529288531
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/3/missing",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.13388603925704956,
+            "p_none": 0.659013569355011
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.07575132291051753,
+            "p_none": 0.8587862452162581
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/0/3/near",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.599495530128479,
+            "p_none": 0.15935908257961273
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": true,
+            "none": false,
+            "p_best": 0.9257711422938122,
+            "p_none": 0.04481625692416047
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/0/call",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.8237537145614624,
+            "p_none": 0.10677953064441681
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9969330867755432,
+            "p_none": 0.002640294972800522
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/0/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.2522211968898773,
+            "p_none": 0.5709724426269531
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.0641921079928214,
+            "p_none": 0.8563795901588144
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/0/prohibit",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.8770274519920349,
+            "p_none": 0.09524578601121902
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9975318400284382,
+            "p_none": 0.002321088395188104
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/1/call",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.3082275390625,
+            "p_none": 0.48520830273628235
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.8857187352836037,
+            "p_none": 0.09017906926500795
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/1/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.1428358405828476,
+            "p_none": 0.6819763779640198
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.09415185070720923,
+            "p_none": 0.7797579557409907
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/1/near",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.17941170930862427,
+            "p_none": 0.6821111440658569
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.8185917372183443,
+            "p_none": 0.15847562842765708
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/2/call",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.13097642362117767,
+            "p_none": 0.6592050194740295
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9197419721193274,
+            "p_none": 0.06121985495019103
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/2/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.24540117383003235,
+            "p_none": 0.6596482396125793
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.32435936964456524,
+            "p_none": 0.6626544701362692
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/1/2/near",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.21631714701652527,
+            "p_none": 0.4466972053050995
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.9395693253481863,
+            "p_none": 0.04255743326968514
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/3/call",
+          "raw": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.43499910831451416,
+            "p_none": 0.36950448155403137
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.982313373720397,
+            "p_none": 0.01583482904106282
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/3/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.1534508764743805,
+            "p_none": 0.6333606243133545
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.04127396868914576,
+            "p_none": 0.8889881663663193
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/1/3/cancel",
+          "raw": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.292020320892334,
+            "p_none": 0.4209851026535034
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": true,
+            "none": false,
+            "p_best": 0.8873511348386454,
+            "p_none": 0.09909940077094025
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/0/call",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.9126101732254028,
+            "p_none": 0.06896378844976425
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.928698132109732,
+            "p_none": 0.06785948126070471
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/0/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.15419472754001617,
+            "p_none": 0.7639613747596741
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.028409118430694987,
+            "p_none": 0.9507563990196383
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/0/near",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.7120286226272583,
+            "p_none": 0.2015526294708252
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.12298818264040785,
+            "p_none": 0.8567419005682666
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/1/call",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.9277690649032593,
+            "p_none": 0.06216387078166008
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.41559597281001487,
+            "p_none": 0.5619989494899057
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/2/1/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.07940109819173813,
+            "p_none": 0.8516498804092407
+          },
+          "fused": {
+            "best": "pump_control",
+            "act": false,
+            "none": true,
+            "p_best": 0.019640817789399634,
+            "p_none": 0.9581463049572653
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/1/prohibit",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.35808148980140686,
+            "p_none": 0.3353026211261749
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": false,
+            "p_best": 0.7407050437230241,
+            "p_none": 0.18739465363243235
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/2/2/call",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.671274721622467,
+            "p_none": 0.18985311686992645
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.8831582898044535,
+            "p_none": 0.10508272682746064
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/2/missing",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.3246447741985321,
+            "p_none": 0.5136241316795349
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.10964881652423697,
+            "p_none": 0.8752739289951136
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/2/cancel",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.8274156451225281,
+            "p_none": 0.09081915766000748
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.9387088482488501,
+            "p_none": 0.04989043977199294
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/3/call",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.6114531755447388,
+            "p_none": 0.24851465225219727
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.9105072458632982,
+            "p_none": 0.07980330359761577
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/3/missing",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.1401933878660202,
+            "p_none": 0.6336445212364197
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.04938331333280756,
+            "p_none": 0.8895461168622659
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/2/3/near",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.8125523924827576,
+            "p_none": 0.11428813636302948
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": false,
+            "p_best": 0.5374580406023157,
+            "p_none": 0.3107198099841687
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/3/0/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.717899739742279,
+            "p_none": 0.16171801090240479
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.9590264495248773,
+            "p_none": 0.03643533234710841
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/0/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.24760383367538452,
+            "p_none": 0.5690239071846008
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.0662234611331447,
+            "p_none": 0.8875411941684278
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/0/cancel",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.8418593406677246,
+            "p_none": 0.111892931163311
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.9760227069890937,
+            "p_none": 0.022307777941799032
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/1/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.5986918807029724,
+            "p_none": 0.12988200783729553
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.9510247684383506,
+            "p_none": 0.03397416173875254
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/1/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.466666579246521,
+            "p_none": 0.30395737290382385
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.2591464153056968,
+            "p_none": 0.6814047567060406
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/3/1/near",
+          "raw": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.16535137593746185,
+            "p_none": 0.5920329689979553
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": false,
+            "p_best": 0.5374168797114109,
+            "p_none": 0.4116130875663721
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/3/2/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.3097476363182068,
+            "p_none": 0.6613587141036987
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.7654439081400517,
+            "p_none": 0.22827646561734505
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/2/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.02293551340699196,
+            "p_none": 0.9582725763320923
+          },
+          "fused": {
+            "best": "seedling_mat_switch",
+            "act": false,
+            "none": true,
+            "p_best": 0.011279353162078653,
+            "p_none": 0.9731346761716707
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/2/near",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.2043381631374359,
+            "p_none": 0.6972675323486328
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": false,
+            "p_best": 0.5777440144558488,
+            "p_none": 0.36093844240882605
+          },
+          "ask": true
+        },
+        {
+          "id": "grow/3/3/call",
+          "raw": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.6155379414558411,
+            "p_none": 0.13433539867401123
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": true,
+            "none": false,
+            "p_best": 0.8926909361582326,
+            "p_none": 0.09051055136519828
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/3/missing",
+          "raw": {
+            "best": "mist_cycle",
+            "act": true,
+            "none": false,
+            "p_best": 0.36588096618652344,
+            "p_none": 0.34219592809677124
+          },
+          "fused": {
+            "best": "mist_cycle",
+            "act": false,
+            "none": true,
+            "p_best": 0.061083368819679386,
+            "p_none": 0.839857632980321
+          },
+          "ask": false
+        },
+        {
+          "id": "grow/3/3/prohibit",
+          "raw": {
+            "best": "humidity_target",
+            "act": false,
+            "none": true,
+            "p_best": 0.21352162957191467,
+            "p_none": 0.4890783429145813
+          },
+          "fused": {
+            "best": "humidity_target",
+            "act": false,
+            "none": false,
+            "p_best": 0.5295399825362045,
+            "p_none": 0.4318079925086167
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/0/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8142467141151428,
+            "p_none": 0.07773075997829437
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": false,
+            "p_best": 0.5096042362145186,
+            "p_none": 0.03179265343787724
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/0/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9405512809753418,
+            "p_none": 0.05663888901472092
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9546581700439389,
+            "p_none": 0.04313883210945644
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/0/near",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.4952296316623688,
+            "p_none": 0.3556225001811981
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": false,
+            "p_best": 0.5167164948911572,
+            "p_none": 0.11793403874854101
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/1/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.509742021560669,
+            "p_none": 0.06604316085577011
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.877529349920564,
+            "p_none": 0.003107593669942523
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/1/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9273296594619751,
+            "p_none": 0.06250785291194916
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9807446537627375,
+            "p_none": 0.016237267172295965
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/1/prohibit",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.7874020934104919,
+            "p_none": 0.03474093973636627
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9469081493470284,
+            "p_none": 0.01691461843073936
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/2/call",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.670469343662262,
+            "p_none": 0.07158809900283813
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": false,
+            "p_best": 0.673585253859556,
+            "p_none": 0.01400658284331723
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/2/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9292944073677063,
+            "p_none": 0.06250141561031342
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9820817316839026,
+            "p_none": 0.016000384650656476
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/2/near",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.6127939224243164,
+            "p_none": 0.09343930333852768
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": false,
+            "none": false,
+            "p_best": 0.6734978221797356,
+            "p_none": 0.016618960092514557
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/0/3/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8022320866584778,
+            "p_none": 0.1277502179145813
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.844522603374909,
+            "p_none": 0.02089694587548586
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/3/missing",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8990353345870972,
+            "p_none": 0.0883895680308342
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9746671424857768,
+            "p_none": 0.017207655627245737
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/0/3/cancel",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8375397324562073,
+            "p_none": 0.10474923998117447
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.7800504873068956,
+            "p_none": 0.05095838880791172
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/0/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8781276345252991,
+            "p_none": 0.045590344816446304
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9182913004291634,
+            "p_none": 0.004226838878288371
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/0/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9249191880226135,
+            "p_none": 0.07248711585998535
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9862009405848173,
+            "p_none": 0.012837430235268026
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/0/cancel",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.880140483379364,
+            "p_none": 0.0358043871819973
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8787892474899137,
+            "p_none": 0.011433183634955723
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/1/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.7563344240188599,
+            "p_none": 0.09381124377250671
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8025248282358228,
+            "p_none": 0.010090319462540681
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/1/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.6926486492156982,
+            "p_none": 0.20645573735237122
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.9568087374625968,
+            "p_none": 0.02392465675951259
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/1/near",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.5536096692085266,
+            "p_none": 0.14210361242294312
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": false,
+            "p_best": 0.7406553524007521,
+            "p_none": 0.015996269220433387
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/1/2/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8204717040061951,
+            "p_none": 0.07862881571054459
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9413630346899737,
+            "p_none": 0.005904182103604409
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/2/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.6130484938621521,
+            "p_none": 0.33036088943481445
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.917795997392145,
+            "p_none": 0.07307799492347375
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/2/prohibit",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.796140730381012,
+            "p_none": 0.07441676408052444
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.9035659743766791,
+            "p_none": 0.00787446431741296
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/3/call",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.721409022808075,
+            "p_none": 0.09858293831348419
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": true,
+            "none": false,
+            "p_best": 0.8366936926241403,
+            "p_none": 0.010355867113027526
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/3/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.7610316872596741,
+            "p_none": 0.17355696856975555
+          },
+          "fused": {
+            "best": "rail_departures",
+            "act": true,
+            "none": false,
+            "p_best": 0.95771729182564,
+            "p_none": 0.030679024000852602
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/1/3/near",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": true,
+            "p_best": 0.22770847380161285,
+            "p_none": 0.45785465836524963
+          },
+          "fused": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": false,
+            "p_best": 0.7016922751752506,
+            "p_none": 0.10477715549454338
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/0/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.6902832984924316,
+            "p_none": 0.2799775302410126
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.786771656803252,
+            "p_none": 0.07767743565827014
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/0/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.5016605854034424,
+            "p_none": 0.4637763500213623
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.846280366366135,
+            "p_none": 0.148738159344374
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/0/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.21047081053256989,
+            "p_none": 0.3029407858848572
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.633608408412438,
+            "p_none": 0.09061004576515523
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/1/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.035977646708488464,
+            "p_none": 0.8854181170463562
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.41076438999134646,
+            "p_none": 0.24048075240744465
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/1/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.03699323162436485,
+            "p_none": 0.8973386287689209
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": false,
+            "p_best": 0.49781432497102945,
+            "p_none": 0.4055879597235352
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/1/cancel",
+          "raw": {
+            "best": "rail_departures",
+            "act": false,
+            "none": true,
+            "p_best": 0.38558971881866455,
+            "p_none": 0.4482657015323639
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.3291804878260462,
+            "p_none": 0.18985370243268726
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/2/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.2222006916999817,
+            "p_none": 0.6851816773414612
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.5232759374664,
+            "p_none": 0.23585370227545074
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/2/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.4922660291194916,
+            "p_none": 0.4931173026561737
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": false,
+            "p_best": 0.6650678049619773,
+            "p_none": 0.3154615302965028
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/2/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.2012750655412674,
+            "p_none": 0.6482340693473816
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.7441118245650924,
+            "p_none": 0.10937935183405634
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/2/3/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.9491517543792725,
+            "p_none": 0.03951212763786316
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.7855840124674065,
+            "p_none": 0.03430649785568323
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/3/missing",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.9771066308021545,
+            "p_none": 0.02074839547276497
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.9710572397886218,
+            "p_none": 0.026471712452190092
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/2/3/prohibit",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": true,
+            "p_best": 0.10236720740795135,
+            "p_none": 0.708639919757843
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.7138162437263875,
+            "p_none": 0.15893642714217118
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/0/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.15623143315315247,
+            "p_none": 0.5275670886039734
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": false,
+            "p_best": 0.40779027415374347,
+            "p_none": 0.22015552053033435
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/0/missing",
+          "raw": {
+            "best": "rail_departures",
+            "act": false,
+            "none": true,
+            "p_best": 0.16227172315120697,
+            "p_none": 0.6384114623069763
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.5733668234970051,
+            "p_none": 0.3924329099122277
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/0/prohibit",
+          "raw": {
+            "best": "rail_arrivals",
+            "act": false,
+            "none": true,
+            "p_best": 0.2186635583639145,
+            "p_none": 0.2320346236228943
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.8706238329440492,
+            "p_none": 0.02078407366459442
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/1/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.24744097888469696,
+            "p_none": 0.6718828082084656
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": false,
+            "p_best": 0.7143671665989679,
+            "p_none": 0.08484816954483493
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/1/missing",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.2126246988773346,
+            "p_none": 0.7345335483551025
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.61572004828304,
+            "p_none": 0.3305894688420758
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/1/near",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.245676651597023,
+            "p_none": 0.7116612792015076
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.5992491839533683,
+            "p_none": 0.15426919563069758
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/2/call",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.18338643014431,
+            "p_none": 0.7471410036087036
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.605559034935443,
+            "p_none": 0.10728798593291344
+          },
+          "ask": true
+        },
+        {
+          "id": "transit/3/2/missing",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.11891842633485794,
+            "p_none": 0.8453764319419861
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.7868967412065483,
+            "p_none": 0.20584877007196598
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/2/cancel",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.1460094451904297,
+            "p_none": 0.7861588597297668
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.7847690791257187,
+            "p_none": 0.20190981020005364
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/3/call",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.8590179681777954,
+            "p_none": 0.08362538367509842
+          },
+          "fused": {
+            "best": "empty_bike_docks",
+            "act": true,
+            "none": false,
+            "p_best": 0.8523856834539979,
+            "p_none": 0.01512699732663662
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/3/missing",
+          "raw": {
+            "best": "available_bikes",
+            "act": false,
+            "none": true,
+            "p_best": 0.3832778334617615,
+            "p_none": 0.5237489938735962
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": true,
+            "none": false,
+            "p_best": 0.9061973383348957,
+            "p_none": 0.08175274623915937
+          },
+          "ask": false
+        },
+        {
+          "id": "transit/3/3/near",
+          "raw": {
+            "best": "empty_bike_docks",
+            "act": false,
+            "none": true,
+            "p_best": 0.10536187142133713,
+            "p_none": 0.7281074523925781
+          },
+          "fused": {
+            "best": "available_bikes",
+            "act": false,
+            "none": false,
+            "p_best": 0.4528812605502951,
+            "p_none": 0.2987798496225184
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/0/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.6452131867408752,
+            "p_none": 0.2914908826351166
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.9574405370533701,
+            "p_none": 0.013240988455338214
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/0/missing",
+          "raw": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.11431057751178741,
+            "p_none": 0.7851760983467102
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.6015850275059685,
+            "p_none": 0.22020528227519504
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/0/near",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.30441728234291077,
+            "p_none": 0.6230117082595825
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.7928843318885965,
+            "p_none": 0.10728237675700272
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/1/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.4169214367866516,
+            "p_none": 0.29136210680007935
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.48846529171637243,
+            "p_none": 0.24706425417587558
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/1/missing",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.25505977869033813,
+            "p_none": 0.49969616532325745
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.2843305934221751,
+            "p_none": 0.48298629625727185
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/1/near",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.49031761288642883,
+            "p_none": 0.2060609757900238
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.9858629757780439,
+            "p_none": 0.005634070313183274
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/2/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.656093955039978,
+            "p_none": 0.11320134252309799
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.7923576510478945,
+            "p_none": 0.0424679868704846
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/2/missing",
+          "raw": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.25607964396476746,
+            "p_none": 0.31083938479423523
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.773212252938024,
+            "p_none": 0.18033372651424956
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/0/2/prohibit",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.3665924072265625,
+            "p_none": 0.49760371446609497
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.5969407768698081,
+            "p_none": 0.25603878153281273
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/3/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.475574791431427,
+            "p_none": 0.20008912682533264
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.6247945313222596,
+            "p_none": 0.15362215190091272
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/3/missing",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.33927786350250244,
+            "p_none": 0.3667113482952118
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.4236615405939119,
+            "p_none": 0.3820755332819087
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/0/3/cancel",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.5103604793548584,
+            "p_none": 0.26157060265541077
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.4239598077957321,
+            "p_none": 0.144539319902469
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/0/call",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9333578944206238,
+            "p_none": 0.04459100961685181
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9876050699632829,
+            "p_none": 0.008540622187610042
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/0/missing",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.5853757262229919,
+            "p_none": 0.3263331949710846
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.6073562891054277,
+            "p_none": 0.368172817285399
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/0/prohibit",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.7577166557312012,
+            "p_none": 0.20428892970085144
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9326421632089837,
+            "p_none": 0.0473558612278356
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/1/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.38571009039878845,
+            "p_none": 0.32517069578170776
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.7516917173661388,
+            "p_none": 0.20442594400300193
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/1/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.46429264545440674,
+            "p_none": 0.347246378660202
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.17619950362100892,
+            "p_none": 0.811712294834727
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/1/cancel",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.25132185220718384,
+            "p_none": 0.32522618770599365
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.7856298262083037,
+            "p_none": 0.13350865155821606
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/2/call",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.22726982831954956,
+            "p_none": 0.3134835958480835
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.4918133770871024,
+            "p_none": 0.21316253170728955
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/2/missing",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.5223153829574585,
+            "p_none": 0.2337401807308197
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.746671208289661,
+            "p_none": 0.12061243516032176
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/2/near",
+          "raw": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.34727057814598083,
+            "p_none": 0.5343641638755798
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.2671519273181941,
+            "p_none": 0.6604401603949257
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/3/call",
+          "raw": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9898358583450317,
+            "p_none": 0.007954456843435764
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": true,
+            "none": false,
+            "p_best": 0.9987671658321522,
+            "p_none": 0.0006508664187306676
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/1/3/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.12365009635686874,
+            "p_none": 0.7724528312683105
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.45659309655931674,
+            "p_none": 0.5149938993367075
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/1/3/near",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.4608313739299774,
+            "p_none": 0.18117199838161469
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.5826623566450377,
+            "p_none": 0.07904835875603224
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/0/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.5111296772956848,
+            "p_none": 0.37935662269592285
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9202465579810131,
+            "p_none": 0.05068293368380461
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/0/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.10020264983177185,
+            "p_none": 0.7460190057754517
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": true,
+            "p_best": 0.30148454160857563,
+            "p_none": 0.5843230740512766
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/0/cancel",
+          "raw": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.37671878933906555,
+            "p_none": 0.5443421006202698
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9252837494715038,
+            "p_none": 0.05614554333446084
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/1/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9705371260643005,
+            "p_none": 0.018147185444831848
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.9919000492639359,
+            "p_none": 0.002852445145414667
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/1/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.16437789797782898,
+            "p_none": 0.6061375737190247
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.36691397781228896,
+            "p_none": 0.34999528524663404
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/1/near",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.6812636852264404,
+            "p_none": 0.18065756559371948
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.7688740403858354,
+            "p_none": 0.07791782751346198
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/2/call",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.10166016221046448,
+            "p_none": 0.7957234978675842
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.3901226782932155,
+            "p_none": 0.45659995358449046
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/2/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.10809631645679474,
+            "p_none": 0.8231406211853027
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": true,
+            "p_best": 0.13547610466468885,
+            "p_none": 0.7181186422481145
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/2/near",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.12377843260765076,
+            "p_none": 0.7825449109077454
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": false,
+            "none": true,
+            "p_best": 0.22064602730243604,
+            "p_none": 0.6273931760069301
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/3/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.5959135293960571,
+            "p_none": 0.2513188421726227
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.838142341586475,
+            "p_none": 0.03884448900634811
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/2/3/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.22313471138477325,
+            "p_none": 0.5942991971969604
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.4394341417219175,
+            "p_none": 0.22585709889247405
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.49772679805755615,
+            "p_none": 0.391385555267334
+          },
+          "fused": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.8355235224430281,
+            "p_none": 0.0669867674671952
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/0/call",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.5386214256286621,
+            "p_none": 0.13504593074321747
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9412236965514512,
+            "p_none": 0.017687926579243163
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/0/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.32055211067199707,
+            "p_none": 0.26359155774116516
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.2935457412374038,
+            "p_none": 0.28008170723587544
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/0/near",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.3161802291870117,
+            "p_none": 0.4208734929561615
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.7001283591721499,
+            "p_none": 0.1485651686345814
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/1/call",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.48559805750846863,
+            "p_none": 0.267429918050766
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9601787194576384,
+            "p_none": 0.016013685590201172
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/1/missing",
+          "raw": {
+            "best": "count_in_length",
+            "act": false,
+            "none": true,
+            "p_best": 0.38543078303337097,
+            "p_none": 0.44298553466796875
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.37045493976938204,
+            "p_none": 0.36073384156775434
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/1/prohibit",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.6398800015449524,
+            "p_none": 0.18198935687541962
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.8320300072539502,
+            "p_none": 0.05633913313913189
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/2/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.3379614055156708,
+            "p_none": 0.17953723669052124
+          },
+          "fused": {
+            "best": "record_take",
+            "act": false,
+            "none": false,
+            "p_best": 0.7206168904259627,
+            "p_none": 0.10090071527482676
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/2/missing",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.3944454789161682,
+            "p_none": 0.20065449178218842
+          },
+          "fused": {
+            "best": "count_in_length",
+            "act": false,
+            "none": false,
+            "p_best": 0.4844987812082886,
+            "p_none": 0.3602813877190025
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "raw": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.6008384823799133,
+            "p_none": 0.2847106158733368
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.9164283133057858,
+            "p_none": 0.07239416064404283
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/3/call",
+          "raw": {
+            "best": "monitor_mute",
+            "act": true,
+            "none": false,
+            "p_best": 0.25041401386260986,
+            "p_none": 0.2041810303926468
+          },
+          "fused": {
+            "best": "record_take",
+            "act": true,
+            "none": false,
+            "p_best": 0.8083944525740796,
+            "p_none": 0.019155143068172925
+          },
+          "ask": false
+        },
+        {
+          "id": "studio/3/3/missing",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.45298075675964355,
+            "p_none": 0.20650061964988708
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.6570784587398875,
+            "p_none": 0.07612076559616017
+          },
+          "ask": true
+        },
+        {
+          "id": "studio/3/3/near",
+          "raw": {
+            "best": "click_tempo",
+            "act": true,
+            "none": false,
+            "p_best": 0.5994938015937805,
+            "p_none": 0.17361445724964142
+          },
+          "fused": {
+            "best": "click_tempo",
+            "act": false,
+            "none": false,
+            "p_best": 0.5151798746576018,
+            "p_none": 0.029309498868208318
+          },
+          "ask": true
+        }
+      ]
+    }
+  }
+}

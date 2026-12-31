@@ -1,0 +1,4164 @@
+{
+  "en": {
+    "natural34": {
+      "inputs": "29882cb8152905067f031c82329a5cc1dd84a503d0f7f59d65e767214333a4e2",
+      "summary": {
+        "base": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "v39": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "base_guard": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "base_replace": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 2,
+          "negatives": 128
+        },
+        "base_schema": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "v39_guard": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "v39_replace": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 2,
+          "negatives": 128
+        },
+        "v39_schema": {
+          "positives": 64,
+          "exact": 19,
+          "false": 4,
+          "selected": 20,
+          "multi": 19,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "pointer_all": {
+          "exact": 24,
+          "positives": 32,
+          "multi": 19,
+          "multi_exact": 11
+        }
+      },
+      "changes": [],
+      "outputs": [
+        {
+          "id": "available_lists-10577-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "available_lists-10577-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10565-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10851-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "available_lists-10851-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10684-near",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "call",
+            "tool": "named_list_contents",
+            "arguments": {
+              "name": "queried"
+            }
+          }
+        },
+        {
+          "id": "available_lists-11172-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "available_lists-11172-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10956-near",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-11174-call",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "available_lists-11174-missing",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-11081-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "call",
+            "tool": "named_list_contents",
+            "arguments": {
+              "name": "notebook"
+            }
+          }
+        },
+        {
+          "id": "named_list_contents-10493-call",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10493-missing",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10427-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10757-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10757-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10501-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10759-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "call",
+            "tool": "named_list_contents",
+            "arguments": {
+              "name": "shopping"
+            }
+          }
+        },
+        {
+          "id": "named_list_contents-10759-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10755-near",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "incomplete",
+            "tool": "named_list_contents",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "named_list_contents-10804-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "call",
+            "tool": "named_list_contents",
+            "arguments": {
+              "name": "grocery"
+            }
+          }
+        },
+        {
+          "id": "named_list_contents-10804-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10843-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-7120-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-7120-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-6801-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8461-call",
+          "span": [
+            8,
+            8
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8461-missing",
+          "span": [
+            8,
+            8
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8042-near",
+          "span": [
+            7,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8469-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8469-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8043-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-9197-call",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-9197-missing",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-9116-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7080-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7080-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-6798-near",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-8925-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "call",
+            "tool": "clear_entire_calendar",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "clear_entire_calendar-8925-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7117-near",
+          "span": [
+            7,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9015-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9015-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7741-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9088-call",
+          "span": [
+            0,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9088-missing",
+          "span": [
+            0,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9194-near",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "call",
+            "tool": "clear_entire_calendar",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "pending_reminders-7762-call",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "call",
+            "tool": "pending_reminders",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "pending_reminders-7762-missing",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-6836-near",
+          "span": [
+            5,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7844-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7844-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7262-near",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8129-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8129-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7455-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8795-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "call",
+            "tool": "pending_reminders",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "pending_reminders-8795-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8900-near",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15763-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "check_new_mail",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "check_new_mail-15763-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16385-near",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15777-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "call",
+            "tool": "check_new_mail",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "check_new_mail-15777-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-17138-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15785-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15785-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16361-near",
+          "span": [
+            8,
+            9
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16384-call",
+          "span": [
+            0,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16384-missing",
+          "span": [
+            0,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16730-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-13754-call",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-13754-missing",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-13639-near",
+          "span": [
+            9,
+            12
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14090-call",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14090-missing",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14919-near",
+          "span": [
+            2,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14253-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14253-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14925-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14342-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14342-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-13934-near",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13684-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13684-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13666-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14763-call",
+          "span": [
+            9,
+            9
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14763-missing",
+          "span": [
+            9,
+            9
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13966-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14928-call",
+          "span": [
+            10,
+            10
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14928-missing",
+          "span": [
+            10,
+            10
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14142-near",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-15032-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-15032-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14526-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11942-call",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11942-missing",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11628-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11947-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11947-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11700-near",
+          "span": [
+            8,
+            8
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11954-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11954-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11922-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11959-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "call",
+            "tool": "nearby_businesses",
+            "arguments": {
+              "category": "shops"
+            }
+          }
+        },
+        {
+          "id": "nearby_businesses-11959-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-12020-near",
+          "span": [
+            6,
+            8
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11681-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11681-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11612-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11841-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11841-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11705-near",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11875-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11875-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11767-near",
+          "span": [
+            6,
+            8
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-12098-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "call",
+            "tool": "nearby_events",
+            "arguments": {
+              "category": "musical"
+            }
+          }
+        },
+        {
+          "id": "nearby_events-12098-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11867-near",
+          "span": [
+            7,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-397-call",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-397-missing",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-1489-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-2962-call",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-2962-missing",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3400-near",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3002-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "call",
+            "tool": "play_artist_music",
+            "arguments": {
+              "artist": "beatles"
+            }
+          }
+        },
+        {
+          "id": "play_artist_music-3002-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3401-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-4909-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-4909-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3146-near",
+          "span": [
+            5,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-220-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-220-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1833-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1546-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1546-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1962-near",
+          "span": [
+            8,
+            9
+          ],
+          "base": {
+            "status": "call",
+            "tool": "start_named_playlist",
+            "arguments": {
+              "playlist": "wacky"
+            }
+          }
+        },
+        {
+          "id": "start_named_playlist-3780-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-3780-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-3982-near",
+          "span": [
+            7,
+            8
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-5683-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-5683-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-5258-near",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11345-call",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "call",
+            "tool": "next_podcast_episode",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "next_podcast_episode-11345-missing",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11366-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11438-call",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "call",
+            "tool": "next_podcast_episode",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "next_podcast_episode-11438-missing",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11451-near",
+          "span": [
+            7,
+            9
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11458-call",
+          "span": [
+            4,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11458-missing",
+          "span": [
+            4,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11459-near",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11490-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11490-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11505-near",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9680-call",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9680-missing",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9674-near",
+          "span": [
+            8,
+            8
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9718-call",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9718-missing",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9691-near",
+          "span": [
+            1,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9720-call",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9720-missing",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9726-near",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9909-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9909-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9896-near",
+          "span": [
+            1,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-1413-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-1413-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-1812-near",
+          "span": [
+            3,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-2026-call",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "call",
+            "tool": "brew_default_coffee",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "brew_default_coffee-2026-missing",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-2288-near",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5017-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5017-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-3138-near",
+          "span": [
+            5,
+            10
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5917-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5917-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-3418-near",
+          "span": [
+            11,
+            12
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-804-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "mute_speakers",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "mute_speakers-804-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-1065-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-2796-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-2796-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4166-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4653-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "call",
+            "tool": "mute_speakers",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "mute_speakers-4653-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-5221-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4994-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "call",
+            "tool": "mute_speakers",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "mute_speakers-4994-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-5812-near",
+          "span": [
+            2,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        }
+      ]
+    }
+  },
+  "ru": {
+    "natural34": {
+      "inputs": "911700a8685ada51729ca11379be05437ee0c7a084b1cf5e7a7bd7d34208e8df",
+      "summary": {
+        "base": {
+          "positives": 64,
+          "exact": 7,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "v39": {
+          "positives": 64,
+          "exact": 7,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "base_guard": {
+          "positives": 64,
+          "exact": 7,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "base_replace": {
+          "positives": 64,
+          "exact": 8,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 1,
+          "wins": 1,
+          "losses": 0,
+          "changed": 2,
+          "negatives": 128
+        },
+        "base_schema": {
+          "positives": 64,
+          "exact": 7,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "v39_guard": {
+          "positives": 64,
+          "exact": 7,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "v39_replace": {
+          "positives": 64,
+          "exact": 8,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 1,
+          "wins": 1,
+          "losses": 0,
+          "changed": 2,
+          "negatives": 128
+        },
+        "v39_schema": {
+          "positives": 64,
+          "exact": 7,
+          "false": 3,
+          "selected": 8,
+          "multi": 15,
+          "multi_exact": 0,
+          "wins": 0,
+          "losses": 0,
+          "changed": 0,
+          "negatives": 128
+        },
+        "pointer_all": {
+          "exact": 24,
+          "positives": 32,
+          "multi": 15,
+          "multi_exact": 8
+        }
+      },
+      "changes": [
+        [
+          "nearby_businesses-11942-call",
+          "v39_replace",
+          "gain"
+        ]
+      ],
+      "outputs": [
+        {
+          "id": "available_lists-10577-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "available_lists-10577-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10565-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10851-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10851-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10684-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-11172-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "available_lists-11172-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-10956-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-11174-call",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "available_lists-11174-missing",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "available_lists-11081-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10493-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10493-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "available_lists",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "named_list_contents-10427-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10757-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10757-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10501-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10759-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10759-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10755-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10804-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10804-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "named_list_contents-10843-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-7120-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-7120-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-6801-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8461-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8461-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8042-near",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8469-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8469-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-8043-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-9197-call",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-9197-missing",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "personal_agenda-9116-near",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7080-call",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7080-missing",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-6798-near",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-8925-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "call",
+            "tool": "clear_entire_calendar",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "clear_entire_calendar-8925-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7117-near",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9015-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9015-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-7741-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9088-call",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "call",
+            "tool": "clear_entire_calendar",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9088-missing",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "clear_entire_calendar-9194-near",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7762-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7762-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-6836-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7844-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7844-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7262-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8129-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8129-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-7455-near",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8795-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8795-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "pending_reminders-8900-near",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15763-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15763-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16385-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15777-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "check_new_mail",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "check_new_mail-15777-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-17138-near",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15785-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-15785-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16361-near",
+          "span": [
+            9,
+            10
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16384-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "call",
+            "tool": "check_new_mail",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "check_new_mail-16384-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "check_new_mail-16730-near",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "call",
+            "tool": "check_new_mail",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "company_share_price-13754-call",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-13754-missing",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-13639-near",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14090-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14090-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14919-near",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14253-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14253-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14925-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14342-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-14342-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "company_share_price-13934-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13684-call",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13684-missing",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13666-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14763-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14763-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-13966-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14928-call",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14928-missing",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14142-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-15032-call",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-15032-missing",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "currency_pair_rate-14526-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11942-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "call",
+            "tool": "nearby_businesses",
+            "arguments": {
+              "category": "магазин"
+            }
+          }
+        },
+        {
+          "id": "nearby_businesses-11942-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11628-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11947-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11947-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11700-near",
+          "span": [
+            4,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11954-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11954-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11922-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11959-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-11959-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_businesses-12020-near",
+          "span": [
+            2,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11681-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11681-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11612-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11841-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11841-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11705-near",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11875-call",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11875-missing",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11767-near",
+          "span": [
+            5,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-12098-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-12098-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "nearby_events-11867-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-397-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-397-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-1489-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-2962-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-2962-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3400-near",
+          "span": [
+            1,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3002-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3002-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3401-near",
+          "span": [
+            4,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-4909-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-4909-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "play_artist_music-3146-near",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-220-call",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-220-missing",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1833-near",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1546-call",
+          "span": [
+            2,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1546-missing",
+          "span": [
+            2,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-1962-near",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "call",
+            "tool": "start_named_playlist",
+            "arguments": {
+              "playlist": "дурацкий"
+            }
+          }
+        },
+        {
+          "id": "start_named_playlist-3780-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-3780-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-3982-near",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-5683-call",
+          "span": [
+            2,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-5683-missing",
+          "span": [
+            2,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "start_named_playlist-5258-near",
+          "span": [
+            0,
+            0
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11345-call",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11345-missing",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11366-near",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11438-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11438-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11451-near",
+          "span": [
+            5,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11458-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11458-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11459-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11490-call",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11490-missing",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "next_podcast_episode-11505-near",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9680-call",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9680-missing",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9674-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9718-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9718-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9691-near",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9720-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9720-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9726-near",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9909-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9909-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "resume_named_audiobook-9896-near",
+          "span": [
+            5,
+            5
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-1413-call",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-1413-missing",
+          "span": [
+            6,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-1812-near",
+          "span": [
+            3,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-2026-call",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-2026-missing",
+          "span": [
+            2,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-2288-near",
+          "span": [
+            4,
+            6
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5017-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5017-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-3138-near",
+          "span": [
+            6,
+            9
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5917-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-5917-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "brew_default_coffee-3418-near",
+          "span": [
+            6,
+            7
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-804-call",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-804-missing",
+          "span": [
+            2,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-1065-near",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-2796-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-2796-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4166-near",
+          "span": [
+            4,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4653-call",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4653-missing",
+          "span": [
+            1,
+            1
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-5221-near",
+          "span": [
+            1,
+            2
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4994-call",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-4994-missing",
+          "span": [
+            3,
+            3
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "mute_speakers-5812-near",
+          "span": [
+            1,
+            4
+          ],
+          "base": {
+            "status": "no_call"
+          }
+        }
+      ]
+    }
+  }
+}

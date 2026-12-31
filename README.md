@@ -33,6 +33,12 @@ GitHub Actions tests the packaged demo in Chromium. Cloudflare Pages builds the 
 
 The [live inference adapter](results/live/README.md) handles short room and place names, alternative word order and timer abbreviations such as `10 secs` or `2 mins and 5 secs`. Try `turn off light in living room` and inspect the second check in Trace. Run `python3.12 -m browser.preview39` to reproduce the [earlier experiment](results/exp38/README.md).
 
+## Research on new tools
+
+On the [latest bilingual catalogs](results/exp46/README.md), the demo ranked the correct tool first for 45/48 supported English requests. Only 16 passed selection and 5 had all arguments correct. An [experimental threshold](results/exp47/README.md) raised this to 23 selections and 8 exact calls, with 2 false calls in 96 negatives. TACT got 34 exact calls and 83 false calls. These small synthetic panels test specific types of transfer.
+
+The experiments cover [learned span boundaries](results/exp41/README.md), [TACT](results/exp42/README.md), [KMINI and S6 routers](results/exp43/README.md), [argument evidence before abstention](results/exp44/README.md) and [conflicting instructions and quantities](results/exp45/README.md). The published demo retains its original thresholds.
+
 ## Use the model in Python
 
 For Apple Silicon, Python 3.12 and MLX, run these commands from the checkout. The [standalone ZIP](results/exp32/compact32.zip) also works without the training code. See the [model card](hub/README.md) for a complete custom schema example.

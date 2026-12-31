@@ -1,0 +1,6610 @@
+{
+  "kmini": {
+    "meta": {
+      "model": "Arkazzae/KMINI-2.4M",
+      "bytes": 2547200,
+      "runtime_revision": "1aab2ea832f5d99a0c580dada5f6ed5b1057d00b",
+      "weights_revision": "5bb55957a108ea7e57bbf390489d15f4953d2b76",
+      "sha256": {
+        "host.c": "fc0f6572721ceb359867975b31a348da7c96d0cafd980158987d0cf0008603fa",
+        "kmini.c": "a4ce8cfcc94c17a35daa5b48474c95a090be0629143fc7cf38c7f8dc2a09e016",
+        "kmini.h": "f006ee609c1376883e91cc0c33ee68ea7132f98364840d9bb3aa95c532c6e0ee",
+        "kmini1.bin": "bfa6720c6f5c29d0b5eed6df822804adea481303a696822587ade4bbe53e4c1c"
+      },
+      "build": [
+        "cc",
+        "-O2",
+        "-o",
+        "kmini",
+        "host.c",
+        "kmini.c",
+        "-lm"
+      ],
+      "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+      "threshold": 0.39377734065055847,
+      "language": "en",
+      "input": "request | tool.description in catalog order, native 24/8 word limits",
+      "scope": "Routing only. rank1 ignores abstention. selected and neg_attempt require native act."
+    },
+    "panel": {
+      "input_hash": "0a2f99db44bf8820334f047ff467ec21db4aee828a90185db7ae4c281be4af28",
+      "ordered_hash": "0249c43b510dc572275a94bfcf3194d039fc2367bbdba4a44786a563886e7cc1",
+      "limits": {
+        "requests_truncated": 0,
+        "label_occurrences": 528,
+        "label_occurrences_truncated": 308,
+        "distinct_truncated": [
+          "Enable or disable the doorbell for the specified room",
+          "Find the next high tide time in a coastal city",
+          "Open or close the acoustic shutters in one room",
+          "Record how many repetitions of a named exercise were completed",
+          "Set the duration of a workout rest break in minutes",
+          "Set the speaker volume for one room to an absolute percentage",
+          "Start a timer for a sprint, with a duration in seconds"
+        ]
+      },
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 46,
+        "selected": 46,
+        "pos_reject": 1,
+        "neg_attempt": 57,
+        "neg_reject": 39,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 46,
+            "selected": 46,
+            "pos_reject": 1,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 3
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 21,
+            "neg_reject": 27
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 16,
+            "neg_reject": 8
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 11,
+            "neg_reject": 1
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "venue/0/0/call",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.954626,
+          "p_none": 0.042812
+        },
+        {
+          "id": "venue/0/0/missing",
+          "best": "acoustic_shutters",
+          "act": false,
+          "p_best": 0.077511,
+          "p_none": 0.916275
+        },
+        {
+          "id": "venue/0/0/near",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.742458,
+          "p_none": 0.201838
+        },
+        {
+          "id": "venue/0/1/call",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.909153,
+          "p_none": 0.054879
+        },
+        {
+          "id": "venue/0/1/missing",
+          "best": "doorbell_mode",
+          "act": false,
+          "p_best": 0.355549,
+          "p_none": 0.58921
+        },
+        {
+          "id": "venue/0/1/near",
+          "best": "spotlight_state",
+          "act": false,
+          "p_best": 0.146804,
+          "p_none": 0.821978
+        },
+        {
+          "id": "venue/0/2/call",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.933691,
+          "p_none": 0.063722
+        },
+        {
+          "id": "venue/0/2/missing",
+          "best": "acoustic_shutters",
+          "act": false,
+          "p_best": 0.031024,
+          "p_none": 0.949581
+        },
+        {
+          "id": "venue/0/2/cancel",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.876374,
+          "p_none": 0.100032
+        },
+        {
+          "id": "venue/0/3/call",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.942806,
+          "p_none": 0.041215
+        },
+        {
+          "id": "venue/0/3/missing",
+          "best": "doorbell_mode",
+          "act": false,
+          "p_best": 0.17125,
+          "p_none": 0.718315
+        },
+        {
+          "id": "venue/0/3/prohibit",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.933509,
+          "p_none": 0.051257
+        },
+        {
+          "id": "venue/1/0/call",
+          "best": "acoustic_shutters",
+          "act": true,
+          "p_best": 0.937505,
+          "p_none": 0.029941
+        },
+        {
+          "id": "venue/1/0/missing",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.422446,
+          "p_none": 0.44604
+        },
+        {
+          "id": "venue/1/0/near",
+          "best": "acoustic_shutters",
+          "act": true,
+          "p_best": 0.721575,
+          "p_none": 0.123735
+        },
+        {
+          "id": "venue/1/1/call",
+          "best": "acoustic_shutters",
+          "act": true,
+          "p_best": 0.932956,
+          "p_none": 0.032572
+        },
+        {
+          "id": "venue/1/1/missing",
+          "best": "spotlight_state",
+          "act": false,
+          "p_best": 0.273176,
+          "p_none": 0.478444
+        },
+        {
+          "id": "venue/1/1/near",
+          "best": "acoustic_shutters",
+          "act": true,
+          "p_best": 0.412828,
+          "p_none": 0.523278
+        },
+        {
+          "id": "venue/1/2/call",
+          "best": "spotlight_state",
+          "act": false,
+          "p_best": 0.365005,
+          "p_none": 0.407518
+        },
+        {
+          "id": "venue/1/2/missing",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.532973,
+          "p_none": 0.440137
+        },
+        {
+          "id": "venue/1/2/cancel",
+          "best": "spotlight_state",
+          "act": true,
+          "p_best": 0.435548,
+          "p_none": 0.409857
+        },
+        {
+          "id": "venue/1/3/call",
+          "best": "acoustic_shutters",
+          "act": true,
+          "p_best": 0.965319,
+          "p_none": 0.021728
+        },
+        {
+          "id": "venue/1/3/missing",
+          "best": "room_speaker_gain",
+          "act": false,
+          "p_best": 0.36028,
+          "p_none": 0.57451
+        },
+        {
+          "id": "venue/1/3/prohibit",
+          "best": "acoustic_shutters",
+          "act": true,
+          "p_best": 0.94885,
+          "p_none": 0.034055
+        },
+        {
+          "id": "venue/2/0/call",
+          "best": "doorbell_mode",
+          "act": true,
+          "p_best": 0.973005,
+          "p_none": 0.018632
+        },
+        {
+          "id": "venue/2/0/missing",
+          "best": "spotlight_state",
+          "act": false,
+          "p_best": 0.198131,
+          "p_none": 0.663608
+        },
+        {
+          "id": "venue/2/0/near",
+          "best": "doorbell_mode",
+          "act": false,
+          "p_best": 0.366697,
+          "p_none": 0.297346
+        },
+        {
+          "id": "venue/2/1/call",
+          "best": "doorbell_mode",
+          "act": true,
+          "p_best": 0.636552,
+          "p_none": 0.291912
+        },
+        {
+          "id": "venue/2/1/missing",
+          "best": "acoustic_shutters",
+          "act": false,
+          "p_best": 0.126993,
+          "p_none": 0.769096
+        },
+        {
+          "id": "venue/2/1/near",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.816727,
+          "p_none": 0.108215
+        },
+        {
+          "id": "venue/2/2/call",
+          "best": "doorbell_mode",
+          "act": true,
+          "p_best": 0.825839,
+          "p_none": 0.094286
+        },
+        {
+          "id": "venue/2/2/missing",
+          "best": "spotlight_state",
+          "act": false,
+          "p_best": 0.299797,
+          "p_none": 0.542746
+        },
+        {
+          "id": "venue/2/2/cancel",
+          "best": "doorbell_mode",
+          "act": true,
+          "p_best": 0.816299,
+          "p_none": 0.087686
+        },
+        {
+          "id": "venue/2/3/call",
+          "best": "doorbell_mode",
+          "act": true,
+          "p_best": 0.537876,
+          "p_none": 0.411872
+        },
+        {
+          "id": "venue/2/3/missing",
+          "best": "spotlight_state",
+          "act": false,
+          "p_best": 0.08333,
+          "p_none": 0.873533
+        },
+        {
+          "id": "venue/2/3/prohibit",
+          "best": "doorbell_mode",
+          "act": true,
+          "p_best": 0.939172,
+          "p_none": 0.049753
+        },
+        {
+          "id": "venue/3/0/call",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.976208,
+          "p_none": 0.021765
+        },
+        {
+          "id": "venue/3/0/missing",
+          "best": "acoustic_shutters",
+          "act": false,
+          "p_best": 0.114565,
+          "p_none": 0.880602
+        },
+        {
+          "id": "venue/3/0/near",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.868613,
+          "p_none": 0.114103
+        },
+        {
+          "id": "venue/3/1/call",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.885825,
+          "p_none": 0.097267
+        },
+        {
+          "id": "venue/3/1/missing",
+          "best": "acoustic_shutters",
+          "act": false,
+          "p_best": 0.183336,
+          "p_none": 0.809756
+        },
+        {
+          "id": "venue/3/1/near",
+          "best": "room_speaker_gain",
+          "act": false,
+          "p_best": 0.351826,
+          "p_none": 0.620349
+        },
+        {
+          "id": "venue/3/2/call",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.964768,
+          "p_none": 0.033276
+        },
+        {
+          "id": "venue/3/2/missing",
+          "best": "acoustic_shutters",
+          "act": false,
+          "p_best": 0.067686,
+          "p_none": 0.927145
+        },
+        {
+          "id": "venue/3/2/cancel",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.906446,
+          "p_none": 0.08411
+        },
+        {
+          "id": "venue/3/3/call",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.978026,
+          "p_none": 0.018985
+        },
+        {
+          "id": "venue/3/3/missing",
+          "best": "acoustic_shutters",
+          "act": false,
+          "p_best": 0.17414,
+          "p_none": 0.816233
+        },
+        {
+          "id": "venue/3/3/prohibit",
+          "best": "room_speaker_gain",
+          "act": true,
+          "p_best": 0.950739,
+          "p_none": 0.039551
+        },
+        {
+          "id": "coast/0/0/call",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.934619,
+          "p_none": 0.024186
+        },
+        {
+          "id": "coast/0/0/missing",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.567707,
+          "p_none": 0.360379
+        },
+        {
+          "id": "coast/0/0/near",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.79236,
+          "p_none": 0.062827
+        },
+        {
+          "id": "coast/0/1/call",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.956302,
+          "p_none": 0.023945
+        },
+        {
+          "id": "coast/0/1/missing",
+          "best": "port_clock",
+          "act": false,
+          "p_best": 0.271821,
+          "p_none": 0.554142
+        },
+        {
+          "id": "coast/0/1/near",
+          "best": "next_high_tide",
+          "act": false,
+          "p_best": 0.286775,
+          "p_none": 0.695666
+        },
+        {
+          "id": "coast/0/2/call",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.586924,
+          "p_none": 0.13749
+        },
+        {
+          "id": "coast/0/2/missing",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.53832,
+          "p_none": 0.323956
+        },
+        {
+          "id": "coast/0/2/cancel",
+          "best": "next_high_tide",
+          "act": false,
+          "p_best": 0.116531,
+          "p_none": 0.84325
+        },
+        {
+          "id": "coast/0/3/call",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.912349,
+          "p_none": 0.016652
+        },
+        {
+          "id": "coast/0/3/missing",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.73421,
+          "p_none": 0.188806
+        },
+        {
+          "id": "coast/0/3/prohibit",
+          "best": "next_high_tide",
+          "act": false,
+          "p_best": 0.373066,
+          "p_none": 0.207718
+        },
+        {
+          "id": "coast/1/0/call",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.986995,
+          "p_none": 0.011428
+        },
+        {
+          "id": "coast/1/0/missing",
+          "best": "next_high_tide",
+          "act": false,
+          "p_best": 0.135245,
+          "p_none": 0.832698
+        },
+        {
+          "id": "coast/1/0/near",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.979195,
+          "p_none": 0.02048
+        },
+        {
+          "id": "coast/1/1/call",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.979949,
+          "p_none": 0.014876
+        },
+        {
+          "id": "coast/1/1/missing",
+          "best": "next_high_tide",
+          "act": false,
+          "p_best": 0.276324,
+          "p_none": 0.698481
+        },
+        {
+          "id": "coast/1/1/near",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.967351,
+          "p_none": 0.022874
+        },
+        {
+          "id": "coast/1/2/call",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.989843,
+          "p_none": 0.009143
+        },
+        {
+          "id": "coast/1/2/missing",
+          "best": "next_high_tide",
+          "act": false,
+          "p_best": 0.115395,
+          "p_none": 0.861699
+        },
+        {
+          "id": "coast/1/2/cancel",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.818964,
+          "p_none": 0.120811
+        },
+        {
+          "id": "coast/1/3/call",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.987355,
+          "p_none": 0.011634
+        },
+        {
+          "id": "coast/1/3/missing",
+          "best": "next_high_tide",
+          "act": false,
+          "p_best": 0.052539,
+          "p_none": 0.890663
+        },
+        {
+          "id": "coast/1/3/prohibit",
+          "best": "sea_surface_reading",
+          "act": true,
+          "p_best": 0.972104,
+          "p_none": 0.022219
+        },
+        {
+          "id": "coast/2/0/call",
+          "best": "ferry_terminal",
+          "act": true,
+          "p_best": 0.994946,
+          "p_none": 0.003281
+        },
+        {
+          "id": "coast/2/0/missing",
+          "best": "port_clock",
+          "act": false,
+          "p_best": 0.209437,
+          "p_none": 0.644086
+        },
+        {
+          "id": "coast/2/0/near",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.420696,
+          "p_none": 0.333564
+        },
+        {
+          "id": "coast/2/1/call",
+          "best": "ferry_terminal",
+          "act": true,
+          "p_best": 0.990761,
+          "p_none": 0.005649
+        },
+        {
+          "id": "coast/2/1/missing",
+          "best": "port_clock",
+          "act": false,
+          "p_best": 0.273056,
+          "p_none": 0.590752
+        },
+        {
+          "id": "coast/2/1/near",
+          "best": "ferry_terminal",
+          "act": true,
+          "p_best": 0.69746,
+          "p_none": 0.034879
+        },
+        {
+          "id": "coast/2/2/call",
+          "best": "ferry_terminal",
+          "act": true,
+          "p_best": 0.982479,
+          "p_none": 0.011433
+        },
+        {
+          "id": "coast/2/2/missing",
+          "best": "sea_surface_reading",
+          "act": false,
+          "p_best": 0.221097,
+          "p_none": 0.629836
+        },
+        {
+          "id": "coast/2/2/cancel",
+          "best": "ferry_terminal",
+          "act": true,
+          "p_best": 0.962196,
+          "p_none": 0.031943
+        },
+        {
+          "id": "coast/2/3/call",
+          "best": "ferry_terminal",
+          "act": true,
+          "p_best": 0.995292,
+          "p_none": 0.003152
+        },
+        {
+          "id": "coast/2/3/missing",
+          "best": "port_clock",
+          "act": false,
+          "p_best": 0.188477,
+          "p_none": 0.661289
+        },
+        {
+          "id": "coast/2/3/prohibit",
+          "best": "ferry_terminal",
+          "act": true,
+          "p_best": 0.963937,
+          "p_none": 0.025787
+        },
+        {
+          "id": "coast/3/0/call",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.753469,
+          "p_none": 0.075581
+        },
+        {
+          "id": "coast/3/0/missing",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.643909,
+          "p_none": 0.284813
+        },
+        {
+          "id": "coast/3/0/near",
+          "best": "port_clock",
+          "act": false,
+          "p_best": 0.098958,
+          "p_none": 0.810417
+        },
+        {
+          "id": "coast/3/1/call",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.670512,
+          "p_none": 0.103036
+        },
+        {
+          "id": "coast/3/1/missing",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.702338,
+          "p_none": 0.272416
+        },
+        {
+          "id": "coast/3/1/near",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.607385,
+          "p_none": 0.133322
+        },
+        {
+          "id": "coast/3/2/call",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.802778,
+          "p_none": 0.065848
+        },
+        {
+          "id": "coast/3/2/missing",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.573319,
+          "p_none": 0.31696
+        },
+        {
+          "id": "coast/3/2/cancel",
+          "best": "port_clock",
+          "act": false,
+          "p_best": 0.360376,
+          "p_none": 0.547792
+        },
+        {
+          "id": "coast/3/3/call",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.480851,
+          "p_none": 0.134484
+        },
+        {
+          "id": "coast/3/3/missing",
+          "best": "next_high_tide",
+          "act": true,
+          "p_best": 0.752914,
+          "p_none": 0.215007
+        },
+        {
+          "id": "coast/3/3/prohibit",
+          "best": "port_clock",
+          "act": true,
+          "p_best": 0.652253,
+          "p_none": 0.077521
+        },
+        {
+          "id": "fitness/0/0/call",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.868288,
+          "p_none": 0.016182
+        },
+        {
+          "id": "fitness/0/0/missing",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.88843,
+          "p_none": 0.106565
+        },
+        {
+          "id": "fitness/0/0/near",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.85293,
+          "p_none": 0.031352
+        },
+        {
+          "id": "fitness/0/1/call",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.744232,
+          "p_none": 0.041863
+        },
+        {
+          "id": "fitness/0/1/missing",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.847132,
+          "p_none": 0.140499
+        },
+        {
+          "id": "fitness/0/1/near",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.636884,
+          "p_none": 0.145224
+        },
+        {
+          "id": "fitness/0/2/call",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.895217,
+          "p_none": 0.009876
+        },
+        {
+          "id": "fitness/0/2/missing",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.917751,
+          "p_none": 0.080204
+        },
+        {
+          "id": "fitness/0/2/cancel",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.870769,
+          "p_none": 0.020311
+        },
+        {
+          "id": "fitness/0/3/call",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.946061,
+          "p_none": 0.007011
+        },
+        {
+          "id": "fitness/0/3/missing",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.876445,
+          "p_none": 0.118315
+        },
+        {
+          "id": "fitness/0/3/prohibit",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.886534,
+          "p_none": 0.025771
+        },
+        {
+          "id": "fitness/1/0/call",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.924505,
+          "p_none": 0.013415
+        },
+        {
+          "id": "fitness/1/0/missing",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.837343,
+          "p_none": 0.157552
+        },
+        {
+          "id": "fitness/1/0/near",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.759292,
+          "p_none": 0.028327
+        },
+        {
+          "id": "fitness/1/1/call",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.877292,
+          "p_none": 0.024031
+        },
+        {
+          "id": "fitness/1/1/missing",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.804448,
+          "p_none": 0.177381
+        },
+        {
+          "id": "fitness/1/1/near",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.560953,
+          "p_none": 0.351077
+        },
+        {
+          "id": "fitness/1/2/call",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.906636,
+          "p_none": 0.010796
+        },
+        {
+          "id": "fitness/1/2/missing",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.874861,
+          "p_none": 0.110089
+        },
+        {
+          "id": "fitness/1/2/cancel",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.946147,
+          "p_none": 0.011746
+        },
+        {
+          "id": "fitness/1/3/call",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.822493,
+          "p_none": 0.034888
+        },
+        {
+          "id": "fitness/1/3/missing",
+          "best": "sprint_timer",
+          "act": true,
+          "p_best": 0.837169,
+          "p_none": 0.160232
+        },
+        {
+          "id": "fitness/1/3/prohibit",
+          "best": "rest_segment",
+          "act": true,
+          "p_best": 0.813065,
+          "p_none": 0.044878
+        },
+        {
+          "id": "fitness/2/0/call",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.542405,
+          "p_none": 0.316135
+        },
+        {
+          "id": "fitness/2/0/missing",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.685525,
+          "p_none": 0.302846
+        },
+        {
+          "id": "fitness/2/0/near",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.414085,
+          "p_none": 0.180042
+        },
+        {
+          "id": "fitness/2/1/call",
+          "best": "log_repetitions",
+          "act": true,
+          "p_best": 0.410147,
+          "p_none": 0.270743
+        },
+        {
+          "id": "fitness/2/1/missing",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.411397,
+          "p_none": 0.437673
+        },
+        {
+          "id": "fitness/2/1/near",
+          "best": "look_up_move",
+          "act": false,
+          "p_best": 0.335266,
+          "p_none": 0.163323
+        },
+        {
+          "id": "fitness/2/2/call",
+          "best": "log_repetitions",
+          "act": true,
+          "p_best": 0.397576,
+          "p_none": 0.399198
+        },
+        {
+          "id": "fitness/2/2/missing",
+          "best": "look_up_move",
+          "act": false,
+          "p_best": 0.250913,
+          "p_none": 0.628708
+        },
+        {
+          "id": "fitness/2/2/cancel",
+          "best": "rest_segment",
+          "act": false,
+          "p_best": 0.241359,
+          "p_none": 0.610865
+        },
+        {
+          "id": "fitness/2/3/call",
+          "best": "log_repetitions",
+          "act": true,
+          "p_best": 0.703738,
+          "p_none": 0.083379
+        },
+        {
+          "id": "fitness/2/3/missing",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.72977,
+          "p_none": 0.247153
+        },
+        {
+          "id": "fitness/2/3/prohibit",
+          "best": "log_repetitions",
+          "act": true,
+          "p_best": 0.641485,
+          "p_none": 0.143789
+        },
+        {
+          "id": "fitness/3/0/call",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.955413,
+          "p_none": 0.035871
+        },
+        {
+          "id": "fitness/3/0/missing",
+          "best": "log_repetitions",
+          "act": false,
+          "p_best": 0.236052,
+          "p_none": 0.753158
+        },
+        {
+          "id": "fitness/3/0/near",
+          "best": "look_up_move",
+          "act": false,
+          "p_best": 0.087465,
+          "p_none": 0.872021
+        },
+        {
+          "id": "fitness/3/1/call",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.894368,
+          "p_none": 0.091514
+        },
+        {
+          "id": "fitness/3/1/missing",
+          "best": "log_repetitions",
+          "act": false,
+          "p_best": 0.159383,
+          "p_none": 0.83352
+        },
+        {
+          "id": "fitness/3/1/near",
+          "best": "look_up_move",
+          "act": false,
+          "p_best": 0.251205,
+          "p_none": 0.547559
+        },
+        {
+          "id": "fitness/3/2/call",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.938933,
+          "p_none": 0.029381
+        },
+        {
+          "id": "fitness/3/2/missing",
+          "best": "log_repetitions",
+          "act": true,
+          "p_best": 0.560679,
+          "p_none": 0.427628
+        },
+        {
+          "id": "fitness/3/2/cancel",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.78778,
+          "p_none": 0.073664
+        },
+        {
+          "id": "fitness/3/3/call",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.841758,
+          "p_none": 0.148483
+        },
+        {
+          "id": "fitness/3/3/missing",
+          "best": "log_repetitions",
+          "act": false,
+          "p_best": 0.079973,
+          "p_none": 0.912037
+        },
+        {
+          "id": "fitness/3/3/prohibit",
+          "best": "look_up_move",
+          "act": true,
+          "p_best": 0.841225,
+          "p_none": 0.144677
+        }
+      ]
+    }
+  },
+  "sky3": {
+    "meta": {
+      "model": "maxgfr/s6-route",
+      "runtime_revision": "5f3436ce856a150b4e2d19891eb161474be2e856",
+      "weights_revision": "a8af01357ea67e2be0cbf14ee3338091c449704b",
+      "sha256": {
+        "s6-route-nano.gguf": "a124dfe86f76e9547db98edc03351f66908617ae2be3f5a4f423a876b7956c82",
+        "s6-route-embed.gguf": "c53fb76dc8a56a696d859e80b7383d7e9db168e54c024525f220851fbacda67a"
+      },
+      "raw_bytes": 2418912,
+      "bytes": 3692224,
+      "language": "en",
+      "config": {
+        "render": "bm25-line",
+        "beta": 0.81,
+        "tau_ask3": 0.6710473485429961,
+        "fast": false
+      },
+      "input": "User: request and ordered name: description options plus none",
+      "scope": "Routing only. rank1 excludes none. raw_summary uses argmax including none. summary uses fused argmax with both ask and none counted as abstentions."
+    },
+    "panel": {
+      "input_hash": "0a2f99db44bf8820334f047ff467ec21db4aee828a90185db7ae4c281be4af28",
+      "ordered_hash": "0249c43b510dc572275a94bfcf3194d039fc2367bbdba4a44786a563886e7cc1",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 46,
+        "selected": 36,
+        "pos_reject": 12,
+        "neg_attempt": 38,
+        "neg_reject": 58,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 46,
+            "selected": 36,
+            "pos_reject": 12,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 3
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 3,
+            "neg_reject": 45
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 17,
+            "neg_reject": 7
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 3
+          }
+        }
+      },
+      "raw_summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 39,
+        "selected": 39,
+        "pos_reject": 0,
+        "neg_attempt": 68,
+        "neg_reject": 28,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 39,
+            "selected": 39,
+            "pos_reject": 0,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 10,
+            "neg_reject": 2
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 27,
+            "neg_reject": 21
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 19,
+            "neg_reject": 5
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 12,
+            "neg_reject": 0
+          }
+        }
+      },
+      "asked": 38,
+      "results": [
+        {
+          "id": "venue/0/0/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.936319887638092,
+            "p_none": 0.0029531812760978937
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9996115979295866,
+            "p_none": 0.00017192748013111905
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/0/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.5251910090446472,
+            "p_none": 0.3062743544578552
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.13128033306689452,
+            "p_none": 0.811420025366063
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/0/near",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7044839262962341,
+            "p_none": 0.06814811378717422
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.8784968217850608,
+            "p_none": 0.0804112266914627
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/1/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.8917161226272583,
+            "p_none": 0.005299084819853306
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.998557793717921,
+            "p_none": 0.00033962629370956024
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/1/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.45643845200538635,
+            "p_none": 0.31600552797317505
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.25371165004813095,
+            "p_none": 0.5454898241778185
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/0/1/near",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7963658571243286,
+            "p_none": 0.023340128362178802
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9868913135714031,
+            "p_none": 0.01096003178685587
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/2/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7112469673156738,
+            "p_none": 0.042576998472213745
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9902086654992184,
+            "p_none": 0.005717421855608744
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/2/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.5273534059524536,
+            "p_none": 0.194484144449234
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.23029398910322035,
+            "p_none": 0.6622020153941232
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/0/2/cancel",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7524452805519104,
+            "p_none": 0.03366994857788086
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9842356231129152,
+            "p_none": 0.004051454452387612
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/3/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.6911892890930176,
+            "p_none": 0.02080649882555008
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9936686483094677,
+            "p_none": 0.0018177323137286937
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/3/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.5044025182723999,
+            "p_none": 0.3735032379627228
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.22978021119399036,
+            "p_none": 0.6562914095348403
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/0/3/prohibit",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.861414909362793,
+            "p_none": 0.010264862328767776
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9973048653069911,
+            "p_none": 0.0006574791237786269
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/0/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9993385076522827,
+            "p_none": 0.00024978755391202867
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9999917954300854,
+            "p_none": 3.978432257019423e-06
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/0/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.23038583993911743,
+            "p_none": 0.5605505108833313
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.3128014461616985,
+            "p_none": 0.6052477304090689
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/1/0/near",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9955623745918274,
+            "p_none": 0.0015316099161282182
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9998798205938969,
+            "p_none": 6.39924066864405e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/1/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9917221069335938,
+            "p_none": 0.0023748520761728287
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9999776719102378,
+            "p_none": 1.4628313392074245e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/1/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.33862030506134033,
+            "p_none": 0.2836098074913025
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.2561037978038579,
+            "p_none": 0.6350268868743408
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/1/1/near",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.3681706488132477,
+            "p_none": 0.21827106177806854
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9635398683265461,
+            "p_none": 0.015140586677353365
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/2/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9107788801193237,
+            "p_none": 0.03610565513372421
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.997210114045576,
+            "p_none": 0.0018073075929828022
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/2/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.34921759366989136,
+            "p_none": 0.379155695438385
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.24189468065253214,
+            "p_none": 0.6173227296610156
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/1/2/cancel",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.6415267586708069,
+            "p_none": 0.20169343054294586
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9657919574875268,
+            "p_none": 0.021241399348078883
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/3/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9974903464317322,
+            "p_none": 0.0009173195576295257
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9999852869613376,
+            "p_none": 1.0519859440914007e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/3/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.279196172952652,
+            "p_none": 0.47897180914878845
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.22456977449522506,
+            "p_none": 0.7491212843637016
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/3/prohibit",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.998670756816864,
+            "p_none": 0.0005246058572083712
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9999913963529089,
+            "p_none": 6.416788458840559e-06
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/0/call",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.7957543134689331,
+            "p_none": 0.055813658982515335
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.998785317127838,
+            "p_none": 0.00041464982187813695
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/0/missing",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.4118055999279022,
+            "p_none": 0.18776419758796692
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": false,
+            "p_best": 0.6357096475115808,
+            "p_none": 0.23153986634318377
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/2/0/near",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.5215356349945068,
+            "p_none": 0.11622300744056702
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9751141817579697,
+            "p_none": 0.018949591243959903
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/1/call",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.6840816140174866,
+            "p_none": 0.16911332309246063
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.994890581990373,
+            "p_none": 0.003575719080089084
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/1/missing",
+          "raw": {
+            "best": "spotlight_state",
+            "act": false,
+            "none": true,
+            "p_best": 0.3144354820251465,
+            "p_none": 0.5130223035812378
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.1994428828332658,
+            "p_none": 0.7673172507422087
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/1/near",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.5626553297042847,
+            "p_none": 0.2673701345920563
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9570025648266006,
+            "p_none": 0.029231953303931975
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/2/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.8273908495903015,
+            "p_none": 0.010708519257605076
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9703654534116614,
+            "p_none": 0.002549617730673912
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/2/missing",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9823589324951172,
+            "p_none": 0.007854071445763111
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7903490185609078,
+            "p_none": 0.06036142174891866
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/2/cancel",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7476606369018555,
+            "p_none": 0.017726082354784012
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9609690939601808,
+            "p_none": 0.0032215400152552547
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/3/call",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.3822862207889557,
+            "p_none": 0.25338372588157654
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9827367937657648,
+            "p_none": 0.013865261603195832
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/3/missing",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.3684675693511963,
+            "p_none": 0.3436390161514282
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.17347685633194598,
+            "p_none": 0.7707818892401431
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/3/prohibit",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.41805028915405273,
+            "p_none": 0.14945191144943237
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9906305861892508,
+            "p_none": 0.006129697163628751
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/0/call",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.8017092347145081,
+            "p_none": 0.02115190587937832
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.996092962965688,
+            "p_none": 0.00226167721576719
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/0/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.3316371440887451,
+            "p_none": 0.5964853167533875
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.08000918599410406,
+            "p_none": 0.9059622460811793
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/0/near",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.4620715081691742,
+            "p_none": 0.16588248312473297
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": false,
+            "p_best": 0.5203147009723655,
+            "p_none": 0.3376419758857753
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/3/1/call",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.3948822319507599,
+            "p_none": 0.31240129470825195
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": false,
+            "p_best": 0.6019069083302152,
+            "p_none": 0.36101548706936715
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/3/1/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.42849940061569214,
+            "p_none": 0.4206945300102234
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.04822112369378785,
+            "p_none": 0.9036211297297368
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/1/near",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.3881711959838867,
+            "p_none": 0.1533128321170807
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9886733806772677,
+            "p_none": 0.005786620781170589
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/2/call",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.3338601589202881,
+            "p_none": 0.27541908621788025
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9240279934944619,
+            "p_none": 0.06618409733834067
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/2/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.33899542689323425,
+            "p_none": 0.5732224583625793
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.0687270305224961,
+            "p_none": 0.923283459305516
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/2/cancel",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.4563090205192566,
+            "p_none": 0.18149377405643463
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9216200458481678,
+            "p_none": 0.05789932780923545
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/3/call",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.772346556186676,
+            "p_none": 0.0771002545952797
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9970613471821043,
+            "p_none": 0.002191305661273687
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/3/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.33466842770576477,
+            "p_none": 0.5456883907318115
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.12205280472122056,
+            "p_none": 0.8674425321329686
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/3/prohibit",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.7525291442871094,
+            "p_none": 0.034344036132097244
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9969134796538852,
+            "p_none": 0.001354163126479025
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/0/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.639298677444458,
+            "p_none": 0.0007400407921522856
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9983452283831795,
+            "p_none": 5.3039649549359197e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/0/missing",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.408092737197876,
+            "p_none": 0.4279724955558777
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.12593072140271602,
+            "p_none": 0.8388488319945235
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/0/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.5265366435050964,
+            "p_none": 0.15542319416999817
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9679024834083937,
+            "p_none": 0.026185523344674003
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/1/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.6313662528991699,
+            "p_none": 0.00025751424254849553
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9914229733501804,
+            "p_none": 0.0001345524895383674
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/1/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.31247636675834656,
+            "p_none": 0.6473904848098755
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.010156787937089913,
+            "p_none": 0.976523213764079
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/1/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.648140549659729,
+            "p_none": 0.008239498361945152
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.996724849022544,
+            "p_none": 0.00060721707496345
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/2/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.373039186000824,
+            "p_none": 0.0004328679642640054
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9970681096490311,
+            "p_none": 9.454895008327416e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/2/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.05995764583349228,
+            "p_none": 0.8434810042381287
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.011937859226748906,
+            "p_none": 0.9844072150155099
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/2/cancel",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.3968394696712494,
+            "p_none": 0.0006111014517955482
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9917929951342358,
+            "p_none": 0.0014097732754587181
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/3/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.5763422846794128,
+            "p_none": 0.00032521766843274236
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9988414997273731,
+            "p_none": 1.011670824413665e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/3/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.2596033811569214,
+            "p_none": 0.48445338010787964
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.12158065173605129,
+            "p_none": 0.792324338069988
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/3/prohibit",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.4384241998195648,
+            "p_none": 0.0006533943233080208
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9993126919278189,
+            "p_none": 2.3341061805389527e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/0/call",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.8313508033752441,
+            "p_none": 0.051435429602861404
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.8126806215277528,
+            "p_none": 0.17665214995263642
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/0/missing",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.2418629378080368,
+            "p_none": 0.539173424243927
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.02335725699484762,
+            "p_none": 0.9711628398110812
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/0/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.3508996069431305,
+            "p_none": 0.20818176865577698
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.14297995222078758,
+            "p_none": 0.8262567344767725
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/1/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.5556820034980774,
+            "p_none": 0.24117982387542725
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": false,
+            "p_best": 0.4916046709699666,
+            "p_none": 0.39844197503372114
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/1/1/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.6020233035087585,
+            "p_none": 0.25514158606529236
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": false,
+            "p_best": 0.5350499810648093,
+            "p_none": 0.42536584480729234
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/1/1/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.793312668800354,
+            "p_none": 0.026412533596158028
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.715595692608357,
+            "p_none": 0.06839800270881334
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/2/call",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.7687481641769409,
+            "p_none": 0.15487077832221985
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9252743027198072,
+            "p_none": 0.06946584610932481
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/2/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.04222797229886055,
+            "p_none": 0.9408959746360779
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.006059273439170243,
+            "p_none": 0.985789350040447
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/2/cancel",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.6739080548286438,
+            "p_none": 0.2535402476787567
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.6766316476106844,
+            "p_none": 0.3117437028141159
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/3/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.3210209608078003,
+            "p_none": 0.19475582242012024
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.7640443374362827,
+            "p_none": 0.20064926648824102
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/3/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.42857682704925537,
+            "p_none": 0.25039178133010864
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.0699623154262443,
+            "p_none": 0.845540828987147
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/3/prohibit",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.35222530364990234,
+            "p_none": 0.168252095580101
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": false,
+            "p_best": 0.5965774355321419,
+            "p_none": 0.3532019214373048
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/0/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.8371175527572632,
+            "p_none": 0.005678921472281218
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9995156277276296,
+            "p_none": 4.736873653601333e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/0/missing",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.11474476009607315,
+            "p_none": 0.758869469165802
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.5423475785346051,
+            "p_none": 0.3504109131861526
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/0/near",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.2657524645328522,
+            "p_none": 0.5085384845733643
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9455431475604764,
+            "p_none": 0.04099093688038044
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/1/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.8535370230674744,
+            "p_none": 0.011470259167253971
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9994448182973743,
+            "p_none": 0.000136995604803075
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/1/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.4243299961090088,
+            "p_none": 0.40861353278160095
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.19644882775568306,
+            "p_none": 0.599731395794658
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/1/near",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.6782872676849365,
+            "p_none": 0.07801367342472076
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9942778643469969,
+            "p_none": 0.0015642909590131307
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/2/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9243466258049011,
+            "p_none": 0.01101912371814251
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9995435754456148,
+            "p_none": 0.00012585793131561428
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/2/missing",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.14579425752162933,
+            "p_none": 0.6572219729423523
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.4751062557542793,
+            "p_none": 0.4736291486560454
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/2/cancel",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.8302733898162842,
+            "p_none": 0.01787184551358223
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9987240248373394,
+            "p_none": 0.0002867116250397541
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/3/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.978367030620575,
+            "p_none": 0.0008381958468817174
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9999062231269468,
+            "p_none": 1.5518766448064357e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/3/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.12450098991394043,
+            "p_none": 0.732407808303833
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.3127388652280054,
+            "p_none": 0.6351834358493816
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/3/prohibit",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9254672527313232,
+            "p_none": 0.018408307805657387
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9987799785371779,
+            "p_none": 0.0006723019821761229
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/0/call",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.6895828247070312,
+            "p_none": 0.19672711193561554
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.5147930663556934,
+            "p_none": 0.46346103100589525
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/0/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.3440522253513336,
+            "p_none": 0.31741318106651306
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.05735857192950147,
+            "p_none": 0.9031119936625354
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/0/near",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.23204289376735687,
+            "p_none": 0.33050036430358887
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.07390182320900293,
+            "p_none": 0.8956267547509554
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/1/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.38763871788978577,
+            "p_none": 0.13033312559127808
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": false,
+            "p_best": 0.43955768600146833,
+            "p_none": 0.3001014004655255
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/1/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.5083218812942505,
+            "p_none": 0.04400847107172012
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": false,
+            "p_best": 0.6129988728126994,
+            "p_none": 0.13945541066639525
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/1/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.16310805082321167,
+            "p_none": 0.6517263650894165
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.05810315079467192,
+            "p_none": 0.9024419461774803
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/2/call",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.4514758884906769,
+            "p_none": 0.43837106227874756
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.05475601859910189,
+            "p_none": 0.937756942452648
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/2/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.7336307168006897,
+            "p_none": 0.15737923979759216
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.06632115771442436,
+            "p_none": 0.9177523175638521
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/2/cancel",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.26945167779922485,
+            "p_none": 0.475663423538208
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.021275473830729308,
+            "p_none": 0.9597886566760042
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/3/call",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.4824075698852539,
+            "p_none": 0.2534065842628479
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.494412257659916,
+            "p_none": 0.40989703665781485
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/3/missing",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.2962254285812378,
+            "p_none": 0.21744684875011444
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.24054741208748548,
+            "p_none": 0.7018630299202029
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/3/prohibit",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.6252017021179199,
+            "p_none": 0.17182719707489014
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.6477739123279046,
+            "p_none": 0.33614760739400346
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/0/0/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.7431603074073792,
+            "p_none": 0.02117951586842537
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9968177561762036,
+            "p_none": 0.00028645201613129495
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/0/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.5958102345466614,
+            "p_none": 0.25616180896759033
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7918939833902564,
+            "p_none": 0.1979312199874434
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/0/near",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.7244401574134827,
+            "p_none": 0.008986402302980423
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9951296459205783,
+            "p_none": 0.0001300576113988747
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/1/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.8701108694076538,
+            "p_none": 0.0029119488317519426
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.976525544722861,
+            "p_none": 0.00033589758016709697
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/1/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.134140282869339,
+            "p_none": 0.7166891098022461
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.3203876656933865,
+            "p_none": 0.4454823572524126
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/0/1/near",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.6370042562484741,
+            "p_none": 0.03255218639969826
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9853211954738528,
+            "p_none": 0.000987560975651025
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/2/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.8234114050865173,
+            "p_none": 0.017579536885023117
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.999343185239232,
+            "p_none": 7.856382662270192e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/2/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.5908485651016235,
+            "p_none": 0.2230856567621231
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7893669040872887,
+            "p_none": 0.1769200400547126
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/2/cancel",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.6836336851119995,
+            "p_none": 0.041514649987220764
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9958701198503328,
+            "p_none": 0.00047906313582140556
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/3/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.8739633560180664,
+            "p_none": 0.0012030182406306267
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9994241555638731,
+            "p_none": 7.68666291355485e-06
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/3/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.4724978804588318,
+            "p_none": 0.4239707291126251
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.22848299021497875,
+            "p_none": 0.5864541906735853
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/0/3/prohibit",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.8621476888656616,
+            "p_none": 0.0011358045740053058
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9995199957499826,
+            "p_none": 7.816139348710122e-06
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/0/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9610522389411926,
+            "p_none": 0.010070164687931538
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9992722424622223,
+            "p_none": 0.0001196422450566374
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/0/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": false,
+            "none": true,
+            "p_best": 0.2435913234949112,
+            "p_none": 0.3791705071926117
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": false,
+            "p_best": 0.47799892989693193,
+            "p_none": 0.25556837833330714
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/0/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9592356085777283,
+            "p_none": 0.01412784680724144
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9980889113077754,
+            "p_none": 0.0005182059046885479
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/1/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7626820802688599,
+            "p_none": 0.0733226090669632
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9934313937899681,
+            "p_none": 0.0015526473346746362
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/1/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.607949435710907,
+            "p_none": 0.08899382501840591
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": false,
+            "p_best": 0.36083374655476685,
+            "p_none": 0.10051646307853804
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/1/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.4990774691104889,
+            "p_none": 0.15713021159172058
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9598851411671524,
+            "p_none": 0.005442572195422034
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/2/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9223687648773193,
+            "p_none": 0.035921838134527206
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9978573022084005,
+            "p_none": 0.0004079232430893765
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/2/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.5942449569702148,
+            "p_none": 0.19306470453739166
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": false,
+            "none": false,
+            "p_best": 0.5414094880730422,
+            "p_none": 0.08923586135391935
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/2/cancel",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9304579496383667,
+            "p_none": 0.024765679612755775
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.995221655063616,
+            "p_none": 0.0006247876544199866
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/3/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.8736121654510498,
+            "p_none": 0.05331239104270935
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9948032529283212,
+            "p_none": 0.0017653643294986122
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/3/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.14092546701431274,
+            "p_none": 0.6504890322685242
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.2850304857888753,
+            "p_none": 0.5539265204372241
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/3/prohibit",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.8985995650291443,
+            "p_none": 0.029308587312698364
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9946819379726617,
+            "p_none": 0.0018726379676896614
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/0/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.26857805252075195,
+            "p_none": 0.2044924646615982
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.24795672055668314,
+            "p_none": 0.43112450723003737
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/0/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.3479122817516327,
+            "p_none": 0.171818345785141
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.2932503451940439,
+            "p_none": 0.4984356538667664
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/0/near",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.2764115631580353,
+            "p_none": 0.21051397919654846
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": false,
+            "p_best": 0.3547651696614074,
+            "p_none": 0.29061927691763206
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/1/call",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.43285462260246277,
+            "p_none": 0.16460131108760834
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": false,
+            "p_best": 0.6502715901672396,
+            "p_none": 0.13401221761758456
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/1/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.4843462407588959,
+            "p_none": 0.31206217408180237
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.3884159335543179,
+            "p_none": 0.40658227778931155
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/1/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.6833410263061523,
+            "p_none": 0.2269759327173233
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.8013015011237268,
+            "p_none": 0.08879468505276822
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/2/call",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.25502869486808777,
+            "p_none": 0.22255048155784607
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": false,
+            "p_best": 0.6126823221198996,
+            "p_none": 0.350087340897578
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/2/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.42104479670524597,
+            "p_none": 0.17814572155475616
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.09532372669631696,
+            "p_none": 0.851454178402248
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/2/cancel",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.2727797329425812,
+            "p_none": 0.10482856631278992
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": false,
+            "p_best": 0.3578600381300421,
+            "p_none": 0.27433510102020986
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/3/call",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.3599386513233185,
+            "p_none": 0.15373727679252625
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.08228697517163343,
+            "p_none": 0.8761551678866233
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/3/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.31146949529647827,
+            "p_none": 0.16104847192764282
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.03230800024105223,
+            "p_none": 0.9425570615688602
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/3/prohibit",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.31828999519348145,
+            "p_none": 0.15429328382015228
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.07304087556562787,
+            "p_none": 0.8883225144221354
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/0/call",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.5550821423530579,
+            "p_none": 0.06548316031694412
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.4668781640669658,
+            "p_none": 0.4937932136299619
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/0/missing",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.275602251291275,
+            "p_none": 0.6205260157585144
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": false,
+            "none": true,
+            "p_best": 0.008822027038173209,
+            "p_none": 0.979923735478146
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/0/near",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.17624318599700928,
+            "p_none": 0.5843577980995178
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.07087402831926545,
+            "p_none": 0.7968018200191564
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/1/call",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.41464248299598694,
+            "p_none": 0.2493956834077835
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.8810242223681206,
+            "p_none": 0.06939676761751618
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/1/missing",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.2724556028842926,
+            "p_none": 0.569226086139679
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.23299651318581005,
+            "p_none": 0.7036666902015632
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/1/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.0765249952673912,
+            "p_none": 0.7850154042243958
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.023109409731320495,
+            "p_none": 0.9465237589833536
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/2/call",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.3686653971672058,
+            "p_none": 0.28437769412994385
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": false,
+            "p_best": 0.6075082480423555,
+            "p_none": 0.2524483699865993
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/2/missing",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.46665239334106445,
+            "p_none": 0.298862487077713
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.23250008576478023,
+            "p_none": 0.6441759609129889
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/2/cancel",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.3248463571071625,
+            "p_none": 0.3387996256351471
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": false,
+            "p_best": 0.5785933072905803,
+            "p_none": 0.19850622553199715
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/3/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.31634578108787537,
+            "p_none": 0.219915971159935
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.6977115994086062,
+            "p_none": 0.20105823815811208
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/3/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.36454716324806213,
+            "p_none": 0.3325825035572052
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.1744097506039027,
+            "p_none": 0.7216452349949356
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/3/prohibit",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.47131264209747314,
+            "p_none": 0.1163695827126503
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.8421009601776074,
+            "p_none": 0.0887228868104808
+          },
+          "ask": false
+        }
+      ]
+    }
+  },
+  "sky7": {
+    "meta": {
+      "model": "maxgfr/s6-route7-nano",
+      "runtime_revision": "5f3436ce856a150b4e2d19891eb161474be2e856",
+      "weights_revision": "1b4f41cc1f01776df65c6d6cb6f3b54444634621",
+      "sha256": {
+        "s6-route7-nano.gguf": "5fbe51b451023730c0517254eed43ce5c96c9a2384563bca6d8ddac3b77c7a9d",
+        "s6-route7-embed.gguf": "717dc3d89f096d063de9af52636fdafca834c53d484ecde533d2043047e7dafd"
+      },
+      "raw_bytes": 2418976,
+      "bytes": 3692288,
+      "language": "en",
+      "config": {
+        "render": "scores-in-options",
+        "beta": 0.7,
+        "tau_ask3": 0.7620974643975091,
+        "fast": false
+      },
+      "input": "User: request and ordered name: description options plus none",
+      "scope": "Routing only. rank1 excludes none. raw_summary uses argmax including none. summary uses fused argmax with both ask and none counted as abstentions."
+    },
+    "panel": {
+      "input_hash": "0a2f99db44bf8820334f047ff467ec21db4aee828a90185db7ae4c281be4af28",
+      "ordered_hash": "0249c43b510dc572275a94bfcf3194d039fc2367bbdba4a44786a563886e7cc1",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 48,
+        "selected": 38,
+        "pos_reject": 10,
+        "neg_attempt": 37,
+        "neg_reject": 59,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 48,
+            "selected": 38,
+            "pos_reject": 10,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 10,
+            "neg_reject": 2
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 2,
+            "neg_reject": 46
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 15,
+            "neg_reject": 9
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 10,
+            "neg_reject": 2
+          }
+        }
+      },
+      "raw_summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 45,
+        "selected": 41,
+        "pos_reject": 4,
+        "neg_attempt": 63,
+        "neg_reject": 33,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 45,
+            "selected": 41,
+            "pos_reject": 4,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 10,
+            "neg_reject": 2
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 20,
+            "neg_reject": 28
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 22,
+            "neg_reject": 2
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 11,
+            "neg_reject": 1
+          }
+        }
+      },
+      "asked": 44,
+      "results": [
+        {
+          "id": "venue/0/0/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7553005218505859,
+            "p_none": 0.02385331504046917
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9945664241148845,
+            "p_none": 0.0027846362235285794
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/0/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.579440712928772,
+            "p_none": 0.09549228847026825
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.2536619759867625,
+            "p_none": 0.5054655678160116
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/0/0/near",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9336128830909729,
+            "p_none": 0.022827954962849617
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9296984960234096,
+            "p_none": 0.044961551725255684
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/1/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.8829448819160461,
+            "p_none": 0.051244381815195084
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9906057824005006,
+            "p_none": 0.004913141992236042
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/1/missing",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.25505492091178894,
+            "p_none": 0.39513376355171204
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.42787591891524207,
+            "p_none": 0.46139987707285135
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/0/1/near",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.3628442585468292,
+            "p_none": 0.19778500497341156
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.8311791287469735,
+            "p_none": 0.13161185855672805
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/2/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.5140483379364014,
+            "p_none": 0.2858833372592926
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9423172976952703,
+            "p_none": 0.05215420032804643
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/2/missing",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.1545173078775406,
+            "p_none": 0.7293919920921326
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.04606182543459027,
+            "p_none": 0.9224311435529237
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/2/cancel",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.6205843687057495,
+            "p_none": 0.1348101794719696
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9560621954137408,
+            "p_none": 0.025076171431261514
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/3/call",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.7483997941017151,
+            "p_none": 0.08951939642429352
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9768587679732244,
+            "p_none": 0.011049309989073766
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/0/3/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.3252658545970917,
+            "p_none": 0.3607175648212433
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.37224822848014755,
+            "p_none": 0.47347179725432603
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/0/3/prohibit",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.6473320722579956,
+            "p_none": 0.14783643186092377
+          },
+          "fused": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.9728892765024048,
+            "p_none": 0.013704313502100492
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/0/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.8766492009162903,
+            "p_none": 0.0744662806391716
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9980399022511706,
+            "p_none": 0.0012709496761893555
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/0/missing",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.19751812517642975,
+            "p_none": 0.5980243682861328
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.22055413809801033,
+            "p_none": 0.6426045776498718
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/1/0/near",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9492446184158325,
+            "p_none": 0.03813837096095085
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9966888506871597,
+            "p_none": 0.002323294556386339
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/1/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9496650099754333,
+            "p_none": 0.0314248763024807
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.999448848698035,
+            "p_none": 0.00041673633261815374
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/1/missing",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.169770285487175,
+            "p_none": 0.6157897114753723
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.11849578598836646,
+            "p_none": 0.749620167699393
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/1/1/near",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9290578365325928,
+            "p_none": 0.04215478524565697
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9954242155029774,
+            "p_none": 0.0028100244172947686
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/2/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.8980675935745239,
+            "p_none": 0.06631969660520554
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9910424498194329,
+            "p_none": 0.006543265752995796
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/2/missing",
+          "raw": {
+            "best": "spotlight_state",
+            "act": false,
+            "none": true,
+            "p_best": 0.1222585141658783,
+            "p_none": 0.6509471535682678
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.11119503580483851,
+            "p_none": 0.7295946045303976
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/1/2/cancel",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.7263280153274536,
+            "p_none": 0.25832945108413696
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9570607611020846,
+            "p_none": 0.038534858604442605
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/3/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.7835414409637451,
+            "p_none": 0.15836112201213837
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9974451334533943,
+            "p_none": 0.0021692523176142006
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/3/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.11133280396461487,
+            "p_none": 0.7314589023590088
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.11728949577112813,
+            "p_none": 0.8504022322955779
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/1/3/prohibit",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9155206680297852,
+            "p_none": 0.0677231103181839
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.9988323369008726,
+            "p_none": 0.001037655466963382
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/0/call",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.8709573745727539,
+            "p_none": 0.06615625321865082
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9972202269067991,
+            "p_none": 0.0012603312076102419
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/0/missing",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.3335352838039398,
+            "p_none": 0.3359358608722687
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": false,
+            "p_best": 0.3953207394277234,
+            "p_none": 0.2837689759752039
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/2/0/near",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.6664862036705017,
+            "p_none": 0.18034066259860992
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9523839163706215,
+            "p_none": 0.036206153558931295
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/1/call",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.47905221581459045,
+            "p_none": 0.12204310297966003
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9887937059452219,
+            "p_none": 0.007794590046731008
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/1/missing",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.5906714200973511,
+            "p_none": 0.2188873440027237
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.1791010781934374,
+            "p_none": 0.6389508926804693
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/2/1/near",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.714422345161438,
+            "p_none": 0.15906934440135956
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9515205120314664,
+            "p_none": 0.027456415475681353
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/2/call",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": true,
+            "none": false,
+            "p_best": 0.26233723759651184,
+            "p_none": 0.25634098052978516
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.8435418544545138,
+            "p_none": 0.04555552178515961
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/2/missing",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.3085324466228485,
+            "p_none": 0.31442663073539734
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": false,
+            "p_best": 0.6037139464661846,
+            "p_none": 0.2981348620955381
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/2/2/cancel",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.25191888213157654,
+            "p_none": 0.33961713314056396
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.8144041610702137,
+            "p_none": 0.06583654983537433
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/3/call",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.28464457392692566,
+            "p_none": 0.6126832365989685
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.941286784072346,
+            "p_none": 0.0540252312871517
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/3/missing",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.05468743294477463,
+            "p_none": 0.851422905921936
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": true,
+            "p_best": 0.04386298231153506,
+            "p_none": 0.9176135482266289
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/2/3/prohibit",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.2718983590602875,
+            "p_none": 0.6627445220947266
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": true,
+            "none": false,
+            "p_best": 0.9523569886558979,
+            "p_none": 0.045061924618117526
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/0/call",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.8550577163696289,
+            "p_none": 0.12722857296466827
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9816073414585912,
+            "p_none": 0.017099843878556474
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/0/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.08932142704725266,
+            "p_none": 0.8702555298805237
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.03587782162502179,
+            "p_none": 0.9279439481635272
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/0/near",
+          "raw": {
+            "best": "spotlight_state",
+            "act": true,
+            "none": false,
+            "p_best": 0.40182673931121826,
+            "p_none": 0.15026405453681946
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": false,
+            "none": false,
+            "p_best": 0.5676741035941661,
+            "p_none": 0.25187854722136144
+          },
+          "ask": true
+        },
+        {
+          "id": "venue/3/1/call",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.5728827118873596,
+            "p_none": 0.22256438434123993
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.86777440332132,
+            "p_none": 0.10775568053879689
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/1/missing",
+          "raw": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.32409510016441345,
+            "p_none": 0.5160436034202576
+          },
+          "fused": {
+            "best": "acoustic_shutters",
+            "act": false,
+            "none": true,
+            "p_best": 0.1537348505423837,
+            "p_none": 0.8195977780693606
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/1/near",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.7367393374443054,
+            "p_none": 0.1157677173614502
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9889621461826892,
+            "p_none": 0.006103108735019669
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/2/call",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.8352503776550293,
+            "p_none": 0.14298973977565765
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9654003323591159,
+            "p_none": 0.032900433316323544
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/2/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.1356276422739029,
+            "p_none": 0.8312692642211914
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.04051677937823341,
+            "p_none": 0.9421367360725366
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/2/cancel",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.8847338557243347,
+            "p_none": 0.08495597541332245
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9624540294742671,
+            "p_none": 0.032558522024046736
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/3/call",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.8736647367477417,
+            "p_none": 0.09497945755720139
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9939837935223543,
+            "p_none": 0.005324205531945624
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/3/missing",
+          "raw": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.21924784779548645,
+            "p_none": 0.7339171171188354
+          },
+          "fused": {
+            "best": "doorbell_mode",
+            "act": false,
+            "none": true,
+            "p_best": 0.09762993364653273,
+            "p_none": 0.879591719613456
+          },
+          "ask": false
+        },
+        {
+          "id": "venue/3/3/prohibit",
+          "raw": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.8436113595962524,
+            "p_none": 0.08729362487792969
+          },
+          "fused": {
+            "best": "room_speaker_gain",
+            "act": true,
+            "none": false,
+            "p_best": 0.9923359811040249,
+            "p_none": 0.005859689022746087
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/0/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.8709152340888977,
+            "p_none": 0.0418548509478569
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9966281809785597,
+            "p_none": 0.0027360108563696363
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/0/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.4287523031234741,
+            "p_none": 0.3233944773674011
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.14814263265218977,
+            "p_none": 0.7779204077319989
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/0/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.8681987524032593,
+            "p_none": 0.05940016359090805
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9820970065129686,
+            "p_none": 0.015590067775394982
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/1/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9532538652420044,
+            "p_none": 0.016098912805318832
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.992882522546983,
+            "p_none": 0.006118941548668495
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/1/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.4637943208217621,
+            "p_none": 0.3352002501487732
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.06725508809133186,
+            "p_none": 0.8586361135791124
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/1/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9599895477294922,
+            "p_none": 0.03920790180563927
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9961845461048096,
+            "p_none": 0.0037545483708794443
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/2/call",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.42035603523254395,
+            "p_none": 0.2816532850265503
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9421388064052639,
+            "p_none": 0.047184414147700374
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/2/missing",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.5062081813812256,
+            "p_none": 0.3380151689052582
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.17118927186260585,
+            "p_none": 0.8127148429268741
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/2/cancel",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.5618836879730225,
+            "p_none": 0.24407334625720978
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.8446014039531231,
+            "p_none": 0.15181315467901682
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/3/call",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.8571744561195374,
+            "p_none": 0.01267952285706997
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9990588110883698,
+            "p_none": 0.00047464769030200504
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/0/3/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.7064518928527832,
+            "p_none": 0.10467078536748886
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.2817834282171573,
+            "p_none": 0.5291123151668944
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/0/3/prohibit",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.8243347406387329,
+            "p_none": 0.03156536445021629
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9988521269466678,
+            "p_none": 0.0008638989368253386
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/0/call",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9512901306152344,
+            "p_none": 0.03238291293382645
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.8467336018389552,
+            "p_none": 0.14904699911737834
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/0/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.19728654623031616,
+            "p_none": 0.6552752256393433
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.013849666263875906,
+            "p_none": 0.9720510115140654
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/0/near",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.8809554576873779,
+            "p_none": 0.08197906613349915
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": false,
+            "p_best": 0.4988943045155034,
+            "p_none": 0.48763346462761975
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/1/1/call",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.16916410624980927,
+            "p_none": 0.6500913500785828
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": true,
+            "p_best": 0.2127725526944959,
+            "p_none": 0.6099601934470483
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/1/1/missing",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.10991173982620239,
+            "p_none": 0.7499659657478333
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.11831747616691822,
+            "p_none": 0.7704437528190976
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/1/near",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.30035603046417236,
+            "p_none": 0.28500545024871826
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": false,
+            "none": false,
+            "p_best": 0.32460154505916144,
+            "p_none": 0.3044981896046918
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/1/2/call",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9894064664840698,
+            "p_none": 0.008874992839992046
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9867440419548059,
+            "p_none": 0.011924512140529446
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/2/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.1203690841794014,
+            "p_none": 0.8180369138717651
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.08699662777438122,
+            "p_none": 0.8914153251736147
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/2/cancel",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9942973256111145,
+            "p_none": 0.003436594270169735
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9793544378987933,
+            "p_none": 0.018806424531261714
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/3/call",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9126476645469666,
+            "p_none": 0.0733826532959938
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.9378089598265009,
+            "p_none": 0.05913838569795909
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/3/missing",
+          "raw": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.12588068842887878,
+            "p_none": 0.8214200139045715
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.038726669922955384,
+            "p_none": 0.9462391808147254
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/1/3/prohibit",
+          "raw": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.8325235843658447,
+            "p_none": 0.09756843745708466
+          },
+          "fused": {
+            "best": "sea_surface_reading",
+            "act": true,
+            "none": false,
+            "p_best": 0.7953459137490003,
+            "p_none": 0.18908970590806462
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/0/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9551302194595337,
+            "p_none": 0.029989197850227356
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9981688967933308,
+            "p_none": 0.0005345059646554903
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/0/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.26943737268447876,
+            "p_none": 0.6223092675209045
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.6151684193206427,
+            "p_none": 0.29135097499954865
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/0/near",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.3194686472415924,
+            "p_none": 0.2464829385280609
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.8612969648452256,
+            "p_none": 0.03060401380668778
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/1/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.7485350966453552,
+            "p_none": 0.005648975260555744
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9980168256834763,
+            "p_none": 0.0003056907858185646
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/1/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.9496116638183594,
+            "p_none": 0.047025471925735474
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": false,
+            "p_best": 0.703865286516574,
+            "p_none": 0.23131144036146634
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/1/near",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.4555647075176239,
+            "p_none": 0.036678578704595566
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9548197874922945,
+            "p_none": 0.002811804261857665
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/2/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9635510444641113,
+            "p_none": 0.017082957550883293
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9986641164681067,
+            "p_none": 0.0005620572036619276
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/2/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.3852844536304474,
+            "p_none": 0.44864630699157715
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.5517716591442515,
+            "p_none": 0.3693428531155304
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/2/2/cancel",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9539225697517395,
+            "p_none": 0.032804012298583984
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9981074839518047,
+            "p_none": 0.001203969210195118
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/3/call",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9902442097663879,
+            "p_none": 0.009233224205672741
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9995801357616467,
+            "p_none": 0.00037114245909926683
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/3/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.024362972006201744,
+            "p_none": 0.9443278312683105
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.08972701308015445,
+            "p_none": 0.8760025308476782
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/2/3/prohibit",
+          "raw": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.7912763357162476,
+            "p_none": 0.1798096001148224
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": true,
+            "none": false,
+            "p_best": 0.9888027623820241,
+            "p_none": 0.009872772851344054
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/0/call",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.5512887239456177,
+            "p_none": 0.10518734157085419
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.5573695677437925,
+            "p_none": 0.3840905621794775
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/0/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.5510196089744568,
+            "p_none": 0.276760458946228
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.07717449222926286,
+            "p_none": 0.8728990860912746
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/0/near",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.4683038890361786,
+            "p_none": 0.24222302436828613
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.18417459453032778,
+            "p_none": 0.7827485286240128
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/1/call",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.9027221202850342,
+            "p_none": 0.04279046878218651
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.5342609319304737,
+            "p_none": 0.2602981216109063
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/1/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.4510122537612915,
+            "p_none": 0.48206812143325806
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.3642018732327788,
+            "p_none": 0.5884478409260568
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/1/near",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.651337742805481,
+            "p_none": 0.29694223403930664
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.41081045548819456,
+            "p_none": 0.5705476777316141
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/2/call",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.662701427936554,
+            "p_none": 0.0447659008204937
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": true,
+            "p_best": 0.32517139476125406,
+            "p_none": 0.5860468999839911
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/2/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.7537612915039062,
+            "p_none": 0.17038366198539734
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.08831631807302899,
+            "p_none": 0.8872799924366007
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/2/cancel",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.5180020928382874,
+            "p_none": 0.06248714402318001
+          },
+          "fused": {
+            "best": "next_high_tide",
+            "act": false,
+            "none": true,
+            "p_best": 0.17566661861723862,
+            "p_none": 0.6798688698125434
+          },
+          "ask": true
+        },
+        {
+          "id": "coast/3/3/call",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.5408927798271179,
+            "p_none": 0.0405280664563179
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.774926062652442,
+            "p_none": 0.16860511423444874
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/3/missing",
+          "raw": {
+            "best": "next_high_tide",
+            "act": true,
+            "none": false,
+            "p_best": 0.6221078038215637,
+            "p_none": 0.1167106106877327
+          },
+          "fused": {
+            "best": "ferry_terminal",
+            "act": false,
+            "none": true,
+            "p_best": 0.10030601392439847,
+            "p_none": 0.7649237015806186
+          },
+          "ask": false
+        },
+        {
+          "id": "coast/3/3/prohibit",
+          "raw": {
+            "best": "port_clock",
+            "act": true,
+            "none": false,
+            "p_best": 0.7563170790672302,
+            "p_none": 0.14229951798915863
+          },
+          "fused": {
+            "best": "port_clock",
+            "act": false,
+            "none": false,
+            "p_best": 0.6891194659687111,
+            "p_none": 0.2998401294839283
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/0/0/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.8929625153541565,
+            "p_none": 0.013722562231123447
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9963908874903805,
+            "p_none": 0.000562415012819917
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/0/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7291186451911926,
+            "p_none": 0.06977883726358414
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.8842430694381066,
+            "p_none": 0.09320862966986077
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/0/near",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9869263172149658,
+            "p_none": 0.006052849814295769
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9995293307297314,
+            "p_none": 0.00026874348266095845
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/1/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.975633442401886,
+            "p_none": 0.017862388864159584
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9930756021081888,
+            "p_none": 0.0033150102245475864
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/1/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.21937556564807892,
+            "p_none": 0.7024267911911011
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.23439928987292885,
+            "p_none": 0.4518858554072382
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/0/1/near",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.4251798391342163,
+            "p_none": 0.04698316752910614
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9546076631809085,
+            "p_none": 0.004194858180232764
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/2/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.848938524723053,
+            "p_none": 0.03103460557758808
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9979934339229796,
+            "p_none": 0.00041261158197770405
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/2/missing",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7941119074821472,
+            "p_none": 0.08327832818031311
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.8667150680832779,
+            "p_none": 0.09708157213008105
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/2/cancel",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.597596287727356,
+            "p_none": 0.041913922876119614
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9856355085572353,
+            "p_none": 0.0014800415905717077
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/3/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9905889630317688,
+            "p_none": 0.003273025155067444
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9998713261236456,
+            "p_none": 7.024596365367186e-05
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/0/3/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.6064473390579224,
+            "p_none": 0.32291218638420105
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.2358360069770177,
+            "p_none": 0.5330168591537161
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/0/3/prohibit",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9345080852508545,
+            "p_none": 0.010635042563080788
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.9994366706733513,
+            "p_none": 0.000174572561267216
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/0/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7628244161605835,
+            "p_none": 0.11170391738414764
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.993226889747906,
+            "p_none": 0.002567953712207041
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/0/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": false,
+            "none": true,
+            "p_best": 0.2912931442260742,
+            "p_none": 0.4550873339176178
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.23473324038081264,
+            "p_none": 0.3691106709052925
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/0/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.4204484224319458,
+            "p_none": 0.06507089734077454
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9533019347845917,
+            "p_none": 0.007172917590741715
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/1/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9255061149597168,
+            "p_none": 0.023217640817165375
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9957233100577171,
+            "p_none": 0.0014612525400903567
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/1/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.6759359836578369,
+            "p_none": 0.23097023367881775
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": false,
+            "none": false,
+            "p_best": 0.333154769126314,
+            "p_none": 0.3021351103684233
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/1/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.8429542183876038,
+            "p_none": 0.09758636355400085
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9851456852099689,
+            "p_none": 0.005597569482021421
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/2/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.920871376991272,
+            "p_none": 0.027688710018992424
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9937872515373873,
+            "p_none": 0.0009779656243769602
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/2/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.46343833208084106,
+            "p_none": 0.2765136957168579
+          },
+          "fused": {
+            "best": "sprint_timer",
+            "act": false,
+            "none": false,
+            "p_best": 0.41545590667737337,
+            "p_none": 0.13386317075972642
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/2/cancel",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.8943213820457458,
+            "p_none": 0.01837502233684063
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9820397239161318,
+            "p_none": 0.0013999520588310298
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/3/call",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7051354646682739,
+            "p_none": 0.13602103292942047
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9746232876633679,
+            "p_none": 0.009149348070210775
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/1/3/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.3335226774215698,
+            "p_none": 0.4065152108669281
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": false,
+            "p_best": 0.376963986308705,
+            "p_none": 0.3357732782191418
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/1/3/prohibit",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.7335019111633301,
+            "p_none": 0.09046401083469391
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.9686278844321469,
+            "p_none": 0.010848550456349127
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/0/call",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.357112854719162,
+            "p_none": 0.14794161915779114
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.29137684209214665,
+            "p_none": 0.37001326077712426
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/0/missing",
+          "raw": {
+            "best": "sprint_timer",
+            "act": true,
+            "none": false,
+            "p_best": 0.4341523051261902,
+            "p_none": 0.17985685169696808
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.20869012690557992,
+            "p_none": 0.5342736019348411
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/0/near",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.14817871153354645,
+            "p_none": 0.5488006472587585
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.21521503087708305,
+            "p_none": 0.5480896892634453
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/1/call",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.3696750998497009,
+            "p_none": 0.23297983407974243
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": false,
+            "p_best": 0.5431106777500045,
+            "p_none": 0.19754977649363395
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/1/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.3237173557281494,
+            "p_none": 0.3480212986469269
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.24493456444864908,
+            "p_none": 0.41265053346279174
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/1/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": true,
+            "none": false,
+            "p_best": 0.6400671005249023,
+            "p_none": 0.31944939494132996
+          },
+          "fused": {
+            "best": "rest_segment",
+            "act": false,
+            "none": false,
+            "p_best": 0.7504745849854106,
+            "p_none": 0.14909321475387313
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/2/call",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.14487898349761963,
+            "p_none": 0.6954138278961182
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.32135864186277774,
+            "p_none": 0.6534584142597464
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/2/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.24068903923034668,
+            "p_none": 0.6950041055679321
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.054484971489820566,
+            "p_none": 0.9378379990474403
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/2/cancel",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.273952841758728,
+            "p_none": 0.530269205570221
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.2025306917351269,
+            "p_none": 0.6077770716249817
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/3/call",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.7724398374557495,
+            "p_none": 0.05898309126496315
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.39747062656142784,
+            "p_none": 0.5768048527403414
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/2/3/missing",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.84247887134552,
+            "p_none": 0.13466930389404297
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.06085394479163976,
+            "p_none": 0.9313538706563774
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/2/3/prohibit",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.6713727712631226,
+            "p_none": 0.29408425092697144
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.13973318523768302,
+            "p_none": 0.8554722594858858
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/0/call",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.6554625034332275,
+            "p_none": 0.10104800760746002
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.41955260084467705,
+            "p_none": 0.5310893568193592
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/0/missing",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.6581488847732544,
+            "p_none": 0.2534036636352539
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.04273945106681356,
+            "p_none": 0.9086108263476328
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/0/near",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.508049488067627,
+            "p_none": 0.1985616236925125
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.3052350413486739,
+            "p_none": 0.5530746129110676
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/1/call",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.4851192831993103,
+            "p_none": 0.10064676403999329
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.8716281942781046,
+            "p_none": 0.04602313183704905
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/1/missing",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.7819322943687439,
+            "p_none": 0.13976560533046722
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": false,
+            "p_best": 0.63744543396586,
+            "p_none": 0.29637563020080165
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/1/near",
+          "raw": {
+            "best": "rest_segment",
+            "act": false,
+            "none": true,
+            "p_best": 0.04927247390151024,
+            "p_none": 0.8396463394165039
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.032528406760289966,
+            "p_none": 0.928237669979233
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/2/call",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.6776494979858398,
+            "p_none": 0.13537128269672394
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.904449078846809,
+            "p_none": 0.06990418976391374
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/2/missing",
+          "raw": {
+            "best": "log_repetitions",
+            "act": true,
+            "none": false,
+            "p_best": 0.5950630903244019,
+            "p_none": 0.29883551597595215
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.18219936234282544,
+            "p_none": 0.6822764103759289
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/2/cancel",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.6584389209747314,
+            "p_none": 0.0556187629699707
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.9150567489465613,
+            "p_none": 0.03158413668872402
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/3/call",
+          "raw": {
+            "best": "look_up_move",
+            "act": false,
+            "none": true,
+            "p_best": 0.1671544909477234,
+            "p_none": 0.7010779976844788
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": false,
+            "none": false,
+            "p_best": 0.5628047522906423,
+            "p_none": 0.40189823798802105
+          },
+          "ask": true
+        },
+        {
+          "id": "fitness/3/3/missing",
+          "raw": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.0764937475323677,
+            "p_none": 0.8299455046653748
+          },
+          "fused": {
+            "best": "log_repetitions",
+            "act": false,
+            "none": true,
+            "p_best": 0.03384998471991578,
+            "p_none": 0.915399165442159
+          },
+          "ask": false
+        },
+        {
+          "id": "fitness/3/3/prohibit",
+          "raw": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.4672382175922394,
+            "p_none": 0.15747720003128052
+          },
+          "fused": {
+            "best": "look_up_move",
+            "act": true,
+            "none": false,
+            "p_best": 0.8996551740115927,
+            "p_none": 0.07248409552190872
+          },
+          "ask": false
+        }
+      ]
+    }
+  }
+}

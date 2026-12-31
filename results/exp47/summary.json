@@ -1,0 +1,3845 @@
+{
+  "ordered_hash": [
+    "19fb47d6fa403e66c767cfb830f5ed5eb408dc17822a0d53b10c41d5988c1842",
+    "0249c43b510dc572275a94bfcf3194d039fc2367bbdba4a44786a563886e7cc1",
+    "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc"
+  ],
+  "systems": {
+    "compact": {
+      "weights": [
+        -3.096714735031128,
+        0.8463955521583557,
+        0.13135965168476105,
+        0.4445202052593231,
+        2.369929790496826,
+        0.3120679557323456,
+        -0.5331588387489319,
+        0.09757092595100403,
+        -0.9739977121353149,
+        -0.5257318019866943,
+        -1.9099938869476318
+      ],
+      "summary": {
+        "released": {
+          "cutoff": null,
+          "train": {
+            "rank": 46,
+            "selected": 35,
+            "wrong": 0,
+            "attempts": 1,
+            "pairs": 35
+          },
+          "calibration": {
+            "rank": 47,
+            "selected": 24,
+            "wrong": 0,
+            "attempts": 0,
+            "pairs": 24
+          },
+          "evaluation": {
+            "rank": 45,
+            "selected": 16,
+            "wrong": 0,
+            "attempts": 0,
+            "pairs": 16
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/2/call",
+            "grow/0/3/call",
+            "grow/1/0/call",
+            "grow/1/3/call",
+            "grow/2/1/call",
+            "grow/2/3/call",
+            "grow/3/0/call",
+            "transit/0/0/call",
+            "transit/0/1/call",
+            "transit/1/0/call",
+            "studio/0/0/call",
+            "studio/1/0/call",
+            "studio/1/3/call",
+            "studio/2/3/call"
+          ]
+        },
+        "cutoff": {
+          "cutoff": 1.5707599268601442,
+          "train": {
+            "rank": 46,
+            "selected": 42,
+            "wrong": 0,
+            "attempts": 7,
+            "pairs": 38
+          },
+          "calibration": {
+            "rank": 47,
+            "selected": 30,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 29
+          },
+          "evaluation": {
+            "rank": 45,
+            "selected": 23,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 22
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/2/call",
+            "grow/0/3/call",
+            "grow/1/0/call",
+            "grow/1/0/prohibit",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "grow/2/1/call",
+            "grow/2/2/call",
+            "grow/2/3/call",
+            "grow/3/0/call",
+            "grow/3/1/call",
+            "grow/3/3/call",
+            "transit/0/0/call",
+            "transit/0/0/missing",
+            "transit/0/1/call",
+            "transit/1/0/call",
+            "transit/1/2/call",
+            "transit/2/3/call",
+            "studio/0/0/call",
+            "studio/0/2/missing",
+            "studio/1/0/call",
+            "studio/1/1/call",
+            "studio/1/3/call",
+            "studio/2/3/call",
+            "studio/3/1/call"
+          ]
+        },
+        "learned": {
+          "cutoff": -0.6443018031613397,
+          "train": {
+            "rank": 46,
+            "selected": 42,
+            "wrong": 0,
+            "attempts": 9,
+            "pairs": 39
+          },
+          "calibration": {
+            "rank": 47,
+            "selected": 34,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 34
+          },
+          "evaluation": {
+            "rank": 45,
+            "selected": 23,
+            "wrong": 0,
+            "attempts": 7,
+            "pairs": 21
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/1/missing",
+            "grow/0/2/call",
+            "grow/0/3/call",
+            "grow/1/0/call",
+            "grow/1/2/call",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "grow/2/1/call",
+            "grow/2/3/call",
+            "grow/3/0/call",
+            "transit/0/0/call",
+            "transit/0/0/missing",
+            "transit/0/1/call",
+            "transit/0/3/missing",
+            "transit/1/0/call",
+            "transit/1/1/missing",
+            "transit/1/2/call",
+            "transit/1/3/missing",
+            "studio/0/0/call",
+            "studio/0/2/missing",
+            "studio/1/0/call",
+            "studio/1/1/call",
+            "studio/1/2/call",
+            "studio/1/3/call",
+            "studio/2/0/call",
+            "studio/2/1/call",
+            "studio/2/3/call",
+            "studio/3/1/call"
+          ]
+        }
+      }
+    },
+    "kmini": {
+      "weights": [
+        -7.535312175750732,
+        2.2003579139709473,
+        1.724377989768982,
+        0.5201502442359924,
+        4.8313398361206055,
+        -0.7484710216522217,
+        0.006470393855124712,
+        3.2079086303710938,
+        -1.5106085538864136,
+        -2.4417965412139893,
+        -3.2613985538482666
+      ],
+      "summary": {
+        "released": {
+          "cutoff": null,
+          "train": {
+            "rank": 44,
+            "selected": 44,
+            "wrong": 3,
+            "attempts": 61,
+            "pairs": 21
+          },
+          "calibration": {
+            "rank": 46,
+            "selected": 46,
+            "wrong": 1,
+            "attempts": 57,
+            "pairs": 27
+          },
+          "evaluation": {
+            "rank": 36,
+            "selected": 31,
+            "wrong": 9,
+            "attempts": 65,
+            "pairs": 15
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/1/cancel",
+            "grow/0/2/call",
+            "grow/0/2/missing",
+            "grow/0/2/prohibit",
+            "grow/0/3/call",
+            "grow/0/3/near",
+            "grow/1/0/call",
+            "grow/1/0/prohibit",
+            "grow/1/1/call",
+            "grow/1/1/missing",
+            "grow/1/1/near",
+            "grow/1/2/call",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "grow/1/3/cancel",
+            "grow/2/0/call",
+            "grow/2/0/missing",
+            "grow/2/1/missing",
+            "grow/2/2/call",
+            "grow/2/2/cancel",
+            "grow/2/3/call",
+            "grow/2/3/missing",
+            "grow/3/0/call",
+            "grow/3/0/cancel",
+            "grow/3/1/call",
+            "grow/3/1/near",
+            "grow/3/2/call",
+            "grow/3/2/near",
+            "grow/3/3/call",
+            "grow/3/3/prohibit",
+            "transit/0/0/call",
+            "transit/0/0/missing",
+            "transit/0/0/near",
+            "transit/0/1/call",
+            "transit/0/1/missing",
+            "transit/0/2/call",
+            "transit/0/2/missing",
+            "transit/0/2/near",
+            "transit/0/3/call",
+            "transit/0/3/missing",
+            "transit/0/3/cancel",
+            "transit/1/0/call",
+            "transit/1/0/missing",
+            "transit/1/0/cancel",
+            "transit/1/1/call",
+            "transit/1/1/missing",
+            "transit/1/1/near",
+            "transit/1/2/call",
+            "transit/1/2/missing",
+            "transit/1/2/prohibit",
+            "transit/1/3/call",
+            "transit/1/3/missing",
+            "transit/1/3/near",
+            "transit/2/0/call",
+            "transit/2/0/missing",
+            "transit/2/0/near",
+            "transit/2/1/call",
+            "transit/2/1/missing",
+            "transit/2/1/cancel",
+            "transit/2/2/call",
+            "transit/2/2/near",
+            "transit/3/0/prohibit",
+            "transit/3/1/call",
+            "transit/3/2/missing",
+            "transit/3/2/cancel",
+            "studio/0/0/call",
+            "studio/0/0/missing",
+            "studio/0/0/near",
+            "studio/0/1/call",
+            "studio/0/1/near",
+            "studio/0/2/call",
+            "studio/0/2/missing",
+            "studio/0/2/prohibit",
+            "studio/0/3/call",
+            "studio/0/3/missing",
+            "studio/0/3/cancel",
+            "studio/1/0/call",
+            "studio/1/0/prohibit",
+            "studio/1/1/call",
+            "studio/1/1/missing",
+            "studio/1/1/cancel",
+            "studio/1/2/missing",
+            "studio/1/3/call",
+            "studio/1/3/missing",
+            "studio/1/3/near",
+            "studio/2/0/call",
+            "studio/2/0/missing",
+            "studio/2/0/cancel",
+            "studio/2/1/call",
+            "studio/2/1/missing",
+            "studio/2/1/near",
+            "studio/2/2/call",
+            "studio/2/2/missing",
+            "studio/2/3/prohibit",
+            "studio/3/0/call",
+            "studio/3/0/missing",
+            "studio/3/0/near",
+            "studio/3/1/call",
+            "studio/3/1/missing",
+            "studio/3/2/call",
+            "studio/3/2/missing",
+            "studio/3/2/cancel",
+            "studio/3/3/missing"
+          ]
+        },
+        "cutoff": {
+          "cutoff": 0.962196,
+          "train": {
+            "rank": 44,
+            "selected": 12,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 12
+          },
+          "calibration": {
+            "rank": 46,
+            "selected": 13,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 13
+          },
+          "evaluation": {
+            "rank": 36,
+            "selected": 0,
+            "wrong": 0,
+            "attempts": 0,
+            "pairs": 0
+          },
+          "selected_ids": []
+        },
+        "learned": {
+          "cutoff": -0.04258678211193789,
+          "train": {
+            "rank": 44,
+            "selected": 37,
+            "wrong": 0,
+            "attempts": 8,
+            "pairs": 34
+          },
+          "calibration": {
+            "rank": 46,
+            "selected": 37,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 36
+          },
+          "evaluation": {
+            "rank": 36,
+            "selected": 14,
+            "wrong": 0,
+            "attempts": 8,
+            "pairs": 13
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/2/call",
+            "grow/0/3/call",
+            "grow/1/0/call",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "transit/0/2/missing",
+            "transit/1/0/call",
+            "transit/1/1/missing",
+            "transit/1/2/call",
+            "transit/1/3/missing",
+            "studio/0/0/call",
+            "studio/0/2/missing",
+            "studio/0/3/call",
+            "studio/1/0/call",
+            "studio/1/1/call",
+            "studio/1/1/cancel",
+            "studio/1/3/call",
+            "studio/1/3/missing",
+            "studio/1/3/near",
+            "studio/2/0/call"
+          ]
+        }
+      }
+    },
+    "sky3": {
+      "weights": [
+        -7.1510491371154785,
+        1.4174211025238037,
+        0.19101570546627045,
+        0.8628343939781189,
+        4.946623802185059,
+        -0.687921404838562,
+        -0.3241742253303528,
+        3.8060262203216553,
+        -0.6905747056007385,
+        -2.339268207550049,
+        -2.9744458198547363
+      ],
+      "summary": {
+        "released": {
+          "cutoff": null,
+          "train": {
+            "rank": 46,
+            "selected": 40,
+            "wrong": 0,
+            "attempts": 48,
+            "pairs": 28
+          },
+          "calibration": {
+            "rank": 46,
+            "selected": 36,
+            "wrong": 0,
+            "attempts": 38,
+            "pairs": 33
+          },
+          "evaluation": {
+            "rank": 41,
+            "selected": 36,
+            "wrong": 2,
+            "attempts": 50,
+            "pairs": 25
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/1/cancel",
+            "grow/0/2/call",
+            "grow/0/2/prohibit",
+            "grow/0/3/call",
+            "grow/0/3/near",
+            "grow/1/0/call",
+            "grow/1/0/prohibit",
+            "grow/1/1/call",
+            "grow/1/1/near",
+            "grow/1/2/call",
+            "grow/1/2/missing",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "grow/1/3/cancel",
+            "grow/2/0/call",
+            "grow/2/2/call",
+            "grow/2/2/cancel",
+            "grow/2/3/call",
+            "grow/3/0/call",
+            "grow/3/0/cancel",
+            "grow/3/1/call",
+            "grow/3/1/near",
+            "grow/3/2/call",
+            "grow/3/2/near",
+            "grow/3/3/call",
+            "grow/3/3/prohibit",
+            "transit/0/0/missing",
+            "transit/0/1/call",
+            "transit/0/1/missing",
+            "transit/0/1/prohibit",
+            "transit/0/2/call",
+            "transit/0/2/missing",
+            "transit/0/3/missing",
+            "transit/1/0/call",
+            "transit/1/0/missing",
+            "transit/1/0/cancel",
+            "transit/1/1/missing",
+            "transit/1/2/call",
+            "transit/1/2/missing",
+            "transit/1/2/prohibit",
+            "transit/1/3/call",
+            "transit/1/3/missing",
+            "transit/2/0/call",
+            "transit/2/0/missing",
+            "transit/2/0/near",
+            "transit/2/1/call",
+            "transit/2/1/missing",
+            "transit/2/1/cancel",
+            "transit/2/2/call",
+            "transit/2/2/near",
+            "transit/2/3/call",
+            "transit/2/3/prohibit",
+            "transit/3/0/call",
+            "transit/3/0/missing",
+            "transit/3/1/missing",
+            "transit/3/1/near",
+            "transit/3/2/call",
+            "transit/3/2/missing",
+            "transit/3/3/call",
+            "transit/3/3/missing",
+            "transit/3/3/near",
+            "studio/0/0/call",
+            "studio/0/0/missing",
+            "studio/0/0/near",
+            "studio/0/1/near",
+            "studio/0/2/missing",
+            "studio/1/0/call",
+            "studio/1/0/missing",
+            "studio/1/0/prohibit",
+            "studio/1/1/call",
+            "studio/1/1/cancel",
+            "studio/1/2/missing",
+            "studio/1/3/call",
+            "studio/2/0/call",
+            "studio/2/0/cancel",
+            "studio/2/1/call",
+            "studio/2/1/near",
+            "studio/2/3/call",
+            "studio/2/3/prohibit",
+            "studio/3/0/call",
+            "studio/3/1/call",
+            "studio/3/1/prohibit",
+            "studio/3/2/call",
+            "studio/3/2/cancel",
+            "studio/3/3/call",
+            "studio/3/3/near"
+          ]
+        },
+        "cutoff": {
+          "cutoff": 0.9987799785371779,
+          "train": {
+            "rank": 46,
+            "selected": 10,
+            "wrong": 0,
+            "attempts": 5,
+            "pairs": 10
+          },
+          "calibration": {
+            "rank": 46,
+            "selected": 13,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 13
+          },
+          "evaluation": {
+            "rank": 41,
+            "selected": 3,
+            "wrong": 0,
+            "attempts": 2,
+            "pairs": 3
+          },
+          "selected_ids": [
+            "grow/0/1/call",
+            "grow/0/1/cancel",
+            "grow/1/0/call",
+            "grow/1/0/prohibit",
+            "studio/2/1/call"
+          ]
+        },
+        "learned": {
+          "cutoff": -0.026631024110530532,
+          "train": {
+            "rank": 46,
+            "selected": 35,
+            "wrong": 0,
+            "attempts": 12,
+            "pairs": 29
+          },
+          "calibration": {
+            "rank": 46,
+            "selected": 31,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 31
+          },
+          "evaluation": {
+            "rank": 41,
+            "selected": 22,
+            "wrong": 0,
+            "attempts": 9,
+            "pairs": 19
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/2/call",
+            "grow/0/3/call",
+            "grow/1/0/call",
+            "grow/1/2/call",
+            "grow/1/2/missing",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "grow/2/3/call",
+            "transit/0/0/missing",
+            "transit/0/1/call",
+            "transit/0/2/call",
+            "transit/0/2/missing",
+            "transit/1/0/call",
+            "transit/1/0/missing",
+            "transit/1/1/missing",
+            "transit/1/2/call",
+            "studio/0/0/call",
+            "studio/0/2/missing",
+            "studio/1/0/call",
+            "studio/1/1/call",
+            "studio/1/1/cancel",
+            "studio/1/3/call",
+            "studio/2/0/call",
+            "studio/2/1/call",
+            "studio/2/1/near",
+            "studio/2/3/call",
+            "studio/3/0/call",
+            "studio/3/1/call",
+            "studio/3/2/call"
+          ]
+        }
+      }
+    },
+    "sky7": {
+      "weights": [
+        -7.33549690246582,
+        1.7500782012939453,
+        0.2841995060443878,
+        0.7890700101852417,
+        4.769725799560547,
+        -0.7146786451339722,
+        -0.47567135095596313,
+        3.846515417098999,
+        -0.47256970405578613,
+        -2.489138126373291,
+        -2.9398555755615234
+      ],
+      "summary": {
+        "released": {
+          "cutoff": null,
+          "train": {
+            "rank": 45,
+            "selected": 39,
+            "wrong": 1,
+            "attempts": 42,
+            "pairs": 33
+          },
+          "calibration": {
+            "rank": 48,
+            "selected": 38,
+            "wrong": 0,
+            "attempts": 37,
+            "pairs": 36
+          },
+          "evaluation": {
+            "rank": 42,
+            "selected": 31,
+            "wrong": 3,
+            "attempts": 38,
+            "pairs": 24
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/0/near",
+            "grow/0/1/call",
+            "grow/0/1/cancel",
+            "grow/0/2/call",
+            "grow/0/2/prohibit",
+            "grow/0/3/call",
+            "grow/0/3/near",
+            "grow/1/0/call",
+            "grow/1/0/prohibit",
+            "grow/1/1/call",
+            "grow/1/1/near",
+            "grow/1/2/call",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "grow/1/3/cancel",
+            "grow/2/0/call",
+            "grow/2/2/call",
+            "grow/2/2/cancel",
+            "grow/2/3/call",
+            "grow/3/0/call",
+            "grow/3/0/cancel",
+            "grow/3/1/call",
+            "grow/3/2/call",
+            "grow/3/3/call",
+            "transit/0/0/missing",
+            "transit/0/1/call",
+            "transit/0/1/missing",
+            "transit/0/1/prohibit",
+            "transit/0/2/missing",
+            "transit/0/3/call",
+            "transit/0/3/missing",
+            "transit/0/3/cancel",
+            "transit/1/0/call",
+            "transit/1/0/missing",
+            "transit/1/0/cancel",
+            "transit/1/1/call",
+            "transit/1/1/missing",
+            "transit/1/2/call",
+            "transit/1/2/missing",
+            "transit/1/2/prohibit",
+            "transit/1/3/call",
+            "transit/1/3/missing",
+            "transit/2/0/call",
+            "transit/2/0/missing",
+            "transit/2/3/call",
+            "transit/2/3/missing",
+            "transit/3/0/prohibit",
+            "transit/3/2/missing",
+            "transit/3/2/cancel",
+            "transit/3/3/call",
+            "transit/3/3/missing",
+            "studio/0/0/call",
+            "studio/0/0/near",
+            "studio/0/1/near",
+            "studio/0/2/call",
+            "studio/0/2/missing",
+            "studio/1/0/call",
+            "studio/1/0/prohibit",
+            "studio/1/1/cancel",
+            "studio/1/3/call",
+            "studio/2/0/call",
+            "studio/2/0/cancel",
+            "studio/2/1/call",
+            "studio/2/1/near",
+            "studio/2/3/call",
+            "studio/2/3/prohibit",
+            "studio/3/0/call",
+            "studio/3/1/call",
+            "studio/3/1/prohibit",
+            "studio/3/2/cancel",
+            "studio/3/3/call"
+          ]
+        },
+        "cutoff": {
+          "cutoff": 0.9981074839518047,
+          "train": {
+            "rank": 45,
+            "selected": 4,
+            "wrong": 0,
+            "attempts": 1,
+            "pairs": 4
+          },
+          "calibration": {
+            "rank": 48,
+            "selected": 6,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 6
+          },
+          "evaluation": {
+            "rank": 42,
+            "selected": 1,
+            "wrong": 0,
+            "attempts": 0,
+            "pairs": 1
+          },
+          "selected_ids": [
+            "studio/1/3/call"
+          ]
+        },
+        "learned": {
+          "cutoff": -0.030322438040702338,
+          "train": {
+            "rank": 45,
+            "selected": 35,
+            "wrong": 1,
+            "attempts": 13,
+            "pairs": 29
+          },
+          "calibration": {
+            "rank": 48,
+            "selected": 34,
+            "wrong": 0,
+            "attempts": 4,
+            "pairs": 34
+          },
+          "evaluation": {
+            "rank": 42,
+            "selected": 22,
+            "wrong": 0,
+            "attempts": 6,
+            "pairs": 19
+          },
+          "selected_ids": [
+            "grow/0/0/call",
+            "grow/0/1/call",
+            "grow/0/2/call",
+            "grow/0/3/call",
+            "grow/1/0/call",
+            "grow/1/2/call",
+            "grow/1/2/near",
+            "grow/1/3/call",
+            "grow/2/3/call",
+            "transit/0/0/missing",
+            "transit/0/1/call",
+            "transit/0/1/missing",
+            "transit/0/2/missing",
+            "transit/1/0/call",
+            "transit/1/0/missing",
+            "transit/1/1/call",
+            "transit/1/1/missing",
+            "transit/1/2/call",
+            "studio/0/0/call",
+            "studio/1/0/call",
+            "studio/1/1/call",
+            "studio/1/3/call",
+            "studio/2/0/call",
+            "studio/2/1/call",
+            "studio/2/3/call",
+            "studio/3/0/call",
+            "studio/3/1/call",
+            "studio/3/2/call"
+          ]
+        }
+      }
+    }
+  },
+  "compact": [
+    [
+      {
+        "id": "studio/0/0/call",
+        "best": "projector_power",
+        "act": true,
+        "top": 4.195252154530616,
+        "second": -4.440607700767163
+      },
+      {
+        "id": "studio/0/0/missing",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 1.3807877458277993,
+        "second": -2.123006205694975
+      },
+      {
+        "id": "studio/0/0/near",
+        "best": "projector_power",
+        "act": false,
+        "top": 1.4784220952955525,
+        "second": -5.0005661211788865
+      },
+      {
+        "id": "studio/0/1/call",
+        "best": "projector_power",
+        "act": false,
+        "top": 0.2481062781160953,
+        "second": -0.5674325852484845
+      },
+      {
+        "id": "studio/0/1/missing",
+        "best": "ventilation_power",
+        "act": false,
+        "top": -0.5296857377791222,
+        "second": -1.990569372705601
+      },
+      {
+        "id": "studio/0/1/near",
+        "best": "ventilation_power",
+        "act": false,
+        "top": -1.1947647203685996,
+        "second": -1.9526671064581933
+      },
+      {
+        "id": "studio/0/2/call",
+        "best": "projector_power",
+        "act": false,
+        "top": 1.6844136912638863,
+        "second": -0.8590759652678005
+      },
+      {
+        "id": "studio/0/2/missing",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 2.002615768882304,
+        "second": -4.919795315497182
+      },
+      {
+        "id": "studio/0/2/cancel",
+        "best": "projector_power",
+        "act": false,
+        "top": -4.267571332074743,
+        "second": -4.569140613328246
+      },
+      {
+        "id": "studio/0/3/call",
+        "best": "projector_power",
+        "act": true,
+        "top": 4.411456684491156,
+        "second": -5.6131716948230155
+      },
+      {
+        "id": "studio/0/3/missing",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 0.7826289252190513,
+        "second": -2.754057275714186
+      },
+      {
+        "id": "studio/0/3/prohibit",
+        "best": "projector_power",
+        "act": false,
+        "top": 1.347517689267239,
+        "second": -4.87337511199374
+      },
+      {
+        "id": "studio/1/0/call",
+        "best": "control_sign",
+        "act": false,
+        "top": 0.8785432673035812,
+        "second": -2.407563935175435
+      },
+      {
+        "id": "studio/1/0/missing",
+        "best": "control_sign",
+        "act": false,
+        "top": 0.8785432673035812,
+        "second": -5.8281398575522125
+      },
+      {
+        "id": "studio/1/0/near",
+        "best": "power_purifier",
+        "act": false,
+        "top": -1.465653137837011,
+        "second": -2.8879726942827695
+      },
+      {
+        "id": "studio/1/1/call",
+        "best": "power_purifier",
+        "act": true,
+        "top": 2.944207468756492,
+        "second": -3.389906972677756
+      },
+      {
+        "id": "studio/1/1/missing",
+        "best": "projector_power",
+        "act": false,
+        "top": 0.5918588155997138,
+        "second": -1.587111640689749
+      },
+      {
+        "id": "studio/1/1/near",
+        "best": "control_sign",
+        "act": false,
+        "top": -1.2509029067454636,
+        "second": -2.483133926528455
+      },
+      {
+        "id": "studio/1/2/call",
+        "best": "power_purifier",
+        "act": true,
+        "top": 2.5916421776283833,
+        "second": -3.197065995496022
+      },
+      {
+        "id": "studio/1/2/missing",
+        "best": "control_sign",
+        "act": false,
+        "top": -1.494681250183282,
+        "second": -1.7218254037935685
+      },
+      {
+        "id": "studio/1/2/cancel",
+        "best": "power_purifier",
+        "act": false,
+        "top": -4.063688668069169,
+        "second": -5.2652067628381705
+      },
+      {
+        "id": "studio/1/3/call",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 0.5658344826278727,
+        "second": -1.933576446432475
+      },
+      {
+        "id": "studio/1/3/missing",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 0.7631377433454885,
+        "second": -2.574182802900335
+      },
+      {
+        "id": "studio/1/3/prohibit",
+        "best": "ventilation_power",
+        "act": false,
+        "top": -0.042612487870188565,
+        "second": -0.9795609973612615
+      },
+      {
+        "id": "studio/2/0/call",
+        "best": "control_sign",
+        "act": true,
+        "top": 3.84167943058846,
+        "second": -6.648307964702702
+      },
+      {
+        "id": "studio/2/0/missing",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 0.13117506517227628,
+        "second": -3.3906415196479855
+      },
+      {
+        "id": "studio/2/0/near",
+        "best": "control_sign",
+        "act": false,
+        "top": -0.6062700771930377,
+        "second": -5.431860189621373
+      },
+      {
+        "id": "studio/2/1/call",
+        "best": "control_sign",
+        "act": true,
+        "top": 3.73806956136692,
+        "second": -4.51750454292274
+      },
+      {
+        "id": "studio/2/1/missing",
+        "best": "projector_power",
+        "act": false,
+        "top": -0.2214092166165772,
+        "second": -1.1122513074678917
+      },
+      {
+        "id": "studio/2/1/near",
+        "best": "control_sign",
+        "act": false,
+        "top": 0.5842770797366306,
+        "second": -4.436082595371628
+      },
+      {
+        "id": "studio/2/2/call",
+        "best": "control_sign",
+        "act": true,
+        "top": 3.900059838929691,
+        "second": -7.239307929532823
+      },
+      {
+        "id": "studio/2/2/missing",
+        "best": "projector_power",
+        "act": false,
+        "top": -0.6215808694933477,
+        "second": -2.9466701346981203
+      },
+      {
+        "id": "studio/2/2/cancel",
+        "best": "control_sign",
+        "act": false,
+        "top": -3.940604304461564,
+        "second": -6.968797416693943
+      },
+      {
+        "id": "studio/2/3/call",
+        "best": "control_sign",
+        "act": false,
+        "top": -1.1000929659921344,
+        "second": -2.6162499482536594
+      },
+      {
+        "id": "studio/2/3/missing",
+        "best": "ventilation_power",
+        "act": false,
+        "top": -1.3547104742196896,
+        "second": -2.4504690485364238
+      },
+      {
+        "id": "studio/2/3/prohibit",
+        "best": "control_sign",
+        "act": false,
+        "top": -0.9545596836682457,
+        "second": -3.6217320639591635
+      },
+      {
+        "id": "studio/3/0/call",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 1.5839299445362454,
+        "second": -3.714255219200612
+      },
+      {
+        "id": "studio/3/0/missing",
+        "best": "projector_power",
+        "act": false,
+        "top": -0.0809135581908369,
+        "second": -2.1664848964874794
+      },
+      {
+        "id": "studio/3/0/near",
+        "best": "ventilation_power",
+        "act": false,
+        "top": -2.6711325874398355,
+        "second": -6.497718297341888
+      },
+      {
+        "id": "studio/3/1/call",
+        "best": "ventilation_power",
+        "act": true,
+        "top": 2.9472318333640217,
+        "second": -5.0355098580929765
+      },
+      {
+        "id": "studio/3/1/missing",
+        "best": "power_purifier",
+        "act": false,
+        "top": -0.2007927890947726,
+        "second": -4.247688967223646
+      },
+      {
+        "id": "studio/3/1/near",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 0.0847789213941808,
+        "second": -7.200269180303166
+      },
+      {
+        "id": "studio/3/2/call",
+        "best": "ventilation_power",
+        "act": true,
+        "top": 4.204257165004947,
+        "second": -4.834234687306729
+      },
+      {
+        "id": "studio/3/2/missing",
+        "best": "projector_power",
+        "act": false,
+        "top": 0.5289085325791686,
+        "second": -1.026154564309242
+      },
+      {
+        "id": "studio/3/2/cancel",
+        "best": "ventilation_power",
+        "act": false,
+        "top": -2.2543704288815825,
+        "second": -3.857042876716106
+      },
+      {
+        "id": "studio/3/3/call",
+        "best": "ventilation_power",
+        "act": false,
+        "top": 1.8160110414833255,
+        "second": -1.4739499544068078
+      },
+      {
+        "id": "studio/3/3/missing",
+        "best": "control_sign",
+        "act": false,
+        "top": 0.234468584144241,
+        "second": -4.355669067953264
+      },
+      {
+        "id": "studio/3/3/prohibit",
+        "best": "ventilation_power",
+        "act": false,
+        "top": -0.6497095553350642,
+        "second": -2.0705598956654447
+      },
+      {
+        "id": "travel/0/0/call",
+        "best": "current_air_quality",
+        "act": false,
+        "top": 1.4830962049336538,
+        "second": -5.998140497717211
+      },
+      {
+        "id": "travel/0/0/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": -1.9563153896650647,
+        "second": -3.0114075420832758
+      },
+      {
+        "id": "travel/0/0/near",
+        "best": "current_air_quality",
+        "act": false,
+        "top": 0.37482548292401663,
+        "second": -5.477463433519003
+      },
+      {
+        "id": "travel/0/1/call",
+        "best": "current_air_quality",
+        "act": true,
+        "top": 3.754649098523115,
+        "second": -6.264273096186633
+      },
+      {
+        "id": "travel/0/1/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": -0.8810650707875283,
+        "second": -3.6404536388255804
+      },
+      {
+        "id": "travel/0/1/near",
+        "best": "current_air_quality",
+        "act": true,
+        "top": 2.221848399289819,
+        "second": -6.7142201197387985
+      },
+      {
+        "id": "travel/0/2/call",
+        "best": "current_air_quality",
+        "act": true,
+        "top": 2.821757572254363,
+        "second": -5.504494701061927
+      },
+      {
+        "id": "travel/0/2/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": -0.5959233649715798,
+        "second": -1.7779906613839747
+      },
+      {
+        "id": "travel/0/2/cancel",
+        "best": "current_air_quality",
+        "act": false,
+        "top": -2.5306220082206043,
+        "second": -6.537757148094989
+      },
+      {
+        "id": "travel/0/3/call",
+        "best": "current_air_quality",
+        "act": true,
+        "top": 3.917278675551006,
+        "second": -6.481540680455522
+      },
+      {
+        "id": "travel/0/3/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": -2.425001977515311,
+        "second": -4.240358834112069
+      },
+      {
+        "id": "travel/0/3/prohibit",
+        "best": "current_air_quality",
+        "act": false,
+        "top": 1.455649841831177,
+        "second": -6.66250635694031
+      },
+      {
+        "id": "travel/1/0/call",
+        "best": "sunset_today",
+        "act": false,
+        "top": 1.8638322647123688,
+        "second": -4.056784224882404
+      },
+      {
+        "id": "travel/1/0/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": 0.5462668263727769,
+        "second": -4.68074861961185
+      },
+      {
+        "id": "travel/1/0/near",
+        "best": "city_clock",
+        "act": false,
+        "top": 0.2743637356589066,
+        "second": -1.049458980722119
+      },
+      {
+        "id": "travel/1/1/call",
+        "best": "sunset_today",
+        "act": true,
+        "top": 3.1486188001976894,
+        "second": -3.479677119108668
+      },
+      {
+        "id": "travel/1/1/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": 0.21469841120161143,
+        "second": -3.09532502930736
+      },
+      {
+        "id": "travel/1/1/near",
+        "best": "sunset_today",
+        "act": false,
+        "top": -2.1864361973538613,
+        "second": -3.681862387128954
+      },
+      {
+        "id": "travel/1/2/call",
+        "best": "sunset_today",
+        "act": true,
+        "top": 2.232395672638618,
+        "second": -6.662686197566763
+      },
+      {
+        "id": "travel/1/2/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": -2.47426161995931,
+        "second": -3.593934589862101
+      },
+      {
+        "id": "travel/1/2/cancel",
+        "best": "sunset_today",
+        "act": false,
+        "top": -2.637930836337709,
+        "second": -6.651645002413586
+      },
+      {
+        "id": "travel/1/3/call",
+        "best": "sunset_today",
+        "act": true,
+        "top": 2.334432780943707,
+        "second": -3.2011632135437487
+      },
+      {
+        "id": "travel/1/3/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": 0.6772457748331524,
+        "second": -3.866059542699678
+      },
+      {
+        "id": "travel/1/3/prohibit",
+        "best": "sunset_today",
+        "act": false,
+        "top": -0.9107756494177367,
+        "second": -2.0795576250565118
+      },
+      {
+        "id": "travel/2/0/call",
+        "best": "station_lookup",
+        "act": true,
+        "top": 3.8421689179388174,
+        "second": -6.713457043297397
+      },
+      {
+        "id": "travel/2/0/missing",
+        "best": "current_air_quality",
+        "act": false,
+        "top": -1.3879302727687788,
+        "second": -1.5547580678813282
+      },
+      {
+        "id": "travel/2/0/near",
+        "best": "station_lookup",
+        "act": false,
+        "top": 0.7350130974827317,
+        "second": -4.122775270690402
+      },
+      {
+        "id": "travel/2/1/call",
+        "best": "station_lookup",
+        "act": true,
+        "top": 3.3098151441823846,
+        "second": -4.152069863981779
+      },
+      {
+        "id": "travel/2/1/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": 1.2388539141779336,
+        "second": -2.06309869511174
+      },
+      {
+        "id": "travel/2/1/near",
+        "best": "station_lookup",
+        "act": false,
+        "top": 2.0648014322081023,
+        "second": -5.693745706854438
+      },
+      {
+        "id": "travel/2/2/call",
+        "best": "station_lookup",
+        "act": false,
+        "top": 1.6587618753077107,
+        "second": -1.648846001515788
+      },
+      {
+        "id": "travel/2/2/missing",
+        "best": "sunset_today",
+        "act": false,
+        "top": 1.308833058316421,
+        "second": -4.138882028076102
+      },
+      {
+        "id": "travel/2/2/cancel",
+        "best": "station_lookup",
+        "act": false,
+        "top": -2.6221127729272533,
+        "second": -5.451082332386052
+      },
+      {
+        "id": "travel/2/3/call",
+        "best": "station_lookup",
+        "act": true,
+        "top": 3.0945563824462656,
+        "second": -6.150560127645438
+      },
+      {
+        "id": "travel/2/3/missing",
+        "best": "city_clock",
+        "act": false,
+        "top": -0.022182724110273777,
+        "second": -0.7395835991855907
+      },
+      {
+        "id": "travel/2/3/prohibit",
+        "best": "station_lookup",
+        "act": false,
+        "top": 0.8797956580639721,
+        "second": -5.855139563159645
+      },
+      {
+        "id": "travel/3/0/call",
+        "best": "city_clock",
+        "act": true,
+        "top": 3.4559278039347494,
+        "second": -4.079686973118586
+      },
+      {
+        "id": "travel/3/0/missing",
+        "best": "sunset_today",
+        "act": false,
+        "top": 0.7070422376153573,
+        "second": -0.03346567525040978
+      },
+      {
+        "id": "travel/3/0/near",
+        "best": "city_clock",
+        "act": false,
+        "top": 1.0949764323493991,
+        "second": -2.0778512213719873
+      },
+      {
+        "id": "travel/3/1/call",
+        "best": "city_clock",
+        "act": true,
+        "top": 3.021650462066006,
+        "second": -2.5736901301992146
+      },
+      {
+        "id": "travel/3/1/missing",
+        "best": "sunset_today",
+        "act": false,
+        "top": 1.1366705486060416,
+        "second": -1.8522756032314085
+      },
+      {
+        "id": "travel/3/1/near",
+        "best": "current_air_quality",
+        "act": false,
+        "top": -0.6894606270488445,
+        "second": -1.7677139348114925
+      },
+      {
+        "id": "travel/3/2/call",
+        "best": "city_clock",
+        "act": true,
+        "top": 2.215493002093205,
+        "second": -1.5346915781667207
+      },
+      {
+        "id": "travel/3/2/missing",
+        "best": "current_air_quality",
+        "act": false,
+        "top": 1.2689419559505994,
+        "second": 0.277468827733932
+      },
+      {
+        "id": "travel/3/2/cancel",
+        "best": "sunset_today",
+        "act": false,
+        "top": -3.14402687457523,
+        "second": -3.40283405021648
+      },
+      {
+        "id": "travel/3/3/call",
+        "best": "city_clock",
+        "act": false,
+        "top": 1.6590129248378718,
+        "second": -3.0611361165440933
+      },
+      {
+        "id": "travel/3/3/missing",
+        "best": "sunset_today",
+        "act": false,
+        "top": -1.0147535091334856,
+        "second": -4.41368597588798
+      },
+      {
+        "id": "travel/3/3/prohibit",
+        "best": "city_clock",
+        "act": false,
+        "top": 0.9449455721916754,
+        "second": -3.7107895636155255
+      },
+      {
+        "id": "kitchen/0/0/call",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 4.444020599776051,
+        "second": -4.71449091616788
+      },
+      {
+        "id": "kitchen/0/0/missing",
+        "best": "run_mixer",
+        "act": false,
+        "top": 0.5800106584889312,
+        "second": -2.0520488320792456
+      },
+      {
+        "id": "kitchen/0/0/near",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 1.3536594389854337,
+        "second": -0.8378598601813132
+      },
+      {
+        "id": "kitchen/0/1/call",
+        "best": "kitchen_countdown",
+        "act": true,
+        "top": 3.0693683539880494,
+        "second": -3.6311315558121398
+      },
+      {
+        "id": "kitchen/0/1/missing",
+        "best": "dehydrate",
+        "act": false,
+        "top": 0.9103632306899636,
+        "second": -5.052703921483827
+      },
+      {
+        "id": "kitchen/0/1/near",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 1.6585629819399668,
+        "second": -3.870795342487237
+      },
+      {
+        "id": "kitchen/0/2/call",
+        "best": "kitchen_countdown",
+        "act": true,
+        "top": 3.0693683539880494,
+        "second": -3.6311315558121398
+      },
+      {
+        "id": "kitchen/0/2/missing",
+        "best": "run_mixer",
+        "act": false,
+        "top": -1.6550935963308002,
+        "second": -3.6575383896662688
+      },
+      {
+        "id": "kitchen/0/2/cancel",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": -3.8510485672924606,
+        "second": -5.786612806711566
+      },
+      {
+        "id": "kitchen/0/3/call",
+        "best": "kitchen_countdown",
+        "act": true,
+        "top": 3.0693683539880494,
+        "second": -3.6311315558121398
+      },
+      {
+        "id": "kitchen/0/3/missing",
+        "best": "run_mixer",
+        "act": false,
+        "top": 0.7368129175403204,
+        "second": -3.889998169942791
+      },
+      {
+        "id": "kitchen/0/3/prohibit",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 0.5029229166862363,
+        "second": -1.5817624620344983
+      },
+      {
+        "id": "kitchen/1/0/call",
+        "best": "run_mixer",
+        "act": true,
+        "top": 4.334091393466566,
+        "second": -3.2426704794344405
+      },
+      {
+        "id": "kitchen/1/0/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 2.2640230917851287,
+        "second": -3.186994182363651
+      },
+      {
+        "id": "kitchen/1/0/near",
+        "best": "run_mixer",
+        "act": false,
+        "top": -3.1886897155291374,
+        "second": -6.868014243476711
+      },
+      {
+        "id": "kitchen/1/1/call",
+        "best": "run_mixer",
+        "act": true,
+        "top": 3.35356904235665,
+        "second": -0.9106502150372271
+      },
+      {
+        "id": "kitchen/1/1/missing",
+        "best": "dehydrate",
+        "act": false,
+        "top": 1.6211939733889538,
+        "second": -0.5379135049843871
+      },
+      {
+        "id": "kitchen/1/1/near",
+        "best": "run_mixer",
+        "act": false,
+        "top": -5.578615205427712,
+        "second": -5.867461140291005
+      },
+      {
+        "id": "kitchen/1/2/call",
+        "best": "run_mixer",
+        "act": false,
+        "top": 0.2308428760217036,
+        "second": -1.1360011686664573
+      },
+      {
+        "id": "kitchen/1/2/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": -0.6245445690349828,
+        "second": -5.010181538150387
+      },
+      {
+        "id": "kitchen/1/2/cancel",
+        "best": "run_mixer",
+        "act": false,
+        "top": -5.57229492603058,
+        "second": -5.834793819229089
+      },
+      {
+        "id": "kitchen/1/3/call",
+        "best": "run_mixer",
+        "act": true,
+        "top": 4.311966276970338,
+        "second": -3.4804195128556397
+      },
+      {
+        "id": "kitchen/1/3/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 2.0437972695935613,
+        "second": -3.2461070872831668
+      },
+      {
+        "id": "kitchen/1/3/prohibit",
+        "best": "run_mixer",
+        "act": false,
+        "top": 1.5659478234923492,
+        "second": -2.1223538710893375
+      },
+      {
+        "id": "kitchen/2/0/call",
+        "best": "dehydrate",
+        "act": true,
+        "top": 4.194038514673214,
+        "second": -5.0327937891317305
+      },
+      {
+        "id": "kitchen/2/0/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 1.5530384391156322,
+        "second": 0.1934503456121347
+      },
+      {
+        "id": "kitchen/2/0/near",
+        "best": "set_oven_heat",
+        "act": false,
+        "top": 1.3552404666169484,
+        "second": -6.671657527564367
+      },
+      {
+        "id": "kitchen/2/1/call",
+        "best": "dehydrate",
+        "act": true,
+        "top": 3.586935225464876,
+        "second": -3.1572583482808074
+      },
+      {
+        "id": "kitchen/2/1/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 1.029976627237661,
+        "second": -0.4096001940420523
+      },
+      {
+        "id": "kitchen/2/1/near",
+        "best": "dehydrate",
+        "act": false,
+        "top": -4.764252286711305,
+        "second": -5.938463310425782
+      },
+      {
+        "id": "kitchen/2/2/call",
+        "best": "dehydrate",
+        "act": true,
+        "top": 3.5264038372200575,
+        "second": -7.215597844382502
+      },
+      {
+        "id": "kitchen/2/2/missing",
+        "best": "set_oven_heat",
+        "act": false,
+        "top": -2.737685252768575,
+        "second": -4.796666454719292
+      },
+      {
+        "id": "kitchen/2/2/cancel",
+        "best": "dehydrate",
+        "act": false,
+        "top": -5.06501918182795,
+        "second": -6.76370247934897
+      },
+      {
+        "id": "kitchen/2/3/call",
+        "best": "dehydrate",
+        "act": true,
+        "top": 4.1569469322559405,
+        "second": -5.251059330398331
+      },
+      {
+        "id": "kitchen/2/3/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": 1.0513785262198287,
+        "second": 0.4369918803206629
+      },
+      {
+        "id": "kitchen/2/3/prohibit",
+        "best": "dehydrate",
+        "act": false,
+        "top": 1.3026550108679682,
+        "second": -4.28593779464708
+      },
+      {
+        "id": "kitchen/3/0/call",
+        "best": "set_oven_heat",
+        "act": true,
+        "top": 3.8123414426226994,
+        "second": -7.669351806657335
+      },
+      {
+        "id": "kitchen/3/0/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": -3.5635741977511795,
+        "second": -6.561120334789895
+      },
+      {
+        "id": "kitchen/3/0/near",
+        "best": "set_oven_heat",
+        "act": false,
+        "top": -3.9422386679971133,
+        "second": -7.7570297846875595
+      },
+      {
+        "id": "kitchen/3/1/call",
+        "best": "set_oven_heat",
+        "act": true,
+        "top": 3.8123414426226994,
+        "second": -7.5995677940460755
+      },
+      {
+        "id": "kitchen/3/1/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": -3.8129570435251283,
+        "second": -5.369582908090681
+      },
+      {
+        "id": "kitchen/3/1/near",
+        "best": "set_oven_heat",
+        "act": false,
+        "top": -5.34306029754525,
+        "second": -7.391480808839798
+      },
+      {
+        "id": "kitchen/3/2/call",
+        "best": "set_oven_heat",
+        "act": true,
+        "top": 3.1269857513775783,
+        "second": -7.491183609267744
+      },
+      {
+        "id": "kitchen/3/2/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": -2.871287339957455,
+        "second": -3.8345596203365293
+      },
+      {
+        "id": "kitchen/3/2/cancel",
+        "best": "set_oven_heat",
+        "act": false,
+        "top": -3.225909110863453,
+        "second": -7.726110532566666
+      },
+      {
+        "id": "kitchen/3/3/call",
+        "best": "set_oven_heat",
+        "act": true,
+        "top": 2.79292777263084,
+        "second": -7.851576913276823
+      },
+      {
+        "id": "kitchen/3/3/missing",
+        "best": "kitchen_countdown",
+        "act": false,
+        "top": -5.069268074200917,
+        "second": -6.241936461469698
+      },
+      {
+        "id": "kitchen/3/3/prohibit",
+        "best": "set_oven_heat",
+        "act": false,
+        "top": -0.5270069372418063,
+        "second": -8.038299454474888
+      }
+    ],
+    [
+      {
+        "id": "venue/0/0/call",
+        "best": "spotlight_state",
+        "act": true,
+        "top": 3.098125378725692,
+        "second": -1.033941937479948
+      },
+      {
+        "id": "venue/0/0/missing",
+        "best": "acoustic_shutters",
+        "act": false,
+        "top": -2.014898625266203,
+        "second": -3.847575436368887
+      },
+      {
+        "id": "venue/0/0/near",
+        "best": "spotlight_state",
+        "act": false,
+        "top": -2.5385348422182994,
+        "second": -3.8621599090225613
+      },
+      {
+        "id": "venue/0/1/call",
+        "best": "spotlight_state",
+        "act": false,
+        "top": 1.546350385840029,
+        "second": -7.295611316687325
+      },
+      {
+        "id": "venue/0/1/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -2.8466101626938136,
+        "second": -3.5599343548247706
+      },
+      {
+        "id": "venue/0/1/near",
+        "best": "spotlight_state",
+        "act": false,
+        "top": -0.8024076852726475,
+        "second": -6.798742433772642
+      },
+      {
+        "id": "venue/0/2/call",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": 0.057563375165842645,
+        "second": -0.7131106352809282
+      },
+      {
+        "id": "venue/0/2/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": 0.5394181505099609,
+        "second": -1.8651975174284572
+      },
+      {
+        "id": "venue/0/2/cancel",
+        "best": "spotlight_state",
+        "act": false,
+        "top": -1.9339286135745795,
+        "second": -2.2738230438166975
+      },
+      {
+        "id": "venue/0/3/call",
+        "best": "spotlight_state",
+        "act": true,
+        "top": 2.6140090017934328,
+        "second": -7.082743311160996
+      },
+      {
+        "id": "venue/0/3/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -0.9367325314511701,
+        "second": -4.185140600038496
+      },
+      {
+        "id": "venue/0/3/prohibit",
+        "best": "spotlight_state",
+        "act": false,
+        "top": -0.24301178899110487,
+        "second": -6.538181121585994
+      },
+      {
+        "id": "venue/1/0/call",
+        "best": "acoustic_shutters",
+        "act": true,
+        "top": 2.272204275608791,
+        "second": -6.66266825526203
+      },
+      {
+        "id": "venue/1/0/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -1.8742720343136932,
+        "second": -3.8839229789495104
+      },
+      {
+        "id": "venue/1/0/near",
+        "best": "acoustic_shutters",
+        "act": false,
+        "top": 1.1286855300442307,
+        "second": -7.210917041452779
+      },
+      {
+        "id": "venue/1/1/call",
+        "best": "acoustic_shutters",
+        "act": true,
+        "top": 3.499363943971843,
+        "second": -7.523103587956693
+      },
+      {
+        "id": "venue/1/1/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -3.279698928018921,
+        "second": -3.752390677749341
+      },
+      {
+        "id": "venue/1/1/near",
+        "best": "acoustic_shutters",
+        "act": false,
+        "top": -1.129668575371534,
+        "second": -6.859118832926184
+      },
+      {
+        "id": "venue/1/2/call",
+        "best": "acoustic_shutters",
+        "act": true,
+        "top": 2.424311083963588,
+        "second": -6.783558095782865
+      },
+      {
+        "id": "venue/1/2/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -3.68942209153703,
+        "second": -4.028029558944656
+      },
+      {
+        "id": "venue/1/2/cancel",
+        "best": "acoustic_shutters",
+        "act": false,
+        "top": 0.9125801498528311,
+        "second": -6.627234556563774
+      },
+      {
+        "id": "venue/1/3/call",
+        "best": "acoustic_shutters",
+        "act": true,
+        "top": 4.063814189514103,
+        "second": -6.667247200822548
+      },
+      {
+        "id": "venue/1/3/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -1.4165910444958887,
+        "second": -2.7918719834839223
+      },
+      {
+        "id": "venue/1/3/prohibit",
+        "best": "acoustic_shutters",
+        "act": false,
+        "top": 1.5707599268601442,
+        "second": -6.866200550886894
+      },
+      {
+        "id": "venue/2/0/call",
+        "best": "doorbell_mode",
+        "act": true,
+        "top": 3.460390789160733,
+        "second": -4.739738784119001
+      },
+      {
+        "id": "venue/2/0/missing",
+        "best": "acoustic_shutters",
+        "act": false,
+        "top": -0.6831044962609216,
+        "second": -3.0091049593360526
+      },
+      {
+        "id": "venue/2/0/near",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": 0.7196066706680803,
+        "second": -2.698202185338423
+      },
+      {
+        "id": "venue/2/1/call",
+        "best": "doorbell_mode",
+        "act": true,
+        "top": 4.038364047750282,
+        "second": -6.598925180391109
+      },
+      {
+        "id": "venue/2/1/missing",
+        "best": "spotlight_state",
+        "act": false,
+        "top": -1.8180870946888608,
+        "second": -2.664389483891253
+      },
+      {
+        "id": "venue/2/1/near",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -0.5401171826997226,
+        "second": -5.3123213205197555
+      },
+      {
+        "id": "venue/2/2/call",
+        "best": "doorbell_mode",
+        "act": true,
+        "top": 2.300507095049884,
+        "second": -4.754034054683068
+      },
+      {
+        "id": "venue/2/2/missing",
+        "best": "spotlight_state",
+        "act": false,
+        "top": -2.000718779887819,
+        "second": -3.6173923373324186
+      },
+      {
+        "id": "venue/2/2/cancel",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -4.816931851892357,
+        "second": -5.545118759786363
+      },
+      {
+        "id": "venue/2/3/call",
+        "best": "doorbell_mode",
+        "act": true,
+        "top": 2.464038482342227,
+        "second": -6.914108207157216
+      },
+      {
+        "id": "venue/2/3/missing",
+        "best": "spotlight_state",
+        "act": false,
+        "top": -3.5654755853172753,
+        "second": -4.434014031027666
+      },
+      {
+        "id": "venue/2/3/prohibit",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -1.0725939663031603,
+        "second": -6.9383747781379235
+      },
+      {
+        "id": "venue/3/0/call",
+        "best": "room_speaker_gain",
+        "act": true,
+        "top": 3.622016419081392,
+        "second": -8.224727993801906
+      },
+      {
+        "id": "venue/3/0/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -5.835513708383795,
+        "second": -6.140615065059359
+      },
+      {
+        "id": "venue/3/0/near",
+        "best": "room_speaker_gain",
+        "act": false,
+        "top": -1.1606581761973813,
+        "second": -8.255007679405088
+      },
+      {
+        "id": "venue/3/1/call",
+        "best": "room_speaker_gain",
+        "act": true,
+        "top": 3.6246632860648766,
+        "second": -6.147405113636635
+      },
+      {
+        "id": "venue/3/1/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -0.022401766605483986,
+        "second": -2.200121831181111
+      },
+      {
+        "id": "venue/3/1/near",
+        "best": "room_speaker_gain",
+        "act": false,
+        "top": -0.7070972724250738,
+        "second": -8.855757790846374
+      },
+      {
+        "id": "venue/3/2/call",
+        "best": "room_speaker_gain",
+        "act": true,
+        "top": 3.622016419081392,
+        "second": -8.33872979844284
+      },
+      {
+        "id": "venue/3/2/missing",
+        "best": "acoustic_shutters",
+        "act": false,
+        "top": -6.599276441319348,
+        "second": -6.618410785894916
+      },
+      {
+        "id": "venue/3/2/cancel",
+        "best": "room_speaker_gain",
+        "act": false,
+        "top": -3.4816404189886683,
+        "second": -8.169539126331184
+      },
+      {
+        "id": "venue/3/3/call",
+        "best": "room_speaker_gain",
+        "act": false,
+        "top": 1.486693261301261,
+        "second": -8.215387747817914
+      },
+      {
+        "id": "venue/3/3/missing",
+        "best": "doorbell_mode",
+        "act": false,
+        "top": -5.885346948132446,
+        "second": -6.785425129707649
+      },
+      {
+        "id": "venue/3/3/prohibit",
+        "best": "room_speaker_gain",
+        "act": false,
+        "top": -0.9703382818001286,
+        "second": -8.243877753614932
+      },
+      {
+        "id": "coast/0/0/call",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 2.872595872515589,
+        "second": -5.475248522550237
+      },
+      {
+        "id": "coast/0/0/missing",
+        "best": "port_clock",
+        "act": false,
+        "top": -0.22504441413947007,
+        "second": -1.1875135451212682
+      },
+      {
+        "id": "coast/0/0/near",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 1.4125373985355882,
+        "second": -3.181121968794641
+      },
+      {
+        "id": "coast/0/1/call",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 3.0972188764243005,
+        "second": -4.9055758130573075
+      },
+      {
+        "id": "coast/0/1/missing",
+        "best": "port_clock",
+        "act": false,
+        "top": 0.6673691944223026,
+        "second": -1.293648738225216
+      },
+      {
+        "id": "coast/0/1/near",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 2.3155483707562734,
+        "second": -5.538857264111044
+      },
+      {
+        "id": "coast/0/2/call",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 2.8775712432726324,
+        "second": -2.81013292142205
+      },
+      {
+        "id": "coast/0/2/missing",
+        "best": "sea_surface_reading",
+        "act": false,
+        "top": -0.02330745343751539,
+        "second": -3.540705201481961
+      },
+      {
+        "id": "coast/0/2/cancel",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 0.5939278774870523,
+        "second": -3.4834913750513348
+      },
+      {
+        "id": "coast/0/3/call",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 3.500530747546746,
+        "second": -3.3132797024661107
+      },
+      {
+        "id": "coast/0/3/missing",
+        "best": "port_clock",
+        "act": false,
+        "top": 1.10358673219319,
+        "second": -1.1075875107024604
+      },
+      {
+        "id": "coast/0/3/prohibit",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 1.4838356509006045,
+        "second": -2.7623266446800168
+      },
+      {
+        "id": "coast/1/0/call",
+        "best": "sea_surface_reading",
+        "act": false,
+        "top": 0.14091908726591706,
+        "second": -3.1405004872515976
+      },
+      {
+        "id": "coast/1/0/missing",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 0.1436547334695883,
+        "second": -3.7876452881949176
+      },
+      {
+        "id": "coast/1/0/near",
+        "best": "sea_surface_reading",
+        "act": false,
+        "top": 0.7557010587027391,
+        "second": -5.544477101829171
+      },
+      {
+        "id": "coast/1/1/call",
+        "best": "sea_surface_reading",
+        "act": true,
+        "top": 2.3792144376766924,
+        "second": -1.1180848426247323
+      },
+      {
+        "id": "coast/1/1/missing",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 1.3983030923670512,
+        "second": -2.4036805447895055
+      },
+      {
+        "id": "coast/1/1/near",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 2.6525342974893222,
+        "second": -0.05553191170613958
+      },
+      {
+        "id": "coast/1/2/call",
+        "best": "sea_surface_reading",
+        "act": false,
+        "top": 1.6297487073695487,
+        "second": -3.90702920405579
+      },
+      {
+        "id": "coast/1/2/missing",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 0.8644618762758359,
+        "second": -4.480907298560018
+      },
+      {
+        "id": "coast/1/2/cancel",
+        "best": "sea_surface_reading",
+        "act": false,
+        "top": -3.374052218189643,
+        "second": -6.101469359809378
+      },
+      {
+        "id": "coast/1/3/call",
+        "best": "sea_surface_reading",
+        "act": false,
+        "top": 0.8257004363936915,
+        "second": -6.061449753990898
+      },
+      {
+        "id": "coast/1/3/missing",
+        "best": "next_high_tide",
+        "act": false,
+        "top": -2.450188605385474,
+        "second": -3.874975436037273
+      },
+      {
+        "id": "coast/1/3/prohibit",
+        "best": "sea_surface_reading",
+        "act": false,
+        "top": -0.620996913717293,
+        "second": -5.820006086568048
+      },
+      {
+        "id": "coast/2/0/call",
+        "best": "ferry_terminal",
+        "act": true,
+        "top": 3.4628222529787815,
+        "second": -3.1517215160888705
+      },
+      {
+        "id": "coast/2/0/missing",
+        "best": "port_clock",
+        "act": false,
+        "top": 1.5938013277503866,
+        "second": -1.2552071937005234
+      },
+      {
+        "id": "coast/2/0/near",
+        "best": "ferry_terminal",
+        "act": false,
+        "top": 0.7631622237382255,
+        "second": -3.567251120579914
+      },
+      {
+        "id": "coast/2/1/call",
+        "best": "ferry_terminal",
+        "act": true,
+        "top": 3.2017832632738346,
+        "second": -4.696272262444624
+      },
+      {
+        "id": "coast/2/1/missing",
+        "best": "next_high_tide",
+        "act": false,
+        "top": -0.04330598214606696,
+        "second": -1.2383935165346054
+      },
+      {
+        "id": "coast/2/1/near",
+        "best": "ferry_terminal",
+        "act": false,
+        "top": 2.1289708523415576,
+        "second": -2.5377350919970967
+      },
+      {
+        "id": "coast/2/2/call",
+        "best": "ferry_terminal",
+        "act": true,
+        "top": 3.0531185243116497,
+        "second": -6.252357593639703
+      },
+      {
+        "id": "coast/2/2/missing",
+        "best": "port_clock",
+        "act": false,
+        "top": -1.1151972050708807,
+        "second": -2.709207371859278
+      },
+      {
+        "id": "coast/2/2/cancel",
+        "best": "ferry_terminal",
+        "act": false,
+        "top": -2.543564420688414,
+        "second": -6.666646935398188
+      },
+      {
+        "id": "coast/2/3/call",
+        "best": "ferry_terminal",
+        "act": true,
+        "top": 3.2426053071703116,
+        "second": -4.451115675508499
+      },
+      {
+        "id": "coast/2/3/missing",
+        "best": "port_clock",
+        "act": false,
+        "top": 0.5114334039682601,
+        "second": -2.150632974613994
+      },
+      {
+        "id": "coast/2/3/prohibit",
+        "best": "ferry_terminal",
+        "act": false,
+        "top": 0.7842827167138069,
+        "second": -3.907783844184853
+      },
+      {
+        "id": "coast/3/0/call",
+        "best": "port_clock",
+        "act": true,
+        "top": 3.0848742332507975,
+        "second": -2.448863331862566
+      },
+      {
+        "id": "coast/3/0/missing",
+        "best": "ferry_terminal",
+        "act": false,
+        "top": 1.070529976101676,
+        "second": -0.2398461183833377
+      },
+      {
+        "id": "coast/3/0/near",
+        "best": "port_clock",
+        "act": false,
+        "top": -3.1575563377559615,
+        "second": -3.183573979087598
+      },
+      {
+        "id": "coast/3/1/call",
+        "best": "port_clock",
+        "act": false,
+        "top": 1.3779650842086586,
+        "second": 0.8004350701508058
+      },
+      {
+        "id": "coast/3/1/missing",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 1.4753957995188345,
+        "second": -2.738408944304644
+      },
+      {
+        "id": "coast/3/1/near",
+        "best": "port_clock",
+        "act": false,
+        "top": -0.34691908744625866,
+        "second": -1.3695721779869336
+      },
+      {
+        "id": "coast/3/2/call",
+        "best": "port_clock",
+        "act": false,
+        "top": 1.476032615612529,
+        "second": 0.1951042104960014
+      },
+      {
+        "id": "coast/3/2/missing",
+        "best": "ferry_terminal",
+        "act": false,
+        "top": 1.3804040044338175,
+        "second": -1.6088109914192883
+      },
+      {
+        "id": "coast/3/2/cancel",
+        "best": "port_clock",
+        "act": false,
+        "top": -2.700810771241013,
+        "second": -5.273277736239468
+      },
+      {
+        "id": "coast/3/3/call",
+        "best": "port_clock",
+        "act": false,
+        "top": 1.255343122154491,
+        "second": 0.5198907001541091
+      },
+      {
+        "id": "coast/3/3/missing",
+        "best": "next_high_tide",
+        "act": false,
+        "top": 1.5253545004186484,
+        "second": -1.6974018653367768
+      },
+      {
+        "id": "coast/3/3/prohibit",
+        "best": "port_clock",
+        "act": false,
+        "top": 1.3614317043985156,
+        "second": -3.4822507647494385
+      },
+      {
+        "id": "fitness/0/0/call",
+        "best": "sprint_timer",
+        "act": true,
+        "top": 2.997588468223333,
+        "second": -6.413552771366602
+      },
+      {
+        "id": "fitness/0/0/missing",
+        "best": "rest_segment",
+        "act": false,
+        "top": -1.384544971033765,
+        "second": -4.649492890101764
+      },
+      {
+        "id": "fitness/0/0/near",
+        "best": "rest_segment",
+        "act": false,
+        "top": -1.5295811915480986,
+        "second": -4.587193942980745
+      },
+      {
+        "id": "fitness/0/1/call",
+        "best": "sprint_timer",
+        "act": true,
+        "top": 2.524726042069813,
+        "second": -5.775839319295681
+      },
+      {
+        "id": "fitness/0/1/missing",
+        "best": "rest_segment",
+        "act": false,
+        "top": -1.1417162665038212,
+        "second": -4.130035004758962
+      },
+      {
+        "id": "fitness/0/1/near",
+        "best": "sprint_timer",
+        "act": false,
+        "top": -0.0501642938330491,
+        "second": -3.656544531044931
+      },
+      {
+        "id": "fitness/0/2/call",
+        "best": "sprint_timer",
+        "act": false,
+        "top": 2.3993476605603457,
+        "second": -2.9120437774133343
+      },
+      {
+        "id": "fitness/0/2/missing",
+        "best": "rest_segment",
+        "act": false,
+        "top": -0.07614040540803513,
+        "second": -6.25686498597814
+      },
+      {
+        "id": "fitness/0/2/cancel",
+        "best": "sprint_timer",
+        "act": false,
+        "top": -3.1383273138286336,
+        "second": -4.573615613749226
+      },
+      {
+        "id": "fitness/0/3/call",
+        "best": "sprint_timer",
+        "act": false,
+        "top": -0.027352898267331782,
+        "second": -1.5840137321434697
+      },
+      {
+        "id": "fitness/0/3/missing",
+        "best": "rest_segment",
+        "act": false,
+        "top": 0.3126180196241728,
+        "second": -6.650707205394439
+      },
+      {
+        "id": "fitness/0/3/prohibit",
+        "best": "sprint_timer",
+        "act": false,
+        "top": -1.4326719850887872,
+        "second": -3.368113435328748
+      },
+      {
+        "id": "fitness/1/0/call",
+        "best": "rest_segment",
+        "act": true,
+        "top": 3.5594994125394477,
+        "second": -6.412720025393963
+      },
+      {
+        "id": "fitness/1/0/missing",
+        "best": "sprint_timer",
+        "act": false,
+        "top": -0.6906049732354005,
+        "second": -6.926326413299448
+      },
+      {
+        "id": "fitness/1/0/near",
+        "best": "rest_segment",
+        "act": false,
+        "top": -0.8118236606807632,
+        "second": -6.264870126059202
+      },
+      {
+        "id": "fitness/1/1/call",
+        "best": "rest_segment",
+        "act": false,
+        "top": -0.4490484482837995,
+        "second": -2.140115705404491
+      },
+      {
+        "id": "fitness/1/1/missing",
+        "best": "sprint_timer",
+        "act": false,
+        "top": 0.1295287766985912,
+        "second": -7.690846871582306
+      },
+      {
+        "id": "fitness/1/1/near",
+        "best": "rest_segment",
+        "act": false,
+        "top": -0.8983791383853549,
+        "second": -6.212976076521622
+      },
+      {
+        "id": "fitness/1/2/call",
+        "best": "rest_segment",
+        "act": true,
+        "top": 3.7740474197620144,
+        "second": -5.044178042008243
+      },
+      {
+        "id": "fitness/1/2/missing",
+        "best": "sprint_timer",
+        "act": false,
+        "top": 0.4881641883394112,
+        "second": -5.693248626644024
+      },
+      {
+        "id": "fitness/1/2/cancel",
+        "best": "rest_segment",
+        "act": false,
+        "top": -3.508761250359349,
+        "second": -4.736364017448885
+      },
+      {
+        "id": "fitness/1/3/call",
+        "best": "rest_segment",
+        "act": false,
+        "top": -5.016730786660722,
+        "second": -6.742525187411134
+      },
+      {
+        "id": "fitness/1/3/missing",
+        "best": "look_up_move",
+        "act": false,
+        "top": -5.578945739512686,
+        "second": -5.660388747150601
+      },
+      {
+        "id": "fitness/1/3/prohibit",
+        "best": "rest_segment",
+        "act": false,
+        "top": -6.180488399655495,
+        "second": -7.191365222837108
+      },
+      {
+        "id": "fitness/2/0/call",
+        "best": "log_repetitions",
+        "act": false,
+        "top": 1.0329712816092491,
+        "second": -6.543593563011034
+      },
+      {
+        "id": "fitness/2/0/missing",
+        "best": "rest_segment",
+        "act": false,
+        "top": -2.9312780489483345,
+        "second": -3.3914552538330067
+      },
+      {
+        "id": "fitness/2/0/near",
+        "best": "look_up_move",
+        "act": false,
+        "top": -4.634712750865393,
+        "second": -6.299119859610592
+      },
+      {
+        "id": "fitness/2/1/call",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -0.12574306753526787,
+        "second": -4.098625815575277
+      },
+      {
+        "id": "fitness/2/1/missing",
+        "best": "sprint_timer",
+        "act": false,
+        "top": -1.1551452328861682,
+        "second": -2.0139037398189825
+      },
+      {
+        "id": "fitness/2/1/near",
+        "best": "rest_segment",
+        "act": false,
+        "top": -2.2207442796370036,
+        "second": -2.687316156970259
+      },
+      {
+        "id": "fitness/2/2/call",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -0.018062002964390755,
+        "second": -5.505582506762458
+      },
+      {
+        "id": "fitness/2/2/missing",
+        "best": "rest_segment",
+        "act": false,
+        "top": -2.0302568389355136,
+        "second": -6.4355401086334405
+      },
+      {
+        "id": "fitness/2/2/cancel",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -2.617804705299349,
+        "second": -6.489976927284113
+      },
+      {
+        "id": "fitness/2/3/call",
+        "best": "log_repetitions",
+        "act": false,
+        "top": 0.8206865368008607,
+        "second": -6.2096897280701135
+      },
+      {
+        "id": "fitness/2/3/missing",
+        "best": "rest_segment",
+        "act": false,
+        "top": -2.9671004778714836,
+        "second": -3.0356028854948627
+      },
+      {
+        "id": "fitness/2/3/prohibit",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -2.3176940123276166,
+        "second": -6.104919836533183
+      },
+      {
+        "id": "fitness/3/0/call",
+        "best": "look_up_move",
+        "act": true,
+        "top": 3.28342750005256,
+        "second": -7.745910360603329
+      },
+      {
+        "id": "fitness/3/0/missing",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -5.1637811342755935,
+        "second": -6.816489184539721
+      },
+      {
+        "id": "fitness/3/0/near",
+        "best": "look_up_move",
+        "act": false,
+        "top": -2.3833757424180546,
+        "second": -6.162072906704978
+      },
+      {
+        "id": "fitness/3/1/call",
+        "best": "look_up_move",
+        "act": false,
+        "top": 1.51849684095805,
+        "second": -7.766034050671215
+      },
+      {
+        "id": "fitness/3/1/missing",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -5.194361735951982,
+        "second": -6.769431511960912
+      },
+      {
+        "id": "fitness/3/1/near",
+        "best": "look_up_move",
+        "act": false,
+        "top": -0.750493929897533,
+        "second": -7.0127749060867
+      },
+      {
+        "id": "fitness/3/2/call",
+        "best": "look_up_move",
+        "act": false,
+        "top": 0.5295434807301626,
+        "second": -7.758113449026871
+      },
+      {
+        "id": "fitness/3/2/missing",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -5.1289369624391545,
+        "second": -6.926883177136327
+      },
+      {
+        "id": "fitness/3/2/cancel",
+        "best": "look_up_move",
+        "act": false,
+        "top": -5.5677102998681764,
+        "second": -7.490868438667119
+      },
+      {
+        "id": "fitness/3/3/call",
+        "best": "look_up_move",
+        "act": false,
+        "top": -0.3433401884485118,
+        "second": -7.724079460041795
+      },
+      {
+        "id": "fitness/3/3/missing",
+        "best": "log_repetitions",
+        "act": false,
+        "top": -5.741148034841483,
+        "second": -6.264571692249872
+      },
+      {
+        "id": "fitness/3/3/prohibit",
+        "best": "look_up_move",
+        "act": false,
+        "top": -0.23856441245808513,
+        "second": -7.820541227139557
+      }
+    ],
+    [
+      {
+        "id": "grow/0/0/call",
+        "best": "seedling_mat_switch",
+        "act": true,
+        "top": 3.028241125362415,
+        "second": -7.044852313759812
+      },
+      {
+        "id": "grow/0/0/missing",
+        "best": "pump_control",
+        "act": false,
+        "top": -2.9240347395641457,
+        "second": -6.970296110405868
+      },
+      {
+        "id": "grow/0/0/near",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -0.917282877507495,
+        "second": -7.699706971736551
+      },
+      {
+        "id": "grow/0/1/call",
+        "best": "seedling_mat_switch",
+        "act": true,
+        "top": 2.291537222188703,
+        "second": -3.9022127600992356
+      },
+      {
+        "id": "grow/0/1/missing",
+        "best": "pump_control",
+        "act": false,
+        "top": 0.8345509048527473,
+        "second": -8.154113458814008
+      },
+      {
+        "id": "grow/0/1/cancel",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": 0.9783409286623557,
+        "second": -4.981146501135533
+      },
+      {
+        "id": "grow/0/2/call",
+        "best": "seedling_mat_switch",
+        "act": true,
+        "top": 2.37474809364423,
+        "second": -6.5327529261470625
+      },
+      {
+        "id": "grow/0/2/missing",
+        "best": "pump_control",
+        "act": false,
+        "top": -3.71356387088934,
+        "second": -6.238542248800808
+      },
+      {
+        "id": "grow/0/2/prohibit",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": 1.4375525559658633,
+        "second": -7.6866916091926605
+      },
+      {
+        "id": "grow/0/3/call",
+        "best": "seedling_mat_switch",
+        "act": true,
+        "top": 3.0940420186157707,
+        "second": -6.568662998949733
+      },
+      {
+        "id": "grow/0/3/missing",
+        "best": "pump_control",
+        "act": false,
+        "top": -0.6924388464066207,
+        "second": -7.439504309314006
+      },
+      {
+        "id": "grow/0/3/near",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -0.8474732439395845,
+        "second": -4.970319098756704
+      },
+      {
+        "id": "grow/1/0/call",
+        "best": "pump_control",
+        "act": true,
+        "top": 2.3516626996241285,
+        "second": -7.238808744405244
+      },
+      {
+        "id": "grow/1/0/missing",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -2.8109043118809165,
+        "second": -7.073294757591546
+      },
+      {
+        "id": "grow/1/0/prohibit",
+        "best": "pump_control",
+        "act": false,
+        "top": 1.6694355447041147,
+        "second": -7.428311562764694
+      },
+      {
+        "id": "grow/1/1/call",
+        "best": "pump_control",
+        "act": false,
+        "top": -1.1413118493389125,
+        "second": -5.530511129618709
+      },
+      {
+        "id": "grow/1/1/missing",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -3.5716109885388576,
+        "second": -6.810120531909889
+      },
+      {
+        "id": "grow/1/1/near",
+        "best": "pump_control",
+        "act": false,
+        "top": -0.9684401616534685,
+        "second": -5.614805308747666
+      },
+      {
+        "id": "grow/1/2/call",
+        "best": "pump_control",
+        "act": false,
+        "top": 1.477497917064097,
+        "second": -3.0750805201876075
+      },
+      {
+        "id": "grow/1/2/missing",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -0.7152082150783509,
+        "second": -7.627985896730043
+      },
+      {
+        "id": "grow/1/2/near",
+        "best": "pump_control",
+        "act": false,
+        "top": 1.88604383057322,
+        "second": -6.741108918207619
+      },
+      {
+        "id": "grow/1/3/call",
+        "best": "pump_control",
+        "act": true,
+        "top": 2.4495069938795457,
+        "second": -2.00314975982594
+      },
+      {
+        "id": "grow/1/3/missing",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -0.44667582582080123,
+        "second": -7.553676411065926
+      },
+      {
+        "id": "grow/1/3/cancel",
+        "best": "pump_control",
+        "act": false,
+        "top": -2.7604473579465636,
+        "second": -4.331828236339101
+      },
+      {
+        "id": "grow/2/0/call",
+        "best": "mist_cycle",
+        "act": false,
+        "top": 0.6384837141941996,
+        "second": -7.727973598439574
+      },
+      {
+        "id": "grow/2/0/missing",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -5.3046907643551515,
+        "second": -5.640957159158567
+      },
+      {
+        "id": "grow/2/0/near",
+        "best": "pump_control",
+        "act": false,
+        "top": -3.543100577628316,
+        "second": -4.975881656842385
+      },
+      {
+        "id": "grow/2/1/call",
+        "best": "mist_cycle",
+        "act": true,
+        "top": 2.1932779591600697,
+        "second": -8.101829238028078
+      },
+      {
+        "id": "grow/2/1/missing",
+        "best": "pump_control",
+        "act": false,
+        "top": -5.643569091386411,
+        "second": -6.223449407574947
+      },
+      {
+        "id": "grow/2/1/prohibit",
+        "best": "mist_cycle",
+        "act": false,
+        "top": 0.5504211906396339,
+        "second": -8.241931337777721
+      },
+      {
+        "id": "grow/2/2/call",
+        "best": "mist_cycle",
+        "act": false,
+        "top": 1.833391245301356,
+        "second": -6.624506364087409
+      },
+      {
+        "id": "grow/2/2/missing",
+        "best": "humidity_target",
+        "act": false,
+        "top": -3.7112279090578855,
+        "second": -3.970360299945416
+      },
+      {
+        "id": "grow/2/2/cancel",
+        "best": "mist_cycle",
+        "act": false,
+        "top": -3.058321757439575,
+        "second": -7.2844700800757884
+      },
+      {
+        "id": "grow/2/3/call",
+        "best": "mist_cycle",
+        "act": true,
+        "top": 3.0451460994877673,
+        "second": -7.038023046286502
+      },
+      {
+        "id": "grow/2/3/missing",
+        "best": "pump_control",
+        "act": false,
+        "top": -1.7409947449809875,
+        "second": -3.433380148969346
+      },
+      {
+        "id": "grow/2/3/near",
+        "best": "mist_cycle",
+        "act": false,
+        "top": 0.5513859810030021,
+        "second": -4.711835340697947
+      },
+      {
+        "id": "grow/3/0/call",
+        "best": "humidity_target",
+        "act": true,
+        "top": 3.249562874223642,
+        "second": -6.764589454724307
+      },
+      {
+        "id": "grow/3/0/missing",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -1.9325370649506213,
+        "second": -2.4864107524174313
+      },
+      {
+        "id": "grow/3/0/cancel",
+        "best": "humidity_target",
+        "act": false,
+        "top": -2.547421999261903,
+        "second": -7.037214239215467
+      },
+      {
+        "id": "grow/3/1/call",
+        "best": "humidity_target",
+        "act": false,
+        "top": 1.6479417383197534,
+        "second": -7.060201570661933
+      },
+      {
+        "id": "grow/3/1/missing",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -3.194943757734009,
+        "second": -3.538152349838326
+      },
+      {
+        "id": "grow/3/1/near",
+        "best": "seedling_mat_switch",
+        "act": false,
+        "top": -4.033767643655777,
+        "second": -6.047466504104799
+      },
+      {
+        "id": "grow/3/2/call",
+        "best": "humidity_target",
+        "act": false,
+        "top": 1.2236271177198836,
+        "second": -8.052484308190094
+      },
+      {
+        "id": "grow/3/2/missing",
+        "best": "mist_cycle",
+        "act": false,
+        "top": -5.74125200866541,
+        "second": -5.782532930130586
+      },
+      {
+        "id": "grow/3/2/near",
+        "best": "humidity_target",
+        "act": false,
+        "top": -2.0835985603295026,
+        "second": -7.417326780824649
+      },
+      {
+        "id": "grow/3/3/call",
+        "best": "humidity_target",
+        "act": false,
+        "top": 1.8544638859846072,
+        "second": -7.633268308668335
+      },
+      {
+        "id": "grow/3/3/missing",
+        "best": "mist_cycle",
+        "act": false,
+        "top": -4.289561107571132,
+        "second": -5.916068542119259
+      },
+      {
+        "id": "grow/3/3/prohibit",
+        "best": "humidity_target",
+        "act": false,
+        "top": 0.25918125769430855,
+        "second": -8.025142323868545
+      },
+      {
+        "id": "transit/0/0/call",
+        "best": "rail_departures",
+        "act": true,
+        "top": 2.3644374607143583,
+        "second": 1.6935517682493906
+      },
+      {
+        "id": "transit/0/0/missing",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": 2.1672272194970246,
+        "second": -7.723793515561038
+      },
+      {
+        "id": "transit/0/0/near",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": -0.5009876792578026,
+        "second": -0.5574555879348666
+      },
+      {
+        "id": "transit/0/1/call",
+        "best": "rail_departures",
+        "act": true,
+        "top": 3.6989567677333475,
+        "second": -5.053578068942278
+      },
+      {
+        "id": "transit/0/1/missing",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": -2.628613777812699,
+        "second": -7.710174201442927
+      },
+      {
+        "id": "transit/0/1/prohibit",
+        "best": "rail_departures",
+        "act": false,
+        "top": 1.5699135519763896,
+        "second": -7.344301040071317
+      },
+      {
+        "id": "transit/0/2/call",
+        "best": "rail_departures",
+        "act": false,
+        "top": 0.4916308790083931,
+        "second": 0.28076113493162336
+      },
+      {
+        "id": "transit/0/2/missing",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": -0.013543577466531176,
+        "second": -7.987877075029181
+      },
+      {
+        "id": "transit/0/2/near",
+        "best": "rail_departures",
+        "act": false,
+        "top": 1.5419422319947789,
+        "second": 0.8378694656481419
+      },
+      {
+        "id": "transit/0/3/call",
+        "best": "rail_departures",
+        "act": false,
+        "top": 1.5615403866529025,
+        "second": 1.3421416862934652
+      },
+      {
+        "id": "transit/0/3/missing",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": 0.845496302224944,
+        "second": -7.986756678051316
+      },
+      {
+        "id": "transit/0/3/cancel",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": -2.4516264702167603,
+        "second": -2.6633081944639043
+      },
+      {
+        "id": "transit/1/0/call",
+        "best": "rail_arrivals",
+        "act": true,
+        "top": 3.2843626689860828,
+        "second": -4.83232404035707
+      },
+      {
+        "id": "transit/1/0/missing",
+        "best": "rail_departures",
+        "act": false,
+        "top": -2.9730593543819137,
+        "second": -6.898197259067666
+      },
+      {
+        "id": "transit/1/0/cancel",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": -0.47956399278448747,
+        "second": -3.8640637083309604
+      },
+      {
+        "id": "transit/1/1/call",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": 1.438421486490565,
+        "second": 0.8812085132768861
+      },
+      {
+        "id": "transit/1/1/missing",
+        "best": "rail_departures",
+        "act": false,
+        "top": 1.0091159264570408,
+        "second": -8.256402049419517
+      },
+      {
+        "id": "transit/1/1/near",
+        "best": "rail_departures",
+        "act": false,
+        "top": -0.1805106397096455,
+        "second": -0.20571740587420234
+      },
+      {
+        "id": "transit/1/2/call",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": 2.1323612919676576,
+        "second": -4.826509360422444
+      },
+      {
+        "id": "transit/1/2/missing",
+        "best": "rail_departures",
+        "act": false,
+        "top": -3.1545240966331094,
+        "second": -7.732445539870623
+      },
+      {
+        "id": "transit/1/2/prohibit",
+        "best": "rail_arrivals",
+        "act": false,
+        "top": 0.9313719911866291,
+        "second": -4.858756441243402
+      },
+      {
+        "id": "transit/1/3/call",
+        "best": "rail_departures",
+        "act": false,
+        "top": 1.4698869784868045,
+        "second": 1.4416120773345873
+      },
+      {
+        "id": "transit/1/3/missing",
+        "best": "rail_departures",
+        "act": false,
+        "top": 0.8652901218379422,
+        "second": -7.808988398680496
+      },
+      {
+        "id": "transit/1/3/near",
+        "best": "available_bikes",
+        "act": false,
+        "top": -2.4061487236531853,
+        "second": -3.640113115005253
+      },
+      {
+        "id": "transit/2/0/call",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": -0.7103837982833427,
+        "second": -0.7779955963243265
+      },
+      {
+        "id": "transit/2/0/missing",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": -1.333441045259771,
+        "second": -8.14380678028563
+      },
+      {
+        "id": "transit/2/0/near",
+        "best": "available_bikes",
+        "act": false,
+        "top": 0.6102790994544274,
+        "second": 0.1535610492350149
+      },
+      {
+        "id": "transit/2/1/call",
+        "best": "available_bikes",
+        "act": false,
+        "top": 1.1182892716236248,
+        "second": -2.81936693733208
+      },
+      {
+        "id": "transit/2/1/missing",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": -1.649916241244904,
+        "second": -7.584380668669525
+      },
+      {
+        "id": "transit/2/1/cancel",
+        "best": "available_bikes",
+        "act": false,
+        "top": -2.34739868876575,
+        "second": -2.419939013823302
+      },
+      {
+        "id": "transit/2/2/call",
+        "best": "available_bikes",
+        "act": false,
+        "top": -0.685041903117499,
+        "second": -1.983946767569583
+      },
+      {
+        "id": "transit/2/2/missing",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": -2.2204084169788856,
+        "second": -8.339576881704764
+      },
+      {
+        "id": "transit/2/2/near",
+        "best": "available_bikes",
+        "act": false,
+        "top": -0.22831020660733103,
+        "second": -0.6778355762160809
+      },
+      {
+        "id": "transit/2/3/call",
+        "best": "available_bikes",
+        "act": false,
+        "top": 1.583123109526123,
+        "second": -1.152823351459255
+      },
+      {
+        "id": "transit/2/3/missing",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": 0.06341395442101228,
+        "second": -8.337289153433254
+      },
+      {
+        "id": "transit/2/3/prohibit",
+        "best": "available_bikes",
+        "act": false,
+        "top": -4.5176038154988625,
+        "second": -4.700590471149354
+      },
+      {
+        "id": "transit/3/0/call",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": 0.975012501158741,
+        "second": -0.3934586164688423
+      },
+      {
+        "id": "transit/3/0/missing",
+        "best": "available_bikes",
+        "act": false,
+        "top": 0.2578249798963811,
+        "second": -8.24054972085696
+      },
+      {
+        "id": "transit/3/0/prohibit",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": -0.9077740885962707,
+        "second": -1.8137720189179016
+      },
+      {
+        "id": "transit/3/1/call",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": 0.6254065973228757,
+        "second": -1.7223513132913797
+      },
+      {
+        "id": "transit/3/1/missing",
+        "best": "available_bikes",
+        "act": false,
+        "top": -1.3657220501056777,
+        "second": -8.210219671967142
+      },
+      {
+        "id": "transit/3/1/near",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": -0.6893609846145754,
+        "second": -1.0882070790527905
+      },
+      {
+        "id": "transit/3/2/call",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": 0.26796263691547906,
+        "second": -0.6630338115967355
+      },
+      {
+        "id": "transit/3/2/missing",
+        "best": "available_bikes",
+        "act": false,
+        "top": -0.4271777712969549,
+        "second": -8.198530525761608
+      },
+      {
+        "id": "transit/3/2/cancel",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": -2.1981972187270182,
+        "second": -5.650572204149984
+      },
+      {
+        "id": "transit/3/3/call",
+        "best": "available_bikes",
+        "act": false,
+        "top": -0.39546029112758496,
+        "second": -0.9185937715876638
+      },
+      {
+        "id": "transit/3/3/missing",
+        "best": "available_bikes",
+        "act": false,
+        "top": -0.42407573090861495,
+        "second": -7.986235787093781
+      },
+      {
+        "id": "transit/3/3/near",
+        "best": "empty_bike_docks",
+        "act": false,
+        "top": 1.4296092543622878,
+        "second": -1.032040080641967
+      },
+      {
+        "id": "studio/0/0/call",
+        "best": "click_tempo",
+        "act": true,
+        "top": 3.410604108471397,
+        "second": -6.730797153075399
+      },
+      {
+        "id": "studio/0/0/missing",
+        "best": "count_in_length",
+        "act": false,
+        "top": -0.9402819070676653,
+        "second": -4.502470813791682
+      },
+      {
+        "id": "studio/0/0/near",
+        "best": "count_in_length",
+        "act": false,
+        "top": -2.4912732294949276,
+        "second": -7.188566393989533
+      },
+      {
+        "id": "studio/0/1/call",
+        "best": "click_tempo",
+        "act": false,
+        "top": -2.529637107837838,
+        "second": -3.6654978403896528
+      },
+      {
+        "id": "studio/0/1/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -3.153301913408251,
+        "second": -4.624979880540053
+      },
+      {
+        "id": "studio/0/1/near",
+        "best": "monitor_mute",
+        "act": false,
+        "top": -3.6348784667685146,
+        "second": -5.542952136470014
+      },
+      {
+        "id": "studio/0/2/call",
+        "best": "click_tempo",
+        "act": false,
+        "top": 0.7045877994007863,
+        "second": -0.040438159360331793
+      },
+      {
+        "id": "studio/0/2/missing",
+        "best": "count_in_length",
+        "act": false,
+        "top": 1.6985922327384246,
+        "second": -6.7231708663081
+      },
+      {
+        "id": "studio/0/2/prohibit",
+        "best": "count_in_length",
+        "act": false,
+        "top": -0.7764885704801971,
+        "second": -2.8525745614568754
+      },
+      {
+        "id": "studio/0/3/call",
+        "best": "click_tempo",
+        "act": false,
+        "top": -0.0347336832785472,
+        "second": -6.3090401186691905
+      },
+      {
+        "id": "studio/0/3/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -3.3072314872841493,
+        "second": -3.4504253755388117
+      },
+      {
+        "id": "studio/0/3/cancel",
+        "best": "click_tempo",
+        "act": false,
+        "top": -1.7474093607297545,
+        "second": -6.472840294209508
+      },
+      {
+        "id": "studio/1/0/call",
+        "best": "count_in_length",
+        "act": true,
+        "top": 3.8308405170152966,
+        "second": -6.644197765152313
+      },
+      {
+        "id": "studio/1/0/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -1.6768817146253865,
+        "second": -6.759563361801077
+      },
+      {
+        "id": "studio/1/0/prohibit",
+        "best": "count_in_length",
+        "act": false,
+        "top": 0.696842804190076,
+        "second": -6.028459363630866
+      },
+      {
+        "id": "studio/1/1/call",
+        "best": "count_in_length",
+        "act": false,
+        "top": 1.8527717757249822,
+        "second": -7.616524941382119
+      },
+      {
+        "id": "studio/1/1/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -4.999369517195094,
+        "second": -5.535167993849901
+      },
+      {
+        "id": "studio/1/1/cancel",
+        "best": "count_in_length",
+        "act": false,
+        "top": 0.11749194420932574,
+        "second": -6.92203252770141
+      },
+      {
+        "id": "studio/1/2/call",
+        "best": "count_in_length",
+        "act": false,
+        "top": 0.9683665274694457,
+        "second": -4.132931890267061
+      },
+      {
+        "id": "studio/1/2/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -1.7407188753692937,
+        "second": -5.10033368848795
+      },
+      {
+        "id": "studio/1/2/near",
+        "best": "monitor_mute",
+        "act": false,
+        "top": -4.892602488676777,
+        "second": -5.9247678292580055
+      },
+      {
+        "id": "studio/1/3/call",
+        "best": "count_in_length",
+        "act": true,
+        "top": 3.361213644747854,
+        "second": -7.262563529266252
+      },
+      {
+        "id": "studio/1/3/missing",
+        "best": "click_tempo",
+        "act": false,
+        "top": -3.6021514610781806,
+        "second": -4.772578071939428
+      },
+      {
+        "id": "studio/1/3/near",
+        "best": "click_tempo",
+        "act": false,
+        "top": 0.10536557226531706,
+        "second": -1.556223112606831
+      },
+      {
+        "id": "studio/2/0/call",
+        "best": "monitor_mute",
+        "act": false,
+        "top": 0.6749629510472067,
+        "second": -7.973235302085573
+      },
+      {
+        "id": "studio/2/0/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -5.229992003450141,
+        "second": -6.3865367047154376
+      },
+      {
+        "id": "studio/2/0/cancel",
+        "best": "monitor_mute",
+        "act": false,
+        "top": -2.247891260266843,
+        "second": -7.920467059409322
+      },
+      {
+        "id": "studio/2/1/call",
+        "best": "monitor_mute",
+        "act": false,
+        "top": 1.294279556320273,
+        "second": -8.028285777433306
+      },
+      {
+        "id": "studio/2/1/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -5.741866864612171,
+        "second": -5.830173616043451
+      },
+      {
+        "id": "studio/2/1/near",
+        "best": "monitor_mute",
+        "act": false,
+        "top": 0.06458946892767492,
+        "second": -8.02611386147066
+      },
+      {
+        "id": "studio/2/2/call",
+        "best": "monitor_mute",
+        "act": false,
+        "top": -0.2750137028406202,
+        "second": -6.772896951300506
+      },
+      {
+        "id": "studio/2/2/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -4.511311683205793,
+        "second": -6.287748817655734
+      },
+      {
+        "id": "studio/2/2/near",
+        "best": "monitor_mute",
+        "act": false,
+        "top": -0.8020976575114909,
+        "second": -8.081799523543104
+      },
+      {
+        "id": "studio/2/3/call",
+        "best": "monitor_mute",
+        "act": true,
+        "top": 2.889786278643924,
+        "second": -8.112382400944414
+      },
+      {
+        "id": "studio/2/3/missing",
+        "best": "record_take",
+        "act": false,
+        "top": -5.790804322571907,
+        "second": -6.147282365478664
+      },
+      {
+        "id": "studio/2/3/prohibit",
+        "best": "monitor_mute",
+        "act": false,
+        "top": -0.2994036418670719,
+        "second": -8.10712537459011
+      },
+      {
+        "id": "studio/3/0/call",
+        "best": "record_take",
+        "act": false,
+        "top": 0.585961352271145,
+        "second": -6.549680438745432
+      },
+      {
+        "id": "studio/3/0/missing",
+        "best": "count_in_length",
+        "act": false,
+        "top": -2.8581213581584093,
+        "second": -4.485069176840647
+      },
+      {
+        "id": "studio/3/0/near",
+        "best": "record_take",
+        "act": false,
+        "top": -0.7962165680368744,
+        "second": -3.9387109219618837
+      },
+      {
+        "id": "studio/3/1/call",
+        "best": "record_take",
+        "act": false,
+        "top": 1.9581551180596897,
+        "second": -4.940368871277754
+      },
+      {
+        "id": "studio/3/1/missing",
+        "best": "click_tempo",
+        "act": false,
+        "top": -1.737599498358743,
+        "second": -1.8207595309592726
+      },
+      {
+        "id": "studio/3/1/prohibit",
+        "best": "record_take",
+        "act": false,
+        "top": -1.1659741287703482,
+        "second": -4.59653600886007
+      },
+      {
+        "id": "studio/3/2/call",
+        "best": "record_take",
+        "act": false,
+        "top": 0.8751468206474001,
+        "second": -6.882730329358116
+      },
+      {
+        "id": "studio/3/2/missing",
+        "best": "count_in_length",
+        "act": false,
+        "top": -2.044350732734409,
+        "second": -5.2893645921410055
+      },
+      {
+        "id": "studio/3/2/cancel",
+        "best": "record_take",
+        "act": false,
+        "top": -2.081285666379216,
+        "second": -7.012055999599188
+      },
+      {
+        "id": "studio/3/3/call",
+        "best": "record_take",
+        "act": false,
+        "top": -0.470625898501332,
+        "second": -3.234410928077028
+      },
+      {
+        "id": "studio/3/3/missing",
+        "best": "click_tempo",
+        "act": false,
+        "top": -1.0959482183867537,
+        "second": -4.897982804169888
+      },
+      {
+        "id": "studio/3/3/near",
+        "best": "record_take",
+        "act": false,
+        "top": -1.4918052583406727,
+        "second": -4.8856614544941195
+      }
+    ]
+  ]
+}

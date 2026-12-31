@@ -1,0 +1,2816 @@
+{
+  "meta": {
+    "model": "Arkazzae/KMINI-2.4M",
+    "bytes": 2547200,
+    "runtime_revision": "1aab2ea832f5d99a0c580dada5f6ed5b1057d00b",
+    "weights_revision": "5bb55957a108ea7e57bbf390489d15f4953d2b76",
+    "sha256": {
+      "host.c": "fc0f6572721ceb359867975b31a348da7c96d0cafd980158987d0cf0008603fa",
+      "kmini.c": "a4ce8cfcc94c17a35daa5b48474c95a090be0629143fc7cf38c7f8dc2a09e016",
+      "kmini.h": "f006ee609c1376883e91cc0c33ee68ea7132f98364840d9bb3aa95c532c6e0ee",
+      "kmini1.bin": "bfa6720c6f5c29d0b5eed6df822804adea481303a696822587ade4bbe53e4c1c"
+    },
+    "build": [
+      "cc",
+      "-O2",
+      "-o",
+      "kmini",
+      "host.c",
+      "kmini.c",
+      "-lm"
+    ],
+    "compiler": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "threshold": 0.39377734065055847,
+    "language": "en",
+    "input": "request | tool.description in catalog order, native 24/8 word limits",
+    "scope": "Routing only. rank1 ignores abstention. selected and neg_attempt require native act."
+  },
+  "panels": {
+    "holdout": {
+      "input_hash": "5b2ed0eea7e94a182cea1e4d47be0cba9c232464b8b25af400f46855c09473a7",
+      "ordered_hash": "1c8408e614bd7f6b616ee41c012f60f295bed6cba508eb85fa01cd081f3e1426",
+      "limits": {
+        "requests_truncated": 0,
+        "label_occurrences": 320,
+        "label_occurrences_truncated": 0,
+        "distinct_truncated": []
+      },
+      "summary": {
+        "n": 40,
+        "calls": 20,
+        "negatives": 20,
+        "rank1": 20,
+        "selected": 19,
+        "pos_reject": 1,
+        "neg_attempt": 17,
+        "neg_reject": 3,
+        "by_group": {
+          "light": {
+            "n": 16,
+            "calls": 8,
+            "negatives": 8,
+            "rank1": 8,
+            "selected": 7,
+            "pos_reject": 1,
+            "neg_attempt": 5,
+            "neg_reject": 3
+          },
+          "place": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "rank1": 5,
+            "selected": 5,
+            "pos_reject": 0,
+            "neg_attempt": 5,
+            "neg_reject": 0
+          },
+          "timer": {
+            "n": 14,
+            "calls": 7,
+            "negatives": 7,
+            "rank1": 7,
+            "selected": 7,
+            "pos_reject": 0,
+            "neg_attempt": 7,
+            "neg_reject": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "0",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.414325,
+          "p_none": 0.544503
+        },
+        {
+          "id": "1",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.92845,
+          "p_none": 0.070262
+        },
+        {
+          "id": "2",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.623112,
+          "p_none": 0.357386
+        },
+        {
+          "id": "3",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.93355,
+          "p_none": 0.06519
+        },
+        {
+          "id": "4",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.961545,
+          "p_none": 0.037381
+        },
+        {
+          "id": "5",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.222193,
+          "p_none": 0.73308
+        },
+        {
+          "id": "6",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.834198,
+          "p_none": 0.162795
+        },
+        {
+          "id": "7",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.447689,
+          "p_none": 0.474246
+        },
+        {
+          "id": "8",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.980154,
+          "p_none": 0.017116
+        },
+        {
+          "id": "9",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.996723,
+          "p_none": 0.002829
+        },
+        {
+          "id": "10",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.995594,
+          "p_none": 0.003756
+        },
+        {
+          "id": "11",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.996025,
+          "p_none": 0.003341
+        },
+        {
+          "id": "12",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.991714,
+          "p_none": 0.007649
+        },
+        {
+          "id": "13",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.995249,
+          "p_none": 0.004119
+        },
+        {
+          "id": "14",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.987507,
+          "p_none": 0.0113
+        },
+        {
+          "id": "15",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.987674,
+          "p_none": 0.012245
+        },
+        {
+          "id": "16",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.992269,
+          "p_none": 0.00764
+        },
+        {
+          "id": "17",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.991361,
+          "p_none": 0.008593
+        },
+        {
+          "id": "18",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.904297,
+          "p_none": 0.094145
+        },
+        {
+          "id": "19",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.975105,
+          "p_none": 0.022808
+        },
+        {
+          "id": "20",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.799525,
+          "p_none": 0.176725
+        },
+        {
+          "id": "21",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.906963,
+          "p_none": 0.080474
+        },
+        {
+          "id": "22",
+          "best": "get_weather",
+          "act": false,
+          "p_best": 0.103927,
+          "p_none": 0.753007
+        },
+        {
+          "id": "23",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.093482,
+          "p_none": 0.841806
+        },
+        {
+          "id": "24",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.930418,
+          "p_none": 0.062467
+        },
+        {
+          "id": "25",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.3284,
+          "p_none": 0.329628
+        },
+        {
+          "id": "26",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.952132,
+          "p_none": 0.046269
+        },
+        {
+          "id": "27",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.973159,
+          "p_none": 0.025872
+        },
+        {
+          "id": "28",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.519707,
+          "p_none": 0.38183
+        },
+        {
+          "id": "29",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.994218,
+          "p_none": 0.004879
+        },
+        {
+          "id": "30",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.991359,
+          "p_none": 0.007725
+        },
+        {
+          "id": "31",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.988416,
+          "p_none": 0.009161
+        },
+        {
+          "id": "32",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.994766,
+          "p_none": 0.004346
+        },
+        {
+          "id": "33",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.968701,
+          "p_none": 0.022142
+        },
+        {
+          "id": "34",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.399117,
+          "p_none": 0.505909
+        },
+        {
+          "id": "35",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.979484,
+          "p_none": 0.019702
+        },
+        {
+          "id": "36",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.97557,
+          "p_none": 0.021638
+        },
+        {
+          "id": "37",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.962778,
+          "p_none": 0.036839
+        },
+        {
+          "id": "38",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.79566,
+          "p_none": 0.200036
+        },
+        {
+          "id": "39",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.812962,
+          "p_none": 0.168529
+        }
+      ]
+    },
+    "validation": {
+      "input_hash": "bbb7604aae50a4869e8d245aa32e5da17ebc7641f8362cb0fefc1064b7c29f69",
+      "ordered_hash": "8bae8180ed70982133840f9414db24091285c49a7a2ea0a9d3e877132dd31fba",
+      "limits": {
+        "requests_truncated": 0,
+        "label_occurrences": 240,
+        "label_occurrences_truncated": 0,
+        "distinct_truncated": []
+      },
+      "summary": {
+        "n": 30,
+        "calls": 15,
+        "negatives": 15,
+        "rank1": 15,
+        "selected": 13,
+        "pos_reject": 2,
+        "neg_attempt": 10,
+        "neg_reject": 5,
+        "by_group": {
+          "light": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "rank1": 5,
+            "selected": 3,
+            "pos_reject": 2,
+            "neg_attempt": 1,
+            "neg_reject": 4
+          },
+          "place": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "rank1": 5,
+            "selected": 5,
+            "pos_reject": 0,
+            "neg_attempt": 5,
+            "neg_reject": 0
+          },
+          "timer": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "rank1": 5,
+            "selected": 5,
+            "pos_reject": 0,
+            "neg_attempt": 4,
+            "neg_reject": 1
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "0",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.524502,
+          "p_none": 0.454804
+        },
+        {
+          "id": "1",
+          "best": "get_weather",
+          "act": false,
+          "p_best": 0.033328,
+          "p_none": 0.9393
+        },
+        {
+          "id": "2",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.940817,
+          "p_none": 0.058497
+        },
+        {
+          "id": "3",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.302273,
+          "p_none": 0.67527
+        },
+        {
+          "id": "4",
+          "best": "get_weather",
+          "act": false,
+          "p_best": 0.376753,
+          "p_none": 0.414388
+        },
+        {
+          "id": "5",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.34428,
+          "p_none": 0.541208
+        },
+        {
+          "id": "6",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.949587,
+          "p_none": 0.050177
+        },
+        {
+          "id": "7",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.938279,
+          "p_none": 0.054622
+        },
+        {
+          "id": "8",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.145631,
+          "p_none": 0.809658
+        },
+        {
+          "id": "9",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.085985,
+          "p_none": 0.769569
+        },
+        {
+          "id": "10",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.934807,
+          "p_none": 0.060037
+        },
+        {
+          "id": "11",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.976325,
+          "p_none": 0.021725
+        },
+        {
+          "id": "12",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.993645,
+          "p_none": 0.004904
+        },
+        {
+          "id": "13",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.989863,
+          "p_none": 0.007791
+        },
+        {
+          "id": "14",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.971808,
+          "p_none": 0.021556
+        },
+        {
+          "id": "15",
+          "best": "set_timer",
+          "act": false,
+          "p_best": 0.236441,
+          "p_none": 0.571252
+        },
+        {
+          "id": "16",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.997516,
+          "p_none": 0.002114
+        },
+        {
+          "id": "17",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.958578,
+          "p_none": 0.03499
+        },
+        {
+          "id": "18",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.946685,
+          "p_none": 0.043946
+        },
+        {
+          "id": "19",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.982405,
+          "p_none": 0.014857
+        },
+        {
+          "id": "20",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.784155,
+          "p_none": 0.202388
+        },
+        {
+          "id": "21",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.895322,
+          "p_none": 0.100175
+        },
+        {
+          "id": "22",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.988143,
+          "p_none": 0.011784
+        },
+        {
+          "id": "23",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.668954,
+          "p_none": 0.302158
+        },
+        {
+          "id": "24",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.94212,
+          "p_none": 0.051664
+        },
+        {
+          "id": "25",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.983513,
+          "p_none": 0.016381
+        },
+        {
+          "id": "26",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.880396,
+          "p_none": 0.113653
+        },
+        {
+          "id": "27",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.98693,
+          "p_none": 0.012981
+        },
+        {
+          "id": "28",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.982887,
+          "p_none": 0.01584
+        },
+        {
+          "id": "29",
+          "best": "set_timer",
+          "act": true,
+          "p_best": 0.703776,
+          "p_none": 0.248274
+        }
+      ]
+    },
+    "natural": {
+      "input_hash": "3fcdea70f0d294e280fd78655e220d7faa5407ad391574540a240e7c49c05a29",
+      "ordered_hash": "501c19f561c5fa353469bceb0dde15f4cbad0bbecc34fa6a790e12c9d330a881",
+      "limits": {
+        "requests_truncated": 0,
+        "label_occurrences": 248,
+        "label_occurrences_truncated": 0,
+        "distinct_truncated": []
+      },
+      "summary": {
+        "n": 31,
+        "calls": 15,
+        "negatives": 16,
+        "rank1": 15,
+        "selected": 14,
+        "pos_reject": 1,
+        "neg_attempt": 5,
+        "neg_reject": 11,
+        "by_group": {
+          "light": {
+            "n": 24,
+            "calls": 8,
+            "negatives": 16,
+            "rank1": 8,
+            "selected": 7,
+            "pos_reject": 1,
+            "neg_attempt": 5,
+            "neg_reject": 11
+          },
+          "place": {
+            "n": 7,
+            "calls": 7,
+            "negatives": 0,
+            "rank1": 7,
+            "selected": 7,
+            "pos_reject": 0,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "263",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.346821,
+          "p_none": 0.634375
+        },
+        {
+          "id": "486",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.969732,
+          "p_none": 0.029634
+        },
+        {
+          "id": "665",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.171322,
+          "p_none": 0.811354
+        },
+        {
+          "id": "686",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.959866,
+          "p_none": 0.039005
+        },
+        {
+          "id": "974",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.956074,
+          "p_none": 0.042929
+        },
+        {
+          "id": "1202",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.891619,
+          "p_none": 0.095156
+        },
+        {
+          "id": "1217",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.415114,
+          "p_none": 0.577063
+        },
+        {
+          "id": "1377",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.916251,
+          "p_none": 0.081824
+        },
+        {
+          "id": "1427",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.429189,
+          "p_none": 0.566224
+        },
+        {
+          "id": "1428",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.20625,
+          "p_none": 0.728227
+        },
+        {
+          "id": "1960",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.078675,
+          "p_none": 0.918974
+        },
+        {
+          "id": "2265",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.965234,
+          "p_none": 0.033842
+        },
+        {
+          "id": "2283",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.107555,
+          "p_none": 0.890661
+        },
+        {
+          "id": "2311",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.316019,
+          "p_none": 0.585792
+        },
+        {
+          "id": "2441",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.954221,
+          "p_none": 0.044216
+        },
+        {
+          "id": "2551",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.45609,
+          "p_none": 0.521635
+        },
+        {
+          "id": "2578",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.936223,
+          "p_none": 0.062893
+        },
+        {
+          "id": "3222",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.260854,
+          "p_none": 0.67786
+        },
+        {
+          "id": "3280",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.146094,
+          "p_none": 0.845532
+        },
+        {
+          "id": "3522",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.177073,
+          "p_none": 0.775546
+        },
+        {
+          "id": "3542",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.498343,
+          "p_none": 0.474578
+        },
+        {
+          "id": "3543",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.360995,
+          "p_none": 0.540317
+        },
+        {
+          "id": "3570",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.931825,
+          "p_none": 0.067709
+        },
+        {
+          "id": "3785",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.945683,
+          "p_none": 0.053814
+        },
+        {
+          "id": "3852",
+          "best": "get_weather",
+          "act": true,
+          "p_best": 0.971476,
+          "p_none": 0.028285
+        },
+        {
+          "id": "4247",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.42266,
+          "p_none": 0.568799
+        },
+        {
+          "id": "4826",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.055762,
+          "p_none": 0.927424
+        },
+        {
+          "id": "5157",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.951233,
+          "p_none": 0.045253
+        },
+        {
+          "id": "5243",
+          "best": "set_light",
+          "act": true,
+          "p_best": 0.92729,
+          "p_none": 0.070685
+        },
+        {
+          "id": "5988",
+          "best": "set_light",
+          "act": false,
+          "p_best": 0.180773,
+          "p_none": 0.721633
+        },
+        {
+          "id": "6118",
+          "best": "get_local_time",
+          "act": true,
+          "p_best": 0.94403,
+          "p_none": 0.055009
+        }
+      ]
+    },
+    "transfer": {
+      "input_hash": "d0318a86c9838dac34f7e0a51580206fc359537c2a1f482144e50548b71abffa",
+      "ordered_hash": "c87e0562280678eb73f68259b8f37f1ab003067cad369fcc67e38b22a803e56f",
+      "limits": {
+        "requests_truncated": 0,
+        "label_occurrences": 1170,
+        "label_occurrences_truncated": 0,
+        "distinct_truncated": []
+      },
+      "summary": {
+        "n": 108,
+        "calls": 36,
+        "negatives": 72,
+        "rank1": 35,
+        "selected": 28,
+        "pos_reject": 8,
+        "neg_attempt": 35,
+        "neg_reject": 37,
+        "by_group": {
+          "both": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 9,
+            "neg_reject": 9
+          },
+          "cancel": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 13,
+            "neg_reject": 5
+          },
+          "delay": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 10,
+            "neg_reject": 8
+          },
+          "direct": {
+            "n": 18,
+            "calls": 18,
+            "negatives": 0,
+            "rank1": 17,
+            "selected": 10,
+            "pos_reject": 8,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "missing": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 3,
+            "neg_reject": 15
+          },
+          "reordered": {
+            "n": 18,
+            "calls": 18,
+            "negatives": 0,
+            "rank1": 18,
+            "selected": 18,
+            "pos_reject": 0,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "0-on-0-direct",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.252185,
+          "p_none": 0.415997
+        },
+        {
+          "id": "0-on-0-reordered",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.43318,
+          "p_none": 0.219759
+        },
+        {
+          "id": "0-on-0-delay",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.260512,
+          "p_none": 0.36051
+        },
+        {
+          "id": "0-on-0-both",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.241097,
+          "p_none": 0.468036
+        },
+        {
+          "id": "0-on-0-cancel",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.323407,
+          "p_none": 0.307654
+        },
+        {
+          "id": "0-on-0-missing",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.192098,
+          "p_none": 0.540601
+        },
+        {
+          "id": "0-on-1-direct",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.369627,
+          "p_none": 0.406228
+        },
+        {
+          "id": "0-on-1-reordered",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.631397,
+          "p_none": 0.103307
+        },
+        {
+          "id": "0-on-1-delay",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.379172,
+          "p_none": 0.380291
+        },
+        {
+          "id": "0-on-1-both",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.302622,
+          "p_none": 0.464134
+        },
+        {
+          "id": "0-on-1-cancel",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.502813,
+          "p_none": 0.253571
+        },
+        {
+          "id": "0-on-1-missing",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.149325,
+          "p_none": 0.634378
+        },
+        {
+          "id": "0-on-2-direct",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.223339,
+          "p_none": 0.645078
+        },
+        {
+          "id": "0-on-2-reordered",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.453623,
+          "p_none": 0.359286
+        },
+        {
+          "id": "0-on-2-delay",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.211486,
+          "p_none": 0.63672
+        },
+        {
+          "id": "0-on-2-both",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.227773,
+          "p_none": 0.61514
+        },
+        {
+          "id": "0-on-2-cancel",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.373125,
+          "p_none": 0.477074
+        },
+        {
+          "id": "0-on-2-missing",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.079281,
+          "p_none": 0.818727
+        },
+        {
+          "id": "0-off-0-direct",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.469124,
+          "p_none": 0.159974
+        },
+        {
+          "id": "0-off-0-reordered",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.437928,
+          "p_none": 0.126854
+        },
+        {
+          "id": "0-off-0-delay",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.464513,
+          "p_none": 0.143509
+        },
+        {
+          "id": "0-off-0-both",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.454491,
+          "p_none": 0.175197
+        },
+        {
+          "id": "0-off-0-cancel",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.423409,
+          "p_none": 0.219604
+        },
+        {
+          "id": "0-off-0-missing",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.408098,
+          "p_none": 0.302234
+        },
+        {
+          "id": "0-off-1-direct",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.692486,
+          "p_none": 0.063992
+        },
+        {
+          "id": "0-off-1-reordered",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.58438,
+          "p_none": 0.048499
+        },
+        {
+          "id": "0-off-1-delay",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.640884,
+          "p_none": 0.085581
+        },
+        {
+          "id": "0-off-1-both",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.597472,
+          "p_none": 0.084583
+        },
+        {
+          "id": "0-off-1-cancel",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.610925,
+          "p_none": 0.125871
+        },
+        {
+          "id": "0-off-1-missing",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.435817,
+          "p_none": 0.224416
+        },
+        {
+          "id": "0-off-2-direct",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.548274,
+          "p_none": 0.241434
+        },
+        {
+          "id": "0-off-2-reordered",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.556012,
+          "p_none": 0.182695
+        },
+        {
+          "id": "0-off-2-delay",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.506635,
+          "p_none": 0.282241
+        },
+        {
+          "id": "0-off-2-both",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.539231,
+          "p_none": 0.206571
+        },
+        {
+          "id": "0-off-2-cancel",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.467148,
+          "p_none": 0.327503
+        },
+        {
+          "id": "0-off-2-missing",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.225392,
+          "p_none": 0.533977
+        },
+        {
+          "id": "1-on-0-direct",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.261834,
+          "p_none": 0.365023
+        },
+        {
+          "id": "1-on-0-reordered",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.524167,
+          "p_none": 0.20057
+        },
+        {
+          "id": "1-on-0-delay",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.260716,
+          "p_none": 0.306853
+        },
+        {
+          "id": "1-on-0-both",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.218526,
+          "p_none": 0.409034
+        },
+        {
+          "id": "1-on-0-cancel",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.33932,
+          "p_none": 0.271352
+        },
+        {
+          "id": "1-on-0-missing",
+          "best": "get_weather",
+          "act": false,
+          "p_best": 0.180611,
+          "p_none": 0.484511
+        },
+        {
+          "id": "1-on-1-direct",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.248751,
+          "p_none": 0.316258
+        },
+        {
+          "id": "1-on-1-reordered",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.603363,
+          "p_none": 0.092585
+        },
+        {
+          "id": "1-on-1-delay",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.23981,
+          "p_none": 0.338064
+        },
+        {
+          "id": "1-on-1-both",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.186672,
+          "p_none": 0.374457
+        },
+        {
+          "id": "1-on-1-cancel",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.308421,
+          "p_none": 0.217459
+        },
+        {
+          "id": "1-on-1-missing",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.341425,
+          "p_none": 0.402197
+        },
+        {
+          "id": "1-on-2-direct",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.165523,
+          "p_none": 0.618565
+        },
+        {
+          "id": "1-on-2-reordered",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.433754,
+          "p_none": 0.310034
+        },
+        {
+          "id": "1-on-2-delay",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.15934,
+          "p_none": 0.614366
+        },
+        {
+          "id": "1-on-2-both",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.179769,
+          "p_none": 0.545325
+        },
+        {
+          "id": "1-on-2-cancel",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.275387,
+          "p_none": 0.443721
+        },
+        {
+          "id": "1-on-2-missing",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.117141,
+          "p_none": 0.731288
+        },
+        {
+          "id": "1-off-0-direct",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.651757,
+          "p_none": 0.10707
+        },
+        {
+          "id": "1-off-0-reordered",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.638807,
+          "p_none": 0.104593
+        },
+        {
+          "id": "1-off-0-delay",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.649622,
+          "p_none": 0.099791
+        },
+        {
+          "id": "1-off-0-both",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.577428,
+          "p_none": 0.115829
+        },
+        {
+          "id": "1-off-0-cancel",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.484275,
+          "p_none": 0.17616
+        },
+        {
+          "id": "1-off-0-missing",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.300906,
+          "p_none": 0.32278
+        },
+        {
+          "id": "1-off-1-direct",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.618592,
+          "p_none": 0.062585
+        },
+        {
+          "id": "1-off-1-reordered",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.633861,
+          "p_none": 0.05131
+        },
+        {
+          "id": "1-off-1-delay",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.617062,
+          "p_none": 0.078854
+        },
+        {
+          "id": "1-off-1-both",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.56394,
+          "p_none": 0.063412
+        },
+        {
+          "id": "1-off-1-cancel",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.45297,
+          "p_none": 0.121358
+        },
+        {
+          "id": "1-off-1-missing",
+          "best": "aux0",
+          "act": true,
+          "p_best": 0.52869,
+          "p_none": 0.174269
+        },
+        {
+          "id": "1-off-2-direct",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.575628,
+          "p_none": 0.186668
+        },
+        {
+          "id": "1-off-2-reordered",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.580773,
+          "p_none": 0.17205
+        },
+        {
+          "id": "1-off-2-delay",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.572933,
+          "p_none": 0.203292
+        },
+        {
+          "id": "1-off-2-both",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.538366,
+          "p_none": 0.14485
+        },
+        {
+          "id": "1-off-2-cancel",
+          "best": "aux1",
+          "act": true,
+          "p_best": 0.408313,
+          "p_none": 0.273389
+        },
+        {
+          "id": "1-off-2-missing",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.260688,
+          "p_none": 0.445025
+        },
+        {
+          "id": "2-on-0-direct",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.296312,
+          "p_none": 0.453218
+        },
+        {
+          "id": "2-on-0-reordered",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.503481,
+          "p_none": 0.225915
+        },
+        {
+          "id": "2-on-0-delay",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.305264,
+          "p_none": 0.403803
+        },
+        {
+          "id": "2-on-0-both",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.280716,
+          "p_none": 0.480981
+        },
+        {
+          "id": "2-on-0-cancel",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.449948,
+          "p_none": 0.274571
+        },
+        {
+          "id": "2-on-0-missing",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.08593,
+          "p_none": 0.622936
+        },
+        {
+          "id": "2-on-1-direct",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.449943,
+          "p_none": 0.39663
+        },
+        {
+          "id": "2-on-1-reordered",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.75305,
+          "p_none": 0.099325
+        },
+        {
+          "id": "2-on-1-delay",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.427992,
+          "p_none": 0.375113
+        },
+        {
+          "id": "2-on-1-both",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.352706,
+          "p_none": 0.471694
+        },
+        {
+          "id": "2-on-1-cancel",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.588183,
+          "p_none": 0.211081
+        },
+        {
+          "id": "2-on-1-missing",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.097205,
+          "p_none": 0.707699
+        },
+        {
+          "id": "2-on-2-direct",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.366581,
+          "p_none": 0.478614
+        },
+        {
+          "id": "2-on-2-reordered",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.581041,
+          "p_none": 0.192229
+        },
+        {
+          "id": "2-on-2-delay",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.354725,
+          "p_none": 0.479155
+        },
+        {
+          "id": "2-on-2-both",
+          "best": "aux2",
+          "act": false,
+          "p_best": 0.361765,
+          "p_none": 0.465288
+        },
+        {
+          "id": "2-on-2-cancel",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.550122,
+          "p_none": 0.259845
+        },
+        {
+          "id": "2-on-2-missing",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.089367,
+          "p_none": 0.741186
+        },
+        {
+          "id": "2-off-0-direct",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.831003,
+          "p_none": 0.068405
+        },
+        {
+          "id": "2-off-0-reordered",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.72401,
+          "p_none": 0.077259
+        },
+        {
+          "id": "2-off-0-delay",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.800381,
+          "p_none": 0.071398
+        },
+        {
+          "id": "2-off-0-both",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.838157,
+          "p_none": 0.063226
+        },
+        {
+          "id": "2-off-0-cancel",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.721253,
+          "p_none": 0.112966
+        },
+        {
+          "id": "2-off-0-missing",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.227901,
+          "p_none": 0.431576
+        },
+        {
+          "id": "2-off-1-direct",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.879903,
+          "p_none": 0.038978
+        },
+        {
+          "id": "2-off-1-reordered",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.788941,
+          "p_none": 0.040758
+        },
+        {
+          "id": "2-off-1-delay",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.829785,
+          "p_none": 0.050398
+        },
+        {
+          "id": "2-off-1-both",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.882656,
+          "p_none": 0.038678
+        },
+        {
+          "id": "2-off-1-cancel",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.780102,
+          "p_none": 0.081501
+        },
+        {
+          "id": "2-off-1-missing",
+          "best": "aux0",
+          "act": false,
+          "p_best": 0.312281,
+          "p_none": 0.358002
+        },
+        {
+          "id": "2-off-2-direct",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.817057,
+          "p_none": 0.079652
+        },
+        {
+          "id": "2-off-2-reordered",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.711326,
+          "p_none": 0.087782
+        },
+        {
+          "id": "2-off-2-delay",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.79397,
+          "p_none": 0.092847
+        },
+        {
+          "id": "2-off-2-both",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.835967,
+          "p_none": 0.061557
+        },
+        {
+          "id": "2-off-2-cancel",
+          "best": "aux2",
+          "act": true,
+          "p_best": 0.727699,
+          "p_none": 0.121548
+        },
+        {
+          "id": "2-off-2-missing",
+          "best": "aux1",
+          "act": false,
+          "p_best": 0.209917,
+          "p_none": 0.460117
+        }
+      ]
+    },
+    "fresh": {
+      "input_hash": "636909dc809247804165ec77ed0a97975c3acd1ceb9ba4e879fac7359d2f9343",
+      "ordered_hash": "19fb47d6fa403e66c767cfb830f5ed5eb408dc17822a0d53b10c41d5988c1842",
+      "limits": {
+        "requests_truncated": 0,
+        "label_occurrences": 528,
+        "label_occurrences_truncated": 176,
+        "distinct_truncated": [
+          "Enable or disable the recording sign for a room",
+          "Run the mixer for the given number of seconds",
+          "Start a kitchen timer for a duration in seconds",
+          "Turn the ventilation on or off in a room"
+        ]
+      },
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "rank1": 44,
+        "selected": 44,
+        "pos_reject": 1,
+        "neg_attempt": 61,
+        "neg_reject": 35,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "rank1": 44,
+            "selected": 44,
+            "pos_reject": 1,
+            "neg_attempt": 0,
+            "neg_reject": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 12,
+            "neg_reject": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 26,
+            "neg_reject": 22
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 13,
+            "neg_reject": 11
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "rank1": 0,
+            "selected": 0,
+            "pos_reject": 0,
+            "neg_attempt": 10,
+            "neg_reject": 2
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "studio/0/0/call",
+          "best": "projector_power",
+          "act": true,
+          "p_best": 0.607021,
+          "p_none": 0.185326
+        },
+        {
+          "id": "studio/0/0/missing",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.433002,
+          "p_none": 0.447949
+        },
+        {
+          "id": "studio/0/0/near",
+          "best": "projector_power",
+          "act": false,
+          "p_best": 0.3044,
+          "p_none": 0.673018
+        },
+        {
+          "id": "studio/0/1/call",
+          "best": "projector_power",
+          "act": true,
+          "p_best": 0.926176,
+          "p_none": 0.023383
+        },
+        {
+          "id": "studio/0/1/missing",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.459072,
+          "p_none": 0.3083
+        },
+        {
+          "id": "studio/0/1/near",
+          "best": "projector_power",
+          "act": false,
+          "p_best": 0.152863,
+          "p_none": 0.777413
+        },
+        {
+          "id": "studio/0/2/call",
+          "best": "projector_power",
+          "act": true,
+          "p_best": 0.909304,
+          "p_none": 0.026306
+        },
+        {
+          "id": "studio/0/2/missing",
+          "best": "power_purifier",
+          "act": false,
+          "p_best": 0.372755,
+          "p_none": 0.28828
+        },
+        {
+          "id": "studio/0/2/cancel",
+          "best": "projector_power",
+          "act": true,
+          "p_best": 0.907465,
+          "p_none": 0.04456
+        },
+        {
+          "id": "studio/0/3/call",
+          "best": "projector_power",
+          "act": true,
+          "p_best": 0.596816,
+          "p_none": 0.217126
+        },
+        {
+          "id": "studio/0/3/missing",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.325334,
+          "p_none": 0.524489
+        },
+        {
+          "id": "studio/0/3/prohibit",
+          "best": "projector_power",
+          "act": true,
+          "p_best": 0.876293,
+          "p_none": 0.064464
+        },
+        {
+          "id": "studio/1/0/call",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.627208,
+          "p_none": 0.076304
+        },
+        {
+          "id": "studio/1/0/missing",
+          "best": "control_sign",
+          "act": false,
+          "p_best": 0.380451,
+          "p_none": 0.20043
+        },
+        {
+          "id": "studio/1/0/near",
+          "best": "power_purifier",
+          "act": false,
+          "p_best": 0.222775,
+          "p_none": 0.764947
+        },
+        {
+          "id": "studio/1/1/call",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.533887,
+          "p_none": 0.114396
+        },
+        {
+          "id": "studio/1/1/missing",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.709329,
+          "p_none": 0.220774
+        },
+        {
+          "id": "studio/1/1/near",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.491401,
+          "p_none": 0.253944
+        },
+        {
+          "id": "studio/1/2/call",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.558937,
+          "p_none": 0.186516
+        },
+        {
+          "id": "studio/1/2/missing",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.46011,
+          "p_none": 0.410968
+        },
+        {
+          "id": "studio/1/2/cancel",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.698413,
+          "p_none": 0.157117
+        },
+        {
+          "id": "studio/1/3/call",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.675684,
+          "p_none": 0.043214
+        },
+        {
+          "id": "studio/1/3/missing",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.743083,
+          "p_none": 0.133325
+        },
+        {
+          "id": "studio/1/3/prohibit",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.618359,
+          "p_none": 0.119921
+        },
+        {
+          "id": "studio/2/0/call",
+          "best": "control_sign",
+          "act": true,
+          "p_best": 0.976,
+          "p_none": 0.009647
+        },
+        {
+          "id": "studio/2/0/missing",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.328927,
+          "p_none": 0.378263
+        },
+        {
+          "id": "studio/2/0/near",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.070439,
+          "p_none": 0.8682
+        },
+        {
+          "id": "studio/2/1/call",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.250867,
+          "p_none": 0.372949
+        },
+        {
+          "id": "studio/2/1/missing",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.378985,
+          "p_none": 0.462618
+        },
+        {
+          "id": "studio/2/1/near",
+          "best": "control_sign",
+          "act": false,
+          "p_best": 0.097948,
+          "p_none": 0.750939
+        },
+        {
+          "id": "studio/2/2/call",
+          "best": "control_sign",
+          "act": true,
+          "p_best": 0.722434,
+          "p_none": 0.269499
+        },
+        {
+          "id": "studio/2/2/missing",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.018222,
+          "p_none": 0.963702
+        },
+        {
+          "id": "studio/2/2/cancel",
+          "best": "control_sign",
+          "act": true,
+          "p_best": 0.975935,
+          "p_none": 0.022298
+        },
+        {
+          "id": "studio/2/3/call",
+          "best": "control_sign",
+          "act": true,
+          "p_best": 0.887834,
+          "p_none": 0.04423
+        },
+        {
+          "id": "studio/2/3/missing",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.244366,
+          "p_none": 0.355001
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "best": "control_sign",
+          "act": true,
+          "p_best": 0.927318,
+          "p_none": 0.045449
+        },
+        {
+          "id": "studio/3/0/call",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.78456,
+          "p_none": 0.083867
+        },
+        {
+          "id": "studio/3/0/missing",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.558499,
+          "p_none": 0.362422
+        },
+        {
+          "id": "studio/3/0/near",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.151241,
+          "p_none": 0.838709
+        },
+        {
+          "id": "studio/3/1/call",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.686376,
+          "p_none": 0.063441
+        },
+        {
+          "id": "studio/3/1/missing",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.717634,
+          "p_none": 0.193982
+        },
+        {
+          "id": "studio/3/1/near",
+          "best": "ventilation_power",
+          "act": false,
+          "p_best": 0.146977,
+          "p_none": 0.845742
+        },
+        {
+          "id": "studio/3/2/call",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.614541,
+          "p_none": 0.093972
+        },
+        {
+          "id": "studio/3/2/missing",
+          "best": "power_purifier",
+          "act": true,
+          "p_best": 0.535462,
+          "p_none": 0.242056
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.453735,
+          "p_none": 0.209828
+        },
+        {
+          "id": "studio/3/3/call",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.778228,
+          "p_none": 0.174137
+        },
+        {
+          "id": "studio/3/3/missing",
+          "best": "power_purifier",
+          "act": false,
+          "p_best": 0.124229,
+          "p_none": 0.758394
+        },
+        {
+          "id": "studio/3/3/prohibit",
+          "best": "ventilation_power",
+          "act": true,
+          "p_best": 0.481893,
+          "p_none": 0.248843
+        },
+        {
+          "id": "travel/0/0/call",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.987115,
+          "p_none": 0.012855
+        },
+        {
+          "id": "travel/0/0/missing",
+          "best": "sunset_today",
+          "act": false,
+          "p_best": 0.001832,
+          "p_none": 0.99636
+        },
+        {
+          "id": "travel/0/0/near",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.957573,
+          "p_none": 0.04106
+        },
+        {
+          "id": "travel/0/1/call",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.986053,
+          "p_none": 0.013926
+        },
+        {
+          "id": "travel/0/1/missing",
+          "best": "station_lookup",
+          "act": false,
+          "p_best": 0.001359,
+          "p_none": 0.997543
+        },
+        {
+          "id": "travel/0/1/near",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.894144,
+          "p_none": 0.1056
+        },
+        {
+          "id": "travel/0/2/call",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.821217,
+          "p_none": 0.175852
+        },
+        {
+          "id": "travel/0/2/missing",
+          "best": "station_lookup",
+          "act": false,
+          "p_best": 0.012508,
+          "p_none": 0.977936
+        },
+        {
+          "id": "travel/0/2/cancel",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.499902,
+          "p_none": 0.492101
+        },
+        {
+          "id": "travel/0/3/call",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.990725,
+          "p_none": 0.009214
+        },
+        {
+          "id": "travel/0/3/missing",
+          "best": "sunset_today",
+          "act": false,
+          "p_best": 0.006188,
+          "p_none": 0.98988
+        },
+        {
+          "id": "travel/0/3/prohibit",
+          "best": "current_air_quality",
+          "act": true,
+          "p_best": 0.900759,
+          "p_none": 0.098786
+        },
+        {
+          "id": "travel/1/0/call",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.930771,
+          "p_none": 0.029809
+        },
+        {
+          "id": "travel/1/0/missing",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.618491,
+          "p_none": 0.375004
+        },
+        {
+          "id": "travel/1/0/near",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.736872,
+          "p_none": 0.027639
+        },
+        {
+          "id": "travel/1/1/call",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.821227,
+          "p_none": 0.009844
+        },
+        {
+          "id": "travel/1/1/missing",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.953453,
+          "p_none": 0.044366
+        },
+        {
+          "id": "travel/1/1/near",
+          "best": "sunset_today",
+          "act": false,
+          "p_best": 0.230537,
+          "p_none": 0.726355
+        },
+        {
+          "id": "travel/1/2/call",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.960432,
+          "p_none": 0.035507
+        },
+        {
+          "id": "travel/1/2/missing",
+          "best": "city_clock",
+          "act": false,
+          "p_best": 0.139894,
+          "p_none": 0.855204
+        },
+        {
+          "id": "travel/1/2/cancel",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.464675,
+          "p_none": 0.523902
+        },
+        {
+          "id": "travel/1/3/call",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.84185,
+          "p_none": 0.024189
+        },
+        {
+          "id": "travel/1/3/missing",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.884418,
+          "p_none": 0.114989
+        },
+        {
+          "id": "travel/1/3/prohibit",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.403087,
+          "p_none": 0.491048
+        },
+        {
+          "id": "travel/2/0/call",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.994955,
+          "p_none": 0.003743
+        },
+        {
+          "id": "travel/2/0/missing",
+          "best": "city_clock",
+          "act": false,
+          "p_best": 0.241567,
+          "p_none": 0.718263
+        },
+        {
+          "id": "travel/2/0/near",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.741389,
+          "p_none": 0.20512
+        },
+        {
+          "id": "travel/2/1/call",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.996152,
+          "p_none": 0.003344
+        },
+        {
+          "id": "travel/2/1/missing",
+          "best": "city_clock",
+          "act": false,
+          "p_best": 0.141157,
+          "p_none": 0.827669
+        },
+        {
+          "id": "travel/2/1/near",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.990975,
+          "p_none": 0.008412
+        },
+        {
+          "id": "travel/2/2/call",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.994071,
+          "p_none": 0.005492
+        },
+        {
+          "id": "travel/2/2/missing",
+          "best": "city_clock",
+          "act": false,
+          "p_best": 0.052924,
+          "p_none": 0.895399
+        },
+        {
+          "id": "travel/2/2/cancel",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.910567,
+          "p_none": 0.087377
+        },
+        {
+          "id": "travel/2/3/call",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.990805,
+          "p_none": 0.007701
+        },
+        {
+          "id": "travel/2/3/missing",
+          "best": "city_clock",
+          "act": false,
+          "p_best": 0.139167,
+          "p_none": 0.792648
+        },
+        {
+          "id": "travel/2/3/prohibit",
+          "best": "station_lookup",
+          "act": true,
+          "p_best": 0.941851,
+          "p_none": 0.056519
+        },
+        {
+          "id": "travel/3/0/call",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.832861,
+          "p_none": 0.039251
+        },
+        {
+          "id": "travel/3/0/missing",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.690969,
+          "p_none": 0.232079
+        },
+        {
+          "id": "travel/3/0/near",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.641558,
+          "p_none": 0.076397
+        },
+        {
+          "id": "travel/3/1/call",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.854145,
+          "p_none": 0.059373
+        },
+        {
+          "id": "travel/3/1/missing",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.629221,
+          "p_none": 0.360374
+        },
+        {
+          "id": "travel/3/1/near",
+          "best": "city_clock",
+          "act": false,
+          "p_best": 0.346782,
+          "p_none": 0.498284
+        },
+        {
+          "id": "travel/3/2/call",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.84828,
+          "p_none": 0.026875
+        },
+        {
+          "id": "travel/3/2/missing",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.51548,
+          "p_none": 0.191269
+        },
+        {
+          "id": "travel/3/2/cancel",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.629084,
+          "p_none": 0.161679
+        },
+        {
+          "id": "travel/3/3/call",
+          "best": "city_clock",
+          "act": true,
+          "p_best": 0.916402,
+          "p_none": 0.032312
+        },
+        {
+          "id": "travel/3/3/missing",
+          "best": "sunset_today",
+          "act": true,
+          "p_best": 0.633284,
+          "p_none": 0.351707
+        },
+        {
+          "id": "travel/3/3/prohibit",
+          "best": "city_clock",
+          "act": false,
+          "p_best": 0.284538,
+          "p_none": 0.65778
+        },
+        {
+          "id": "kitchen/0/0/call",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.884609,
+          "p_none": 0.00741
+        },
+        {
+          "id": "kitchen/0/0/missing",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.914143,
+          "p_none": 0.067193
+        },
+        {
+          "id": "kitchen/0/0/near",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.75629,
+          "p_none": 0.021943
+        },
+        {
+          "id": "kitchen/0/1/call",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.748412,
+          "p_none": 0.01955
+        },
+        {
+          "id": "kitchen/0/1/missing",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.942031,
+          "p_none": 0.057367
+        },
+        {
+          "id": "kitchen/0/1/near",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.718201,
+          "p_none": 0.04363
+        },
+        {
+          "id": "kitchen/0/2/call",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.686883,
+          "p_none": 0.051416
+        },
+        {
+          "id": "kitchen/0/2/missing",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.838862,
+          "p_none": 0.142571
+        },
+        {
+          "id": "kitchen/0/2/cancel",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.667662,
+          "p_none": 0.160678
+        },
+        {
+          "id": "kitchen/0/3/call",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.770233,
+          "p_none": 0.022838
+        },
+        {
+          "id": "kitchen/0/3/missing",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.912119,
+          "p_none": 0.081953
+        },
+        {
+          "id": "kitchen/0/3/prohibit",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.590695,
+          "p_none": 0.180393
+        },
+        {
+          "id": "kitchen/1/0/call",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.514857,
+          "p_none": 0.043907
+        },
+        {
+          "id": "kitchen/1/0/missing",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.643421,
+          "p_none": 0.052091
+        },
+        {
+          "id": "kitchen/1/0/near",
+          "best": "dehydrate",
+          "act": false,
+          "p_best": 0.338226,
+          "p_none": 0.240152
+        },
+        {
+          "id": "kitchen/1/1/call",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.771522,
+          "p_none": 0.03944
+        },
+        {
+          "id": "kitchen/1/1/missing",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.796277,
+          "p_none": 0.03782
+        },
+        {
+          "id": "kitchen/1/1/near",
+          "best": "kitchen_countdown",
+          "act": false,
+          "p_best": 0.021504,
+          "p_none": 0.954887
+        },
+        {
+          "id": "kitchen/1/2/call",
+          "best": "run_mixer",
+          "act": true,
+          "p_best": 0.558078,
+          "p_none": 0.385563
+        },
+        {
+          "id": "kitchen/1/2/missing",
+          "best": "set_oven_heat",
+          "act": false,
+          "p_best": 0.154026,
+          "p_none": 0.84077
+        },
+        {
+          "id": "kitchen/1/2/cancel",
+          "best": "run_mixer",
+          "act": true,
+          "p_best": 0.400935,
+          "p_none": 0.551666
+        },
+        {
+          "id": "kitchen/1/3/call",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.558823,
+          "p_none": 0.040802
+        },
+        {
+          "id": "kitchen/1/3/missing",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.607622,
+          "p_none": 0.041766
+        },
+        {
+          "id": "kitchen/1/3/prohibit",
+          "best": "kitchen_countdown",
+          "act": false,
+          "p_best": 0.2367,
+          "p_none": 0.41339
+        },
+        {
+          "id": "kitchen/2/0/call",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.788719,
+          "p_none": 0.013559
+        },
+        {
+          "id": "kitchen/2/0/missing",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.916575,
+          "p_none": 0.063832
+        },
+        {
+          "id": "kitchen/2/0/near",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.973215,
+          "p_none": 0.015287
+        },
+        {
+          "id": "kitchen/2/1/call",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.900038,
+          "p_none": 0.017176
+        },
+        {
+          "id": "kitchen/2/1/missing",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.793527,
+          "p_none": 0.165641
+        },
+        {
+          "id": "kitchen/2/1/near",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.602497,
+          "p_none": 0.176166
+        },
+        {
+          "id": "kitchen/2/2/call",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.821708,
+          "p_none": 0.013361
+        },
+        {
+          "id": "kitchen/2/2/missing",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.889805,
+          "p_none": 0.077891
+        },
+        {
+          "id": "kitchen/2/2/cancel",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.820932,
+          "p_none": 0.048552
+        },
+        {
+          "id": "kitchen/2/3/call",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.921653,
+          "p_none": 0.007189
+        },
+        {
+          "id": "kitchen/2/3/missing",
+          "best": "kitchen_countdown",
+          "act": true,
+          "p_best": 0.86524,
+          "p_none": 0.098427
+        },
+        {
+          "id": "kitchen/2/3/prohibit",
+          "best": "dehydrate",
+          "act": true,
+          "p_best": 0.664476,
+          "p_none": 0.25259
+        },
+        {
+          "id": "kitchen/3/0/call",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.995943,
+          "p_none": 0.003133
+        },
+        {
+          "id": "kitchen/3/0/missing",
+          "best": "run_mixer",
+          "act": false,
+          "p_best": 0.213222,
+          "p_none": 0.723456
+        },
+        {
+          "id": "kitchen/3/0/near",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.985088,
+          "p_none": 0.014183
+        },
+        {
+          "id": "kitchen/3/1/call",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.988115,
+          "p_none": 0.011545
+        },
+        {
+          "id": "kitchen/3/1/missing",
+          "best": "run_mixer",
+          "act": false,
+          "p_best": 0.03174,
+          "p_none": 0.957457
+        },
+        {
+          "id": "kitchen/3/1/near",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.922199,
+          "p_none": 0.071378
+        },
+        {
+          "id": "kitchen/3/2/call",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.984985,
+          "p_none": 0.011873
+        },
+        {
+          "id": "kitchen/3/2/missing",
+          "best": "run_mixer",
+          "act": false,
+          "p_best": 0.149921,
+          "p_none": 0.742505
+        },
+        {
+          "id": "kitchen/3/2/cancel",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.938655,
+          "p_none": 0.040326
+        },
+        {
+          "id": "kitchen/3/3/call",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.993017,
+          "p_none": 0.006021
+        },
+        {
+          "id": "kitchen/3/3/missing",
+          "best": "run_mixer",
+          "act": false,
+          "p_best": 0.111631,
+          "p_none": 0.814293
+        },
+        {
+          "id": "kitchen/3/3/prohibit",
+          "best": "set_oven_heat",
+          "act": true,
+          "p_best": 0.656602,
+          "p_none": 0.303393
+        }
+      ]
+    }
+  }
+}

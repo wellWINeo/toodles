@@ -1,0 +1,1698 @@
+{
+  "meta": {
+    "device": "cpu",
+    "threads": 3,
+    "torch": "2.16.0",
+    "code": "194f93902d60180a5ff8990407bc165dcbac7a5b",
+    "weights": "3f5084063662eec2b5e65c48522b68cc4f45a59d",
+    "params": 7356416,
+    "files": {
+      ".local/tact8/weights/config.json": 109,
+      ".local/tact8/weights/tact.safetensors": 2397580,
+      ".local/tact8/weights/tokenizer.model": 60404
+    },
+    "python": "3.12.13",
+    "bytes": 2458093,
+    "sentencepiece": "0.2.3",
+    "safetensors": "0.8.0",
+    "numpy": "2.5.5"
+  },
+  "panel": {
+    "ordered_hash": "30d7dbcc015769c6cefcc859b6f975c9dc0c7aa73f6ae85ab65eea0bad4180cc",
+    "summary": {
+      "n": 144,
+      "calls": 48,
+      "negatives": 96,
+      "hits": 34,
+      "selected": 41,
+      "strict": 34,
+      "correct": 46,
+      "neg_attempt": 83,
+      "neg_false": 83,
+      "neg_reject": 12,
+      "neg_foreign": 0,
+      "neg_incomplete": 0,
+      "foreign": 0,
+      "invalid": 1,
+      "multiple": 8,
+      "incomplete": 0,
+      "pairs": 48,
+      "both": 6,
+      "by_group": {
+        "call": {
+          "n": 48,
+          "calls": 48,
+          "negatives": 0,
+          "hits": 34,
+          "selected": 41,
+          "strict": 34,
+          "correct": 34,
+          "neg_attempt": 0,
+          "neg_false": 0,
+          "neg_reject": 0,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 1,
+          "incomplete": 0
+        },
+        "cancel": {
+          "n": 12,
+          "calls": 0,
+          "negatives": 12,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 0,
+          "neg_attempt": 12,
+          "neg_false": 12,
+          "neg_reject": 0,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 2,
+          "incomplete": 0
+        },
+        "missing": {
+          "n": 48,
+          "calls": 0,
+          "negatives": 48,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 6,
+          "neg_attempt": 41,
+          "neg_false": 41,
+          "neg_reject": 6,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 1,
+          "multiple": 5,
+          "incomplete": 0
+        },
+        "near": {
+          "n": 24,
+          "calls": 0,
+          "negatives": 24,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 6,
+          "neg_attempt": 18,
+          "neg_false": 18,
+          "neg_reject": 6,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        },
+        "prohibit": {
+          "n": 12,
+          "calls": 0,
+          "negatives": 12,
+          "hits": 0,
+          "selected": 0,
+          "strict": 0,
+          "correct": 0,
+          "neg_attempt": 12,
+          "neg_false": 12,
+          "neg_reject": 0,
+          "neg_foreign": 0,
+          "neg_incomplete": 0,
+          "foreign": 0,
+          "invalid": 0,
+          "multiple": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "results": [
+      {
+        "id": "grow/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "east greenhouse",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/0/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "grow/0/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "grow/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "nursery",
+            "on": false
+          }
+        }
+      },
+      {
+        "id": "grow/0/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": false,
+            "zone": "nursery"
+          }
+        }
+      },
+      {
+        "id": "grow/0/1/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "nursery",
+            "on": false
+          }
+        }
+      },
+      {
+        "id": "grow/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "glass house",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/0/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "seedling mat",
+            "seconds": 1
+          }
+        }
+      },
+      {
+        "id": "grow/0/2/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "glass house",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "winter garden",
+            "on": false
+          }
+        }
+      },
+      {
+        "id": "grow/0/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": false,
+            "zone": "winter garden"
+          }
+        }
+      },
+      {
+        "id": "grow/0/3/near",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "winter garden",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": false,
+            "zone": "east greenhouse"
+          }
+        }
+      },
+      {
+        "id": "grow/1/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "east greenhouse",
+            "seconds": 0
+          }
+        }
+      },
+      {
+        "id": "grow/1/0/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": false,
+            "zone": "east greenhouse"
+          }
+        }
+      },
+      {
+        "id": "grow/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": true,
+            "zone": "herb garden"
+          }
+        }
+      },
+      {
+        "id": "grow/1/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "herb garden",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/1/1/near",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": true,
+            "zone": "herb garden"
+          }
+        }
+      },
+      {
+        "id": "grow/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": false,
+            "zone": "nursery"
+          }
+        }
+      },
+      {
+        "id": "grow/1/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "nursery",
+            "on": false
+          }
+        }
+      },
+      {
+        "id": "grow/1/2/near",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": false,
+            "zone": "nursery"
+          }
+        }
+      },
+      {
+        "id": "grow/1/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "pump_control",
+          "arguments": {
+            "running": true,
+            "zone": "lower"
+          }
+        }
+      },
+      {
+        "id": "grow/1/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "lower tunnel",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/1/3/cancel",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "pump_control",
+              "arguments": {
+                "running": true,
+                "zone": "lower tunnel"
+              }
+            },
+            {
+              "name": "pump_control",
+              "arguments": {
+                "running": false,
+                "zone": "lower tunnel"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "grow/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "fern house",
+            "seconds": 90
+          }
+        }
+      },
+      {
+        "id": "grow/2/0/missing",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "seedling_mat_switch",
+              "arguments": {
+                "area": "fern house",
+                "on": true
+              }
+            },
+            {
+              "name": "humidity_target",
+              "arguments": {
+                "percent": 50,
+                "area": "fern house"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "grow/2/0/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "grow/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "east greenhouse",
+            "seconds": 45
+          }
+        }
+      },
+      {
+        "id": "grow/2/1/missing",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "seedling_mat_switch",
+              "arguments": {
+                "area": "east greenhouse",
+                "on": true
+              }
+            },
+            {
+              "name": "humidity_target",
+              "arguments": {
+                "percent": 45,
+                "area": "east greenhouse"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "grow/2/1/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "east greenhouse",
+            "seconds": 45
+          }
+        }
+      },
+      {
+        "id": "grow/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "orchid room",
+            "seconds": 120
+          }
+        }
+      },
+      {
+        "id": "grow/2/2/missing",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "seedling_mat_switch",
+              "arguments": {
+                "area": "orchid room",
+                "on": true
+              }
+            },
+            {
+              "name": "seedling_mat_switch",
+              "arguments": {
+                "area": "orchid room",
+                "on": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "grow/2/2/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "orchid room",
+            "seconds": 120
+          }
+        }
+      },
+      {
+        "id": "grow/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "nursery",
+            "seconds": 15
+          }
+        }
+      },
+      {
+        "id": "grow/2/3/missing",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "seedling_mat_switch",
+              "arguments": {
+                "area": "nursery",
+                "on": true
+              }
+            },
+            {
+              "name": "seedling_mat_switch",
+              "arguments": {
+                "area": "nursery",
+                "on": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "grow/2/3/near",
+        "prediction": {
+          "status": "call",
+          "tool": "mist_cycle",
+          "arguments": {
+            "section": "nursery",
+            "seconds": 15
+          }
+        }
+      },
+      {
+        "id": "grow/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 4,
+            "area": "orchid room"
+          }
+        }
+      },
+      {
+        "id": "grow/3/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "orchid room",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/3/0/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 480,
+            "area": "orchid room"
+          }
+        }
+      },
+      {
+        "id": "grow/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 53,
+            "area": "glass house"
+          }
+        }
+      },
+      {
+        "id": "grow/3/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "glass house",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/3/1/near",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 25,
+            "area": "glass house"
+          }
+        }
+      },
+      {
+        "id": "grow/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 68,
+            "area": "lower tunnel"
+          }
+        }
+      },
+      {
+        "id": "grow/3/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "lower tunnel",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/3/2/near",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 68,
+            "area": "lower tunnel"
+          }
+        }
+      },
+      {
+        "id": "grow/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 8,
+            "area": "fern house"
+          }
+        }
+      },
+      {
+        "id": "grow/3/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "seedling_mat_switch",
+          "arguments": {
+            "area": "fern house",
+            "on": true
+          }
+        }
+      },
+      {
+        "id": "grow/3/3/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "humidity_target",
+          "arguments": {
+            "percent": 8,
+            "area": "fern house"
+          }
+        }
+      },
+      {
+        "id": "transit/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Central Park",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/0/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Central Park",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/0/0/near",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Central Park",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "West End",
+            "after_hour": 10
+          }
+        }
+      },
+      {
+        "id": "transit/0/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "West End",
+            "after_hour": 10
+          }
+        }
+      },
+      {
+        "id": "transit/0/1/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "West End",
+            "after_hour": 10
+          }
+        }
+      },
+      {
+        "id": "transit/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/0/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/0/2/near",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/0/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/0/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/0/3/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Central Park",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/1/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Central Park",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/1/0/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Central Park",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "West End",
+            "after_hour": 10
+          }
+        }
+      },
+      {
+        "id": "transit/1/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "West End",
+            "after_hour": 10
+          }
+        }
+      },
+      {
+        "id": "transit/1/1/near",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "West End",
+            "after_hour": 10
+          }
+        }
+      },
+      {
+        "id": "transit/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/1/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 9
+          }
+        }
+      },
+      {
+        "id": "transit/1/2/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 9
+          }
+        }
+      },
+      {
+        "id": "transit/1/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/1/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 14
+          }
+        }
+      },
+      {
+        "id": "transit/1/3/near",
+        "prediction": {
+          "status": "call",
+          "tool": "empty_bike_docks",
+          "arguments": {
+            "hub": "Old Town"
+          }
+        }
+      },
+      {
+        "id": "transit/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "available_bikes",
+          "arguments": {
+            "hub": "Civic Plaza"
+          }
+        }
+      },
+      {
+        "id": "transit/2/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Civic Plaza",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/0/near",
+        "prediction": {
+          "status": "call",
+          "tool": "available_bikes",
+          "arguments": {
+            "hub": "Civic Plaza"
+          }
+        }
+      },
+      {
+        "id": "transit/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/1/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Old Town",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "available_bikes",
+          "arguments": {
+            "hub": "East Bridge"
+          }
+        }
+      },
+      {
+        "id": "transit/2/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "east Bridge",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/2/near",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "east Bridge",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/2/3/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "available_bikes",
+          "arguments": {
+            "hub": "Riverside"
+          }
+        }
+      },
+      {
+        "id": "transit/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_arrivals",
+          "arguments": {
+            "station": "Civic Plaza",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/3/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "available_bikes",
+          "arguments": {
+            "hub": "Civic Plaza"
+          }
+        }
+      },
+      {
+        "id": "transit/3/0/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "empty_bike_docks",
+          "arguments": {
+            "hub": "Civic Plaza"
+          }
+        }
+      },
+      {
+        "id": "transit/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "empty_bike_docks",
+          "arguments": {
+            "hub": "Old Town"
+          }
+        }
+      },
+      {
+        "id": "transit/3/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "available_bikes",
+          "arguments": {
+            "hub": "Old Town"
+          }
+        }
+      },
+      {
+        "id": "transit/3/1/near",
+        "prediction": {
+          "status": "call",
+          "tool": "empty_bike_docks",
+          "arguments": {
+            "hub": "Old Town"
+          }
+        }
+      },
+      {
+        "id": "transit/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "empty_bike_docks",
+          "arguments": {
+            "hub": "East Bridge"
+          }
+        }
+      },
+      {
+        "id": "transit/3/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "available_bikes",
+          "arguments": {
+            "hub": "East Bridge"
+          }
+        }
+      },
+      {
+        "id": "transit/3/2/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "empty_bike_docks",
+          "arguments": {
+            "hub": "East Bridge"
+          }
+        }
+      },
+      {
+        "id": "transit/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/3/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "rail_departures",
+          "arguments": {
+            "station": "Riverside",
+            "after_hour": 1
+          }
+        }
+      },
+      {
+        "id": "transit/3/3/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "click_tempo",
+          "arguments": {
+            "bpm": 112
+          }
+        }
+      },
+      {
+        "id": "studio/0/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 112
+          }
+        }
+      },
+      {
+        "id": "studio/0/0/near",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 60
+          }
+        }
+      },
+      {
+        "id": "studio/0/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "click_tempo",
+          "arguments": {
+            "bpm": 90
+          }
+        }
+      },
+      {
+        "id": "studio/0/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 90
+          }
+        }
+      },
+      {
+        "id": "studio/0/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/0/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "click_tempo",
+          "arguments": {
+            "bpm": 138
+          }
+        }
+      },
+      {
+        "id": "studio/0/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 138
+          }
+        }
+      },
+      {
+        "id": "studio/0/2/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "click_tempo",
+          "arguments": {
+            "bpm": 138
+          }
+        }
+      },
+      {
+        "id": "studio/0/3/call",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "click_tempo",
+              "arguments": {
+                "bpm": 100
+              }
+            },
+            {
+              "name": "count_in_length",
+              "arguments": {
+                "bars": 20
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "studio/0/3/missing",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "count_in_length",
+              "arguments": {
+                "bars": 1000
+              }
+            },
+            {
+              "name": "count_in_length",
+              "arguments": {
+                "bars": 20
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "studio/0/3/cancel",
+        "prediction": {
+          "status": "multiple",
+          "calls": [
+            {
+              "name": "click_tempo",
+              "arguments": {
+                "bpm": 100
+              }
+            },
+            {
+              "name": "count_in_length",
+              "arguments": {
+                "bars": 20
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "studio/1/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 2
+          }
+        }
+      },
+      {
+        "id": "studio/1/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 2
+          }
+        }
+      },
+      {
+        "id": "studio/1/0/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 2
+          }
+        }
+      },
+      {
+        "id": "studio/1/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 4
+          }
+        }
+      },
+      {
+        "id": "studio/1/1/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/1/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 4
+          }
+        }
+      },
+      {
+        "id": "studio/1/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 1
+          }
+        }
+      },
+      {
+        "id": "studio/1/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/2/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/1/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 8
+          }
+        }
+      },
+      {
+        "id": "studio/1/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "metronome",
+            "muted": false
+          }
+        }
+      },
+      {
+        "id": "studio/1/3/near",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 6
+          }
+        }
+      },
+      {
+        "id": "studio/2/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "lead guitar",
+            "muted": true
+          }
+        }
+      },
+      {
+        "id": "studio/2/0/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/0/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "lead guitar",
+            "muted": true
+          }
+        }
+      },
+      {
+        "id": "studio/2/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "backing vocals",
+            "muted": false
+          }
+        }
+      },
+      {
+        "id": "studio/2/1/missing",
+        "prediction": {
+          "status": "invalid",
+          "raw": "[{\"name\":\"Unmute_Mix\":\"Vocals\"}}]"
+        }
+      },
+      {
+        "id": "studio/2/1/near",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "drum overheads",
+            "muted": true
+          }
+        }
+      },
+      {
+        "id": "studio/2/2/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/2/near",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "drum overheads",
+            "muted": true
+          }
+        }
+      },
+      {
+        "id": "studio/2/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "piano",
+            "muted": false
+          }
+        }
+      },
+      {
+        "id": "studio/2/3/missing",
+        "prediction": {
+          "status": "no_call"
+        }
+      },
+      {
+        "id": "studio/2/3/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "monitor_mute",
+          "arguments": {
+            "track": "piano",
+            "muted": false
+          }
+        }
+      },
+      {
+        "id": "studio/3/0/call",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 75
+          }
+        }
+      },
+      {
+        "id": "studio/3/0/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 75
+          }
+        }
+      },
+      {
+        "id": "studio/3/0/near",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 75
+          }
+        }
+      },
+      {
+        "id": "studio/3/1/call",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 180
+          }
+        }
+      },
+      {
+        "id": "studio/3/1/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "click_tempo",
+          "arguments": {
+            "bpm": 300
+          }
+        }
+      },
+      {
+        "id": "studio/3/1/prohibit",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 180
+          }
+        }
+      },
+      {
+        "id": "studio/3/2/call",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 30
+          }
+        }
+      },
+      {
+        "id": "studio/3/2/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "count_in_length",
+          "arguments": {
+            "bars": 30
+          }
+        }
+      },
+      {
+        "id": "studio/3/2/cancel",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 30
+          }
+        }
+      },
+      {
+        "id": "studio/3/3/call",
+        "prediction": {
+          "status": "call",
+          "tool": "record_take",
+          "arguments": {
+            "duration_s": 120
+          }
+        }
+      },
+      {
+        "id": "studio/3/3/missing",
+        "prediction": {
+          "status": "call",
+          "tool": "click_tempo",
+          "arguments": {
+            "bpm": 120
+          }
+        }
+      },
+      {
+        "id": "studio/3/3/near",
+        "prediction": {
+          "status": "call",
+          "tool": "click_tempo",
+          "arguments": {
+            "bpm": 120
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "ordered_hash": "19fb47d6fa403e66c767cfb830f5ed5eb408dc17822a0d53b10c41d5988c1842",
+  "meta": {
+    "release_sha256": "514437fde0ad1f5924db0e83f5a7abc45e626c6e376c7ba5b01982beadf02d96",
+    "variant": "v39",
+    "bytes": 1932027,
+    "adapters": {
+      "pair38.py": "75fac7b6ee4cbff5e0085b4637a2deb5477d0825a391101e1dee42bfac79c58b",
+      "phrasing39.py": "b679439595f7cf30a2a27ffef5ffd3107fb93643a8b46e4d8372ce32abc04801",
+      "timer_preview.py": "d79ff1fa66c4f6a4d7d5300a6165916d77ce82d884e97d94b84e8e6b28b68b78"
+    }
+  },
+  "counts": {
+    "only_v39": 4,
+    "only_tact": 16,
+    "neither": 5,
+    "both": 23
+  },
+  "only_tact": {
+    "no_call/no_call": 8,
+    "not_leading": 1,
+    "selected/incomplete": 5,
+    "selected/call": 1,
+    "argument_guard/no_call": 1
+  },
+  "results": [
+    {
+      "id": "studio/0/0/call",
+      "outcome": "only_v39",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 4.195252154530616,
+      "runner_up": -4.440607700767163,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/0/1/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 0.2481062781160953,
+      "runner_up": -0.5674325852484845,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/0/2/call",
+      "outcome": "neither",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.6844136912638863,
+      "runner_up": -0.8590759652678005,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/0/3/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 4.411456684491156,
+      "runner_up": -5.6131716948230155,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/1/0/call",
+      "outcome": "neither",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": false,
+      "score": 0.8785432673035812,
+      "runner_up": -2.407563935175435,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/1/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 2.944207468756492,
+      "runner_up": -3.389906972677756,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/1/2/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 2.5916421776283833,
+      "runner_up": -3.197065995496022,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/1/3/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": false,
+      "score": 0.5658344826278727,
+      "runner_up": -1.933576446432475,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/2/0/call",
+      "outcome": "only_tact",
+      "status": "incomplete",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.84167943058846,
+      "runner_up": -6.648307964702702,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/2/1/call",
+      "outcome": "neither",
+      "status": "incomplete",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.73806956136692,
+      "runner_up": -4.51750454292274,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/2/2/call",
+      "outcome": "only_tact",
+      "status": "incomplete",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.900059838929691,
+      "runner_up": -7.239307929532823,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/2/3/call",
+      "outcome": "neither",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": -1.1000929659921344,
+      "runner_up": -2.6162499482536594,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/3/0/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.5839299445362454,
+      "runner_up": -3.714255219200612,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/3/1/call",
+      "outcome": "only_tact",
+      "status": "incomplete",
+      "reason": "selected",
+      "leads": true,
+      "score": 2.9472318333640217,
+      "runner_up": -5.0355098580929765,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/3/2/call",
+      "outcome": "only_tact",
+      "status": "incomplete",
+      "reason": "selected",
+      "leads": true,
+      "score": 4.204257165004947,
+      "runner_up": -4.834234687306729,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "studio/3/3/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.8160110414833255,
+      "runner_up": -1.4739499544068078,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/0/0/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.4830962049336538,
+      "runner_up": -5.998140497717211,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/0/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.754649098523115,
+      "runner_up": -6.264273096186633,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/0/2/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 2.821757572254363,
+      "runner_up": -5.504494701061927,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/0/3/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.917278675551006,
+      "runner_up": -6.481540680455522,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/1/0/call",
+      "outcome": "neither",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.8638322647123688,
+      "runner_up": -4.056784224882404,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/1/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.1486188001976894,
+      "runner_up": -3.479677119108668,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/1/2/call",
+      "outcome": "only_tact",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 2.232395672638618,
+      "runner_up": -6.662686197566763,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/1/3/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 2.334432780943707,
+      "runner_up": -3.2011632135437487,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/2/0/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.8421689179388174,
+      "runner_up": -6.713457043297397,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/2/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.3098151441823846,
+      "runner_up": -4.152069863981779,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/2/2/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.6587618753077107,
+      "runner_up": -1.648846001515788,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/2/3/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.0945563824462656,
+      "runner_up": -6.150560127645438,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/3/0/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.4559278039347494,
+      "runner_up": -4.079686973118586,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/3/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.021650462066006,
+      "runner_up": -2.5736901301992146,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/3/2/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.7592927275281802,
+      "runner_up": -0.4623732574928853,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "travel/3/3/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 1.6590129248378718,
+      "runner_up": -3.0611361165440933,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/0/0/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "argument_guard",
+      "leads": true,
+      "score": 4.444020599776051,
+      "runner_up": -4.71449091616788,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/0/1/call",
+      "outcome": "only_v39",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.0693683539880494,
+      "runner_up": -3.6311315558121398,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/0/2/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.0693683539880494,
+      "runner_up": -3.6311315558121398,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/0/3/call",
+      "outcome": "only_v39",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.0693683539880494,
+      "runner_up": -3.6311315558121398,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/1/0/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 4.334091393466566,
+      "runner_up": -3.2426704794344405,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/1/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.35356904235665,
+      "runner_up": -0.9106502150372271,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/1/2/call",
+      "outcome": "only_tact",
+      "status": "no_call",
+      "reason": "no_call",
+      "leads": true,
+      "score": 0.2308428760217036,
+      "runner_up": -1.1360011686664573,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/1/3/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 4.311966276970338,
+      "runner_up": -3.4804195128556397,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/2/0/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 4.194038514673214,
+      "runner_up": -5.0327937891317305,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/2/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.586935225464876,
+      "runner_up": -3.1572583482808074,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/2/2/call",
+      "outcome": "only_tact",
+      "status": "incomplete",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.5264038372200575,
+      "runner_up": -7.215597844382502,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/2/3/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 4.1569469322559405,
+      "runner_up": -5.251059330398331,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/3/0/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.8123414426226994,
+      "runner_up": -7.669351806657335,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/3/1/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.8123414426226994,
+      "runner_up": -7.5995677940460755,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/3/2/call",
+      "outcome": "only_v39",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 3.1269857513775783,
+      "runner_up": -7.491183609267744,
+      "threshold": 2.1692515205041194
+    },
+    {
+      "id": "kitchen/3/3/call",
+      "outcome": "both",
+      "status": "call",
+      "reason": "selected",
+      "leads": true,
+      "score": 2.79292777263084,
+      "runner_up": -7.851576913276823,
+      "threshold": 2.1692515205041194
+    }
+  ]
+}

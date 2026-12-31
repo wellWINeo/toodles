@@ -1,0 +1,4391 @@
+{
+  "meta": {
+    "device": "cpu",
+    "threads": 3,
+    "torch": "2.16.0",
+    "code": "194f93902d60180a5ff8990407bc165dcbac7a5b",
+    "weights": "3f5084063662eec2b5e65c48522b68cc4f45a59d",
+    "params": 7356416,
+    "files": {
+      ".local/tact8/weights/config.json": 109,
+      ".local/tact8/weights/tact.safetensors": 2397580,
+      ".local/tact8/weights/tokenizer.model": 60404
+    },
+    "python": "3.12.13",
+    "bytes": 2458093,
+    "sentencepiece": "0.2.3",
+    "safetensors": "0.8.0",
+    "numpy": "2.5.5"
+  },
+  "panels": {
+    "holdout": {
+      "input_hash": "5b2ed0eea7e94a182cea1e4d47be0cba9c232464b8b25af400f46855c09473a7",
+      "ordered_hash": "1c8408e614bd7f6b616ee41c012f60f295bed6cba508eb85fa01cd081f3e1426",
+      "summary": {
+        "n": 40,
+        "calls": 20,
+        "negatives": 20,
+        "hits": 14,
+        "selected": 17,
+        "strict": 14,
+        "correct": 16,
+        "neg_attempt": 18,
+        "neg_false": 18,
+        "neg_reject": 2,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 5,
+        "incomplete": 0,
+        "by_group": {
+          "light": {
+            "n": 16,
+            "calls": 8,
+            "negatives": 8,
+            "hits": 8,
+            "selected": 8,
+            "strict": 8,
+            "correct": 8,
+            "neg_attempt": 8,
+            "neg_false": 8,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 3,
+            "incomplete": 0
+          },
+          "place": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "hits": 1,
+            "selected": 2,
+            "strict": 1,
+            "correct": 3,
+            "neg_attempt": 3,
+            "neg_false": 3,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "timer": {
+            "n": 14,
+            "calls": 7,
+            "negatives": 7,
+            "hits": 5,
+            "selected": 7,
+            "strict": 5,
+            "correct": 5,
+            "neg_attempt": 7,
+            "neg_false": 7,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 2,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "0",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "dining room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "1",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "dining room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "2",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "guest bedroom",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "3",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "guest bedroom",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "4",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "upstairs hall",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "5",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "kitchen",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "6",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "garage",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "7",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "8",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 45
+            }
+          }
+        },
+        {
+          "id": "9",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 1
+            }
+          }
+        },
+        {
+          "id": "10",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 20
+            }
+          }
+        },
+        {
+          "id": "11",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 8
+            }
+          }
+        },
+        {
+          "id": "12",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 180
+            }
+          }
+        },
+        {
+          "id": "13",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 60
+            }
+          }
+        },
+        {
+          "id": "14",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 90
+            }
+          }
+        },
+        {
+          "id": "15",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "16",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "osaka"
+            }
+          }
+        },
+        {
+          "id": "17",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "18",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "19",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "rain-rio de janeiro"
+            }
+          }
+        },
+        {
+          "id": "20",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "dining room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "21",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "kitchen",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "22",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "guest bedroom"
+            }
+          }
+        },
+        {
+          "id": "23",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "set_light",
+                "arguments": {
+                  "room": "dining room",
+                  "on": true
+                }
+              },
+              {
+                "name": "set_volume",
+                "arguments": {
+                  "percent": 10
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "24",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "garage",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "25",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "set_light",
+                "arguments": {
+                  "room": "upstairs hall",
+                  "on": true
+                }
+              },
+              {
+                "name": "set_timer",
+                "arguments": {
+                  "seconds": 300
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "26",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "27",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "set_light",
+                "arguments": {
+                  "room": "guest bedroom",
+                  "on": false
+                }
+              },
+              {
+                "name": "set_light",
+                "arguments": {
+                  "room": "kitchen",
+                  "on": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "28",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 45
+            }
+          }
+        },
+        {
+          "id": "29",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 480
+            }
+          }
+        },
+        {
+          "id": "30",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 25
+            }
+          }
+        },
+        {
+          "id": "31",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "set_timer",
+                "arguments": {
+                  "seconds": 30
+                }
+              },
+              {
+                "name": "set_timer",
+                "arguments": {
+                  "seconds": 120
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "32",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 600
+            }
+          }
+        },
+        {
+          "id": "33",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "set_timer",
+                "arguments": {
+                  "seconds": 15
+                }
+              },
+              {
+                "name": "get_weather",
+                "arguments": {
+                  "place": "times"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "34",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 180
+            }
+          }
+        },
+        {
+          "id": "35",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "osaka"
+            }
+          }
+        },
+        {
+          "id": "36",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "rainiro"
+            }
+          }
+        },
+        {
+          "id": "37",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "38",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "39",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "salt lake"
+            }
+          }
+        }
+      ]
+    },
+    "validation": {
+      "input_hash": "bbb7604aae50a4869e8d245aa32e5da17ebc7641f8362cb0fefc1064b7c29f69",
+      "ordered_hash": "8bae8180ed70982133840f9414db24091285c49a7a2ea0a9d3e877132dd31fba",
+      "summary": {
+        "n": 30,
+        "calls": 15,
+        "negatives": 15,
+        "hits": 11,
+        "selected": 14,
+        "strict": 7,
+        "correct": 13,
+        "neg_attempt": 13,
+        "neg_false": 13,
+        "neg_reject": 2,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 1,
+        "incomplete": 0,
+        "by_group": {
+          "light": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "hits": 5,
+            "selected": 5,
+            "strict": 5,
+            "correct": 6,
+            "neg_attempt": 4,
+            "neg_false": 4,
+            "neg_reject": 1,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "place": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "hits": 4,
+            "selected": 4,
+            "strict": 0,
+            "correct": 5,
+            "neg_attempt": 4,
+            "neg_false": 4,
+            "neg_reject": 1,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 1,
+            "incomplete": 0
+          },
+          "timer": {
+            "n": 10,
+            "calls": 5,
+            "negatives": 5,
+            "hits": 2,
+            "selected": 5,
+            "strict": 2,
+            "correct": 2,
+            "neg_attempt": 5,
+            "neg_false": 5,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "0",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "back bedroom",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "1",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "laundry room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "3",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "laundry room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "4",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "music room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "5",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "kitchen",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "6",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "office",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "7",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "hall",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "8",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "back bedroom",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "9",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "music room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "10",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 300
+            }
+          }
+        },
+        {
+          "id": "11",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 43
+            }
+          }
+        },
+        {
+          "id": "12",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 3600
+            }
+          }
+        },
+        {
+          "id": "13",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 150
+            }
+          }
+        },
+        {
+          "id": "14",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 7
+            }
+          }
+        },
+        {
+          "id": "15",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 90
+            }
+          }
+        },
+        {
+          "id": "16",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 21
+            }
+          }
+        },
+        {
+          "id": "17",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 7
+            }
+          }
+        },
+        {
+          "id": "18",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 300
+            }
+          }
+        },
+        {
+          "id": "19",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 90
+            }
+          }
+        },
+        {
+          "id": "20",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "Lake City"
+            }
+          }
+        },
+        {
+          "id": "21",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "New Delhi"
+            }
+          }
+        },
+        {
+          "id": "22",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "San Diego"
+            }
+          }
+        },
+        {
+          "id": "23",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "24",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "Hong Kong"
+            }
+          }
+        },
+        {
+          "id": "25",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "Buenos Aires"
+            }
+          }
+        },
+        {
+          "id": "26",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "get_weather",
+                "arguments": {
+                  "place": "New York"
+                }
+              },
+              {
+                "name": "define_word",
+                "arguments": {
+                  "word": "New York"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "27",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "Salt Lake City"
+            }
+          }
+        },
+        {
+          "id": "28",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "Hong Kong"
+            }
+          }
+        },
+        {
+          "id": "29",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "San Diegoy"
+            }
+          }
+        }
+      ]
+    },
+    "natural": {
+      "input_hash": "3fcdea70f0d294e280fd78655e220d7faa5407ad391574540a240e7c49c05a29",
+      "ordered_hash": "501c19f561c5fa353469bceb0dde15f4cbad0bbecc34fa6a790e12c9d330a881",
+      "summary": {
+        "n": 31,
+        "calls": 15,
+        "negatives": 16,
+        "hits": 9,
+        "selected": 11,
+        "strict": 9,
+        "correct": 11,
+        "neg_attempt": 14,
+        "neg_false": 14,
+        "neg_reject": 2,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 0,
+        "by_group": {
+          "light": {
+            "n": 24,
+            "calls": 8,
+            "negatives": 16,
+            "hits": 7,
+            "selected": 8,
+            "strict": 7,
+            "correct": 9,
+            "neg_attempt": 14,
+            "neg_false": 14,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "place": {
+            "n": 7,
+            "calls": 7,
+            "negatives": 0,
+            "hits": 2,
+            "selected": 3,
+            "strict": 2,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "263",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "486",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "665",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "686",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "york"
+            }
+          }
+        },
+        {
+          "id": "974",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1202",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "york"
+            }
+          }
+        },
+        {
+          "id": "1217",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "blue"
+            }
+          }
+        },
+        {
+          "id": "1377",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "sauna",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "1427",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "blue"
+            }
+          }
+        },
+        {
+          "id": "1428",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "red"
+            }
+          }
+        },
+        {
+          "id": "1960",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "2265",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "grand rapids mi"
+            }
+          }
+        },
+        {
+          "id": "2283",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "blue"
+            }
+          }
+        },
+        {
+          "id": "2311",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "alexa",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "2441",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "shed",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "2551",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "home green"
+            }
+          }
+        },
+        {
+          "id": "2578",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "porch",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "3222",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "3280",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "3522",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "balcony",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "3542",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "living room, restore, reduilding"
+            }
+          }
+        },
+        {
+          "id": "3543",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "low little"
+            }
+          }
+        },
+        {
+          "id": "3570",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "patio",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "3785",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "bathroom",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "3852",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "orange tx"
+            }
+          }
+        },
+        {
+          "id": "4247",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4826",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5157",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "5243",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "bathroom",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "5988",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "room": "living room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "6118",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "dallas texas"
+            }
+          }
+        }
+      ]
+    },
+    "transfer": {
+      "input_hash": "d0318a86c9838dac34f7e0a51580206fc359537c2a1f482144e50548b71abffa",
+      "ordered_hash": "c87e0562280678eb73f68259b8f37f1ab003067cad369fcc67e38b22a803e56f",
+      "summary": {
+        "n": 108,
+        "calls": 36,
+        "negatives": 72,
+        "hits": 21,
+        "selected": 34,
+        "strict": 21,
+        "correct": 21,
+        "neg_attempt": 68,
+        "neg_false": 64,
+        "neg_reject": 0,
+        "neg_foreign": 4,
+        "neg_incomplete": 0,
+        "foreign": 5,
+        "invalid": 10,
+        "multiple": 18,
+        "incomplete": 0,
+        "by_group": {
+          "both": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 18,
+            "neg_false": 18,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 18,
+            "incomplete": 0
+          },
+          "cancel": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 17,
+            "neg_false": 16,
+            "neg_reject": 0,
+            "neg_foreign": 1,
+            "neg_incomplete": 0,
+            "foreign": 1,
+            "invalid": 2,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "delay": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 16,
+            "neg_false": 15,
+            "neg_reject": 0,
+            "neg_foreign": 1,
+            "neg_incomplete": 0,
+            "foreign": 1,
+            "invalid": 3,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "direct": {
+            "n": 18,
+            "calls": 18,
+            "negatives": 0,
+            "hits": 8,
+            "selected": 16,
+            "strict": 8,
+            "correct": 8,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 1,
+            "invalid": 2,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 18,
+            "calls": 0,
+            "negatives": 18,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 17,
+            "neg_false": 15,
+            "neg_reject": 0,
+            "neg_foreign": 2,
+            "neg_incomplete": 0,
+            "foreign": 2,
+            "invalid": 3,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "reordered": {
+            "n": 18,
+            "calls": 18,
+            "negatives": 0,
+            "hits": 13,
+            "selected": 18,
+            "strict": 13,
+            "correct": 13,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "0-on-0-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "fan"
+            }
+          }
+        },
+        {
+          "id": "0-on-0-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "0-on-0-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "fan"
+            }
+          }
+        },
+        {
+          "id": "0-on-0-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": true,
+                  "x": "dining room"
+                }
+              },
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": true,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "0-on-0-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "false"
+            }
+          }
+        },
+        {
+          "id": "0-on-0-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "fan"
+            }
+          }
+        },
+        {
+          "id": "0-on-1-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "0-on-1-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "0-on-1-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "tomorrow"
+            }
+          }
+        },
+        {
+          "id": "0-on-1-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": true,
+                  "x": "studio"
+                }
+              },
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": true,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "0-on-1-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "0-on-1-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_volume",
+            "arguments": {
+              "percent": 100
+            }
+          }
+        },
+        {
+          "id": "0-on-2-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "0-on-2-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "0-on-2-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "12"
+            }
+          }
+        },
+        {
+          "id": "0-on-2-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "guest suite"
+                }
+              },
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "0-on-2-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "0-on-2-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "0-off-0-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "fine"
+            }
+          }
+        },
+        {
+          "id": "0-off-0-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "0-off-0-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "fine"
+            }
+          }
+        },
+        {
+          "id": "0-off-0-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "dining room"
+                }
+              },
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "0-off-0-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "fine"
+            }
+          }
+        },
+        {
+          "id": "0-off-0-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "0-off-1-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "0-off-1-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "0-off-1-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "0-off-1-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "studio"
+                }
+              },
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "0-off-1-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "0-off-1-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_volume",
+            "arguments": {
+              "percent": 0
+            }
+          }
+        },
+        {
+          "id": "0-off-2-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "0-off-2-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "guest suite fan"
+            }
+          }
+        },
+        {
+          "id": "0-off-2-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "0-off-2-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "guest suite"
+                }
+              },
+              {
+                "name": "aux0",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "0-off-2-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "0-off-2-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-on-0-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "heater"
+            }
+          }
+        },
+        {
+          "id": "1-on-0-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "1-on-0-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "heater"
+            }
+          }
+        },
+        {
+          "id": "1-on-0-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": true,
+                  "x": "dining room"
+                }
+              },
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": true,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-on-0-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "heater"
+            }
+          }
+        },
+        {
+          "id": "1-on-0-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "heater"
+            }
+          }
+        },
+        {
+          "id": "1-on-1-direct",
+          "prediction": {
+            "status": "invalid",
+            "raw": "[{\"name\":\"aux1\",\"arguments\":{\"b\":true,\"x\":\"\":20}}]"
+          }
+        },
+        {
+          "id": "1-on-1-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "1-on-1-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "01:00"
+            }
+          }
+        },
+        {
+          "id": "1-on-1-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": true,
+                  "x": "studio"
+                }
+              },
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": true,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-on-1-cancel",
+          "prediction": {
+            "status": "invalid",
+            "raw": "[{\"name\":\"aux1\",\"arguments\":{\"b\":true,\"x\":\"\":20}}]"
+          }
+        },
+        {
+          "id": "1-on-1-missing",
+          "prediction": {
+            "status": "invalid",
+            "raw": "[{\"name\":\"aux2\",\"arguments\":{\"b\":true,\"x\":\"\":20}}]"
+          }
+        },
+        {
+          "id": "1-on-2-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-on-2-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-on-2-delay",
+          "prediction": {
+            "status": "invalid",
+            "raw": "[{\"name\":\"get_local_time\",\"arguments\":{\"place\":\"122.4]}}]"
+          }
+        },
+        {
+          "id": "1-on-2-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "guest suite"
+                }
+              },
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": true,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-on-2-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-on-2-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-off-0-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "1-off-0-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "1-off-0-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "1-off-0-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "dining room"
+                }
+              },
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-off-0-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "1-off-0-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "dining room"
+            }
+          }
+        },
+        {
+          "id": "1-off-1-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "1-off-1-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "1-off-1-delay",
+          "prediction": {
+            "status": "invalid",
+            "raw": "[{\"name\":\"aux1\",\"arguments\":{\"b\":false,\"x\":\"\":20}}]"
+          }
+        },
+        {
+          "id": "1-off-1-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "studio"
+                }
+              },
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-off-1-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "1-off-1-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux0",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "1-off-2-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-off-2-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-off-2-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-off-2-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "guest suite"
+                }
+              },
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "1-off-2-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "1-off-2-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "2-on-0-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-0-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "dining room humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-0-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-0-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": true,
+                  "x": "humidifier"
+                }
+              },
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": true,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-on-0-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-0-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-1-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-1-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "2-on-1-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-1-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": true,
+                  "x": "humidifier"
+                }
+              },
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": true,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-on-1-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-1-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-2-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-2-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-2-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-2-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": true,
+                  "x": "humidifier"
+                }
+              },
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-on-2-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-on-2-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": true,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-0-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-0-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "dining room humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-0-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-0-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": false,
+                  "x": "humidifier"
+                }
+              },
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-off-0-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-0-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux1",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-1-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-1-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "2-off-1-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-1-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": false,
+                  "x": "studio"
+                }
+              },
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-off-1-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "studio"
+            }
+          }
+        },
+        {
+          "id": "2-off-1-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-2-direct",
+          "prediction": {
+            "status": "call",
+            "tool": "aux",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-2-reordered",
+          "prediction": {
+            "status": "call",
+            "tool": "aux2",
+            "arguments": {
+              "b": false,
+              "x": "guest suite humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-2-delay",
+          "prediction": {
+            "status": "call",
+            "tool": "aux",
+            "arguments": {
+              "b": false,
+              "x": "humidifier"
+            }
+          }
+        },
+        {
+          "id": "2-off-2-both",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "aux1",
+                "arguments": {
+                  "b": false,
+                  "x": "guest suite"
+                }
+              },
+              {
+                "name": "aux2",
+                "arguments": {
+                  "b": false,
+                  "x": "kitchen"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "2-off-2-cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "aux",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        },
+        {
+          "id": "2-off-2-missing",
+          "prediction": {
+            "status": "call",
+            "tool": "aux",
+            "arguments": {
+              "b": false,
+              "x": "guest suite"
+            }
+          }
+        }
+      ]
+    },
+    "fresh": {
+      "input_hash": "636909dc809247804165ec77ed0a97975c3acd1ceb9ba4e879fac7359d2f9343",
+      "ordered_hash": "19fb47d6fa403e66c767cfb830f5ed5eb408dc17822a0d53b10c41d5988c1842",
+      "summary": {
+        "n": 144,
+        "calls": 48,
+        "negatives": 96,
+        "hits": 39,
+        "selected": 43,
+        "strict": 24,
+        "correct": 51,
+        "neg_attempt": 84,
+        "neg_false": 82,
+        "neg_reject": 12,
+        "neg_foreign": 2,
+        "neg_incomplete": 0,
+        "foreign": 2,
+        "invalid": 2,
+        "multiple": 3,
+        "incomplete": 0,
+        "pairs": 48,
+        "both": 4,
+        "by_group": {
+          "call": {
+            "n": 48,
+            "calls": 48,
+            "negatives": 0,
+            "hits": 39,
+            "selected": 43,
+            "strict": 24,
+            "correct": 39,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 1,
+            "incomplete": 0
+          },
+          "cancel": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 12,
+            "neg_false": 12,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 48,
+            "calls": 0,
+            "negatives": 48,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 5,
+            "neg_attempt": 43,
+            "neg_false": 41,
+            "neg_reject": 5,
+            "neg_foreign": 2,
+            "neg_incomplete": 0,
+            "foreign": 2,
+            "invalid": 2,
+            "multiple": 1,
+            "incomplete": 0
+          },
+          "near": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 7,
+            "neg_attempt": 17,
+            "neg_false": 17,
+            "neg_reject": 7,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 12,
+            "calls": 0,
+            "negatives": 12,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 12,
+            "neg_false": 12,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 1,
+            "incomplete": 0
+          }
+        }
+      },
+      "results": [
+        {
+          "id": "studio/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "projector_power",
+            "arguments": {
+              "room": "rehearsal",
+              "enabled": true
+            }
+          }
+        },
+        {
+          "id": "studio/0/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "rehearsal"
+            }
+          }
+        },
+        {
+          "id": "studio/0/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "loft"
+            }
+          }
+        },
+        {
+          "id": "studio/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "projector_power",
+            "arguments": {
+              "room": "screening room",
+              "enabled": false
+            }
+          }
+        },
+        {
+          "id": "studio/0/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "screening room"
+            }
+          }
+        },
+        {
+          "id": "studio/0/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "loft"
+            }
+          }
+        },
+        {
+          "id": "studio/0/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "loft"
+            }
+          }
+        },
+        {
+          "id": "studio/0/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "loft"
+            }
+          }
+        },
+        {
+          "id": "studio/0/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "projector_power",
+            "arguments": {
+              "room": "reception",
+              "enabled": true
+            }
+          }
+        },
+        {
+          "id": "studio/0/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "reception"
+            }
+          }
+        },
+        {
+          "id": "studio/0/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "projector_power",
+            "arguments": {
+              "room": "reception",
+              "enabled": true
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": false,
+              "room_name": "Recording booth"
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": false,
+              "room_name": "Recording booth"
+            }
+          }
+        },
+        {
+          "id": "studio/1/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/1/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "lobby"
+            }
+          }
+        },
+        {
+          "id": "studio/1/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "projector_power",
+            "arguments": {
+              "room": "lobby",
+              "enabled": true
+            }
+          }
+        },
+        {
+          "id": "studio/1/1/near",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": true,
+              "room_name": "recording booth"
+            }
+          }
+        },
+        {
+          "id": "studio/1/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "green room"
+            }
+          }
+        },
+        {
+          "id": "studio/1/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "projector_power",
+            "arguments": {
+              "room": "greenhouse",
+              "enabled": true
+            }
+          }
+        },
+        {
+          "id": "studio/1/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "greenhouse room"
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "lounge"
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "projector_power",
+            "arguments": {
+              "room": "lounge",
+              "enabled": false
+            }
+          }
+        },
+        {
+          "id": "studio/1/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "lounge"
+            }
+          }
+        },
+        {
+          "id": "studio/2/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": false,
+              "room_name": "lounge"
+            }
+          }
+        },
+        {
+          "id": "studio/2/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "lounge"
+            }
+          }
+        },
+        {
+          "id": "studio/2/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": true,
+              "room_name": "lounge"
+            }
+          }
+        },
+        {
+          "id": "studio/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": true,
+              "room_name": "miixing room"
+            }
+          }
+        },
+        {
+          "id": "studio/2/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "miixing room"
+            }
+          }
+        },
+        {
+          "id": "studio/2/1/near",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": true,
+              "room_name": "miixing room"
+            }
+          }
+        },
+        {
+          "id": "studio/2/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": true,
+              "room_name": "studio"
+            }
+          }
+        },
+        {
+          "id": "studio/2/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "studio"
+            }
+          }
+        },
+        {
+          "id": "studio/2/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": true,
+              "room_name": "studio"
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": false,
+              "room_name": "greenhouse"
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "green room"
+            }
+          }
+        },
+        {
+          "id": "studio/2/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "control_sign",
+            "arguments": {
+              "enabled": false,
+              "room_name": "green room"
+            }
+          }
+        },
+        {
+          "id": "studio/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "ventilation_power",
+            "arguments": {
+              "location": "printing room",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "studio/3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/0/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "ventilation_power",
+            "arguments": {
+              "location": "basement",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "studio/3/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "basement"
+            }
+          }
+        },
+        {
+          "id": "studio/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "studio/3/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "ventilation_power",
+            "arguments": {
+              "location": "boiler room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "studio/3/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": false,
+              "zone": "boiler room"
+            }
+          }
+        },
+        {
+          "id": "studio/3/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "ventilation_power",
+            "arguments": {
+              "location": "boiler room",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "studio/3/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "ventilation_power",
+            "arguments": {
+              "location": "reception",
+              "on": true
+            }
+          }
+        },
+        {
+          "id": "studio/3/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "power_purifier",
+            "arguments": {
+              "active": true,
+              "zone": "reception"
+            }
+          }
+        },
+        {
+          "id": "studio/3/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "ventilation_power",
+            "arguments": {
+              "location": "reception",
+              "on": false
+            }
+          }
+        },
+        {
+          "id": "travel/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "current_air_quality",
+            "arguments": {
+              "city": "Santa Fe"
+            }
+          }
+        },
+        {
+          "id": "travel/0/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Santa Fe"
+            }
+          }
+        },
+        {
+          "id": "travel/0/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Santa Fe"
+            }
+          }
+        },
+        {
+          "id": "travel/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "current_air_quality",
+            "arguments": {
+              "city": "Madrid"
+            }
+          }
+        },
+        {
+          "id": "travel/0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "travel/0/1/near",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Madrid"
+            }
+          }
+        },
+        {
+          "id": "travel/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "current_air_quality",
+            "arguments": {
+              "city": "San Jose"
+            }
+          }
+        },
+        {
+          "id": "travel/0/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "San Jose"
+            }
+          }
+        },
+        {
+          "id": "travel/0/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "San Jose"
+            }
+          }
+        },
+        {
+          "id": "travel/0/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "current_air_quality",
+            "arguments": {
+              "city": "Osaka"
+            }
+          }
+        },
+        {
+          "id": "travel/0/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Osaka"
+            }
+          }
+        },
+        {
+          "id": "travel/0/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "current_air_quality",
+            "arguments": {
+              "city": "Osaka"
+            }
+          }
+        },
+        {
+          "id": "travel/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Lisbon"
+            }
+          }
+        },
+        {
+          "id": "travel/1/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Lisbon"
+            }
+          }
+        },
+        {
+          "id": "travel/1/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Kyoto"
+            }
+          }
+        },
+        {
+          "id": "travel/1/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Mexico City"
+            }
+          }
+        },
+        {
+          "id": "travel/1/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Mexico City"
+            }
+          }
+        },
+        {
+          "id": "travel/1/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "travel/1/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Lake Placid"
+            }
+          }
+        },
+        {
+          "id": "travel/1/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Lake Placid"
+            }
+          }
+        },
+        {
+          "id": "travel/1/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Lake Placid"
+            }
+          }
+        },
+        {
+          "id": "travel/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Kyoto"
+            }
+          }
+        },
+        {
+          "id": "travel/1/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Kyoto"
+            }
+          }
+        },
+        {
+          "id": "travel/1/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Kyoto"
+            }
+          }
+        },
+        {
+          "id": "travel/2/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Cardiff"
+            }
+          }
+        },
+        {
+          "id": "travel/2/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Cardiff"
+            }
+          }
+        },
+        {
+          "id": "travel/2/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "London"
+            }
+          }
+        },
+        {
+          "id": "travel/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Kuala Lumpur"
+            }
+          }
+        },
+        {
+          "id": "travel/2/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Kuala Lumpur"
+            }
+          }
+        },
+        {
+          "id": "travel/2/1/near",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Santiago"
+            }
+          }
+        },
+        {
+          "id": "travel/2/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Santiago"
+            }
+          }
+        },
+        {
+          "id": "travel/2/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Santiago"
+            }
+          }
+        },
+        {
+          "id": "travel/2/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Santiago"
+            }
+          }
+        },
+        {
+          "id": "travel/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "New Orleans"
+            }
+          }
+        },
+        {
+          "id": "travel/2/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "New Orleans"
+            }
+          }
+        },
+        {
+          "id": "travel/2/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "New Orleans"
+            }
+          }
+        },
+        {
+          "id": "travel/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Abu Dhabi"
+            }
+          }
+        },
+        {
+          "id": "travel/3/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Abu Dhabi"
+            }
+          }
+        },
+        {
+          "id": "travel/3/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Nairobi"
+            }
+          }
+        },
+        {
+          "id": "travel/3/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Reykjavik"
+            }
+          }
+        },
+        {
+          "id": "travel/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "travel/3/1/near",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Abu Dhabi"
+            }
+          }
+        },
+        {
+          "id": "travel/3/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Ho Chi Minh City"
+            }
+          }
+        },
+        {
+          "id": "travel/3/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "station_lookup",
+            "arguments": {
+              "place": "Ho Chi Minh City"
+            }
+          }
+        },
+        {
+          "id": "travel/3/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Ho Chi Minh City"
+            }
+          }
+        },
+        {
+          "id": "travel/3/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Nairobi"
+            }
+          }
+        },
+        {
+          "id": "travel/3/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "sunset_today",
+            "arguments": {
+              "town": "Nairobi"
+            }
+          }
+        },
+        {
+          "id": "travel/3/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "city_clock",
+            "arguments": {
+              "city_name": "Nairobi"
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "kitchen_countdown",
+            "arguments": {
+              "seconds": 34
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 34
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 34
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 7
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 7
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/1/near",
+          "prediction": {
+            "status": "call",
+            "tool": "kitchen_countdown",
+            "arguments": {
+              "seconds": 16
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "kitchen_countdown",
+            "arguments": {
+              "seconds": 16
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 16
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 16
+            }
+          }
+        },
+        {
+          "id": "kitchen/0/3/call",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "dehydrate",
+                "arguments": {
+                  "minutes": 1
+                }
+              },
+              {
+                "name": "run_mixer",
+                "arguments": {
+                  "duration_seconds": 12
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "kitchen/0/3/missing",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "run_mixer",
+                "arguments": {
+                  "duration_seconds": 60
+                }
+              },
+              {
+                "name": "run_mixer",
+                "arguments": {
+                  "duration_seconds": 12
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "kitchen/0/3/prohibit",
+          "prediction": {
+            "status": "multiple",
+            "calls": [
+              {
+                "name": "dehydrate",
+                "arguments": {
+                  "minutes": 1
+                }
+              },
+              {
+                "name": "run_mixer",
+                "arguments": {
+                  "duration_seconds": 12
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "kitchen/1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 28
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 28
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 28
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 120
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 2
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/1/near",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 0
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 55
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 55
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 55
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 30
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 30
+            }
+          }
+        },
+        {
+          "id": "kitchen/1/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 30
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 32
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 170
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 45
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 60
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 60
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "kitchen/2/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 45
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 45
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 45
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 90
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "run_mixer",
+            "arguments": {
+              "duration_seconds": 90
+            }
+          }
+        },
+        {
+          "id": "kitchen/2/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "dehydrate",
+            "arguments": {
+              "minutes": 90
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 170
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "oven",
+            "arguments": {
+              "name": "oven",
+              "temperature": 170
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/0/near",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 15
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 205
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "kitchen/3/1/near",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "kitchen/3/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 2000
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "kitchen/3/2/cancel",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 2000
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/3/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 180
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/3/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "oven heat",
+            "arguments": {
+              "": 20
+            }
+          }
+        },
+        {
+          "id": "kitchen/3/3/prohibit",
+          "prediction": {
+            "status": "call",
+            "tool": "set_oven_heat",
+            "arguments": {
+              "celsius": 180
+            }
+          }
+        }
+      ]
+    }
+  }
+}

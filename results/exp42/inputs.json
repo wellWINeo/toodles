@@ -1,0 +1,68 @@
+{
+  "language": "en",
+  "sources": {
+    "fresh": "30ba5d1a444d62a0f74e3de83bc92925731e5d56ff2d326c204bb066e136224a",
+    "catalog": "148db0392b52943dbdccf322155f0cae3d98e3a9190d25fd9b094f8c7e3dbccc"
+  },
+  "panels": {
+    "holdout": {
+      "n": 40,
+      "calls": 20,
+      "groups": {
+        "light": 16,
+        "timer": 14,
+        "place": 10
+      },
+      "input_hash": "5b2ed0eea7e94a182cea1e4d47be0cba9c232464b8b25af400f46855c09473a7",
+      "ordered_hash": "1c8408e614bd7f6b616ee41c012f60f295bed6cba508eb85fa01cd081f3e1426"
+    },
+    "validation": {
+      "n": 30,
+      "calls": 15,
+      "groups": {
+        "light": 10,
+        "timer": 10,
+        "place": 10
+      },
+      "input_hash": "bbb7604aae50a4869e8d245aa32e5da17ebc7641f8362cb0fefc1064b7c29f69",
+      "ordered_hash": "8bae8180ed70982133840f9414db24091285c49a7a2ea0a9d3e877132dd31fba"
+    },
+    "natural": {
+      "n": 31,
+      "calls": 15,
+      "groups": {
+        "light": 24,
+        "place": 7
+      },
+      "input_hash": "3fcdea70f0d294e280fd78655e220d7faa5407ad391574540a240e7c49c05a29",
+      "ordered_hash": "501c19f561c5fa353469bceb0dde15f4cbad0bbecc34fa6a790e12c9d330a881"
+    },
+    "transfer": {
+      "n": 108,
+      "calls": 36,
+      "groups": {
+        "direct": 18,
+        "reordered": 18,
+        "delay": 18,
+        "both": 18,
+        "cancel": 18,
+        "missing": 18
+      },
+      "input_hash": "d0318a86c9838dac34f7e0a51580206fc359537c2a1f482144e50548b71abffa",
+      "ordered_hash": "c87e0562280678eb73f68259b8f37f1ab003067cad369fcc67e38b22a803e56f"
+    },
+    "fresh": {
+      "n": 144,
+      "calls": 48,
+      "groups": {
+        "call": 48,
+        "missing": 48,
+        "near": 24,
+        "cancel": 12,
+        "prohibit": 12
+      },
+      "input_hash": "636909dc809247804165ec77ed0a97975c3acd1ceb9ba4e879fac7359d2f9343",
+      "ordered_hash": "19fb47d6fa403e66c767cfb830f5ed5eb408dc17822a0d53b10c41d5988c1842"
+    }
+  }
+}

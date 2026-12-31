@@ -1,0 +1,66 @@
+{
+  "en": {
+    "train": 3945,
+    "dev": 680,
+    "dev_hits": [
+      551,
+      553,
+      544,
+      549,
+      551,
+      542,
+      549,
+      546,
+      544,
+      546,
+      546,
+      546,
+      540,
+      543,
+      544,
+      546
+    ],
+    "epoch": 2,
+    "int8_dev_hits": 552,
+    "weights": 5079,
+    "bytes": 8713,
+    "sha256": "15a3ded61baa9954fba22ce6d1c1271ef06f47fd509e6ea028f6953e1e5e32a3",
+    "split_sha256": {
+      "train": "88b5c9ddecbbf93512aae1ec021d8262d16397a8d98d7d43be0b9deeecf523a3",
+      "dev": "7972fb74a3a8f96f81b076b6a08a1a43f5ae1af934bd1992968671e283041ddb",
+      "test": "0fa22ce487400b2ddd1f34e1afcef2688993364bfd5abb42def13f027f3b1f24"
+    }
+  },
+  "ru": {
+    "train": 3945,
+    "dev": 680,
+    "dev_hits": [
+      487,
+      502,
+      512,
+      509,
+      514,
+      506,
+      514,
+      513,
+      506,
+      516,
+      510,
+      510,
+      515,
+      506,
+      509,
+      511
+    ],
+    "epoch": 10,
+    "int8_dev_hits": 515,
+    "weights": 5079,
+    "bytes": 8852,
+    "sha256": "52e241bf76695f94e469075ac91c9e76d50916382787a992ea76b6326365874d",
+    "split_sha256": {
+      "train": "315feff0d38778adf9145b2bda8dc8e8824fbafdea04b9af16b28bc263f22288",
+      "dev": "a4f201cd58b217ac37d9c0f25ca4b9cfb5a896d838a8bc170be16d7bc50da2b7",
+      "test": "1c9bf38b8f780fe7a268affa30c9b3c21432f89bb95823a02d9ed68087a8057d"
+    }
+  }
+}

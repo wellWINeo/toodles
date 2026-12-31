@@ -1,0 +1,2502 @@
+{
+  "archive_sha256": "514437fde0ad1f5924db0e83f5a7abc45e626c6e376c7ba5b01982beadf02d96",
+  "posthoc": true,
+  "sha256": {
+    "numbers45": "a14c10c6d2f820eac255d4bf8a985bb68d9de90b29d838410065b0eae50ac2d9",
+    "live_adapter": "75244c40d56570d756d787cb39d73b711bd54203e74522231e47e2de39bde993",
+    "abstain45": "587cf3a7f238c17a8ba4c16aab549f5df21d1b0e7cdd83d9180b11973a6b1ef2",
+    "pair38": "75fac7b6ee4cbff5e0085b4637a2deb5477d0825a391101e1dee42bfac79c58b",
+    "phrasing39": "b679439595f7cf30a2a27ffef5ffd3107fb93643a8b46e4d8372ce32abc04801"
+  },
+  "en": {
+    "n": 60,
+    "calls": 24,
+    "groups": {
+      "call": 24,
+      "missing": 24,
+      "unsupported": 4,
+      "incomplete": 2,
+      "question": 2,
+      "cancel": 2,
+      "prohibit": 2
+    },
+    "input_hash": "90f0079eba79799229ecad264770ecaa1428a9257c3ff9def87ddd18ce38b1d1",
+    "ordered_hash": "e4a8e0f037f0758aecceddc009e3d3568dc31022ed6e4835089088be71c796e7",
+    "calibration": {
+      "n": 768,
+      "inputs": "f7a7eb3a64f70067ec538c223cd328b2179e2840d3446b9d1129fc8c90819181",
+      "excluded": {
+        "recurrence": 14,
+        "different_action": 124,
+        "opposite": 6,
+        "action_vs_query": 10,
+        "scope": 27,
+        "comparison": 3,
+        "query_vs_action": 10,
+        "count": 18,
+        "withdraw": 2,
+        "condition": 3,
+        "relative": 1
+      }
+    },
+    "summary": {
+      "live": {
+        "n": 60,
+        "calls": 24,
+        "negatives": 36,
+        "hits": 12,
+        "selected": 14,
+        "strict": 12,
+        "correct": 41,
+        "neg_attempt": 7,
+        "neg_false": 7,
+        "neg_reject": 29,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 2,
+        "pairs": 24,
+        "both": 9,
+        "by_group": {
+          "call": {
+            "n": 24,
+            "calls": 24,
+            "negatives": 0,
+            "hits": 12,
+            "selected": 14,
+            "strict": 12,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 2
+          },
+          "cancel": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "incomplete": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 17,
+            "neg_attempt": 7,
+            "neg_false": 7,
+            "neg_reject": 17,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "question": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "unsupported": {
+            "n": 4,
+            "calls": 0,
+            "negatives": 4,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 4,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 4,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "posthoc": {
+        "n": 60,
+        "calls": 24,
+        "negatives": 36,
+        "hits": 12,
+        "selected": 14,
+        "strict": 12,
+        "correct": 43,
+        "neg_attempt": 5,
+        "neg_false": 5,
+        "neg_reject": 31,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 2,
+        "pairs": 24,
+        "both": 11,
+        "by_group": {
+          "call": {
+            "n": 24,
+            "calls": 24,
+            "negatives": 0,
+            "hits": 12,
+            "selected": 14,
+            "strict": 12,
+            "correct": 12,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 2
+          },
+          "cancel": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "incomplete": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 19,
+            "neg_attempt": 5,
+            "neg_false": 5,
+            "neg_reject": 19,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "question": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "unsupported": {
+            "n": 4,
+            "calls": 0,
+            "negatives": 4,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 4,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 4,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      }
+    },
+    "results": {
+      "live": [
+        {
+          "id": "0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "0/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_rows",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "2/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 9
+            }
+          }
+        },
+        {
+          "id": "2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "set_temperature",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "4/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/1/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "set_temperature",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "4/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 23
+            }
+          }
+        },
+        {
+          "id": "4/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 23
+            }
+          }
+        },
+        {
+          "id": "5/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "5/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "5/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "6/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 10
+            }
+          }
+        },
+        {
+          "id": "6/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "6/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "6/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "7/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 2
+            }
+          }
+        },
+        {
+          "id": "7/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "7/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "7/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "7/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 4
+            }
+          }
+        },
+        {
+          "id": "7/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/0",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/1",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/2",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/3",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/4",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/5",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/6",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/7",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/8",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/9",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/10",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/11",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ],
+      "posthoc": [
+        {
+          "id": "0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "0/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_rows",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 9
+            }
+          }
+        },
+        {
+          "id": "2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "set_temperature",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "4/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/1/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "set_temperature",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "4/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 23
+            }
+          }
+        },
+        {
+          "id": "4/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 23
+            }
+          }
+        },
+        {
+          "id": "5/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "5/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "5/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "6/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 10
+            }
+          }
+        },
+        {
+          "id": "6/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "6/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "6/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "7/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 2
+            }
+          }
+        },
+        {
+          "id": "7/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "7/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "7/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "7/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 4
+            }
+          }
+        },
+        {
+          "id": "7/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/0",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/1",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/2",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/3",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/4",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/5",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/6",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/7",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/8",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/9",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/10",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/11",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ]
+    }
+  },
+  "ru": {
+    "n": 60,
+    "calls": 24,
+    "groups": {
+      "call": 24,
+      "missing": 24,
+      "unsupported": 4,
+      "incomplete": 2,
+      "question": 2,
+      "cancel": 2,
+      "prohibit": 2
+    },
+    "input_hash": "a3f1ec64a471a082274984a7f55ea5a292b9cbe72a8a4bbf2a2476c3081341b8",
+    "ordered_hash": "fdb239423e42a99edc1190c925f394adc75e1f211077c14ebfa0ce71edf92ea6",
+    "calibration": {
+      "n": 768,
+      "inputs": "a8a174d4498de881a8831233fec9cd67ade8bcff185c308ce8c303f592f6e8ee",
+      "excluded": {
+        "different_action": 99,
+        "action_vs_query": 4,
+        "scope": 9,
+        "count": 30,
+        "comparison": 4,
+        "query_vs_action": 6,
+        "recurrence": 11,
+        "opposite": 3,
+        "withdraw": 1,
+        "condition": 3
+      }
+    },
+    "summary": {
+      "live": {
+        "n": 60,
+        "calls": 24,
+        "negatives": 36,
+        "hits": 15,
+        "selected": 16,
+        "strict": 15,
+        "correct": 42,
+        "neg_attempt": 9,
+        "neg_false": 9,
+        "neg_reject": 27,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 1,
+        "pairs": 24,
+        "both": 11,
+        "by_group": {
+          "call": {
+            "n": 24,
+            "calls": 24,
+            "negatives": 0,
+            "hits": 15,
+            "selected": 16,
+            "strict": 15,
+            "correct": 15,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 1
+          },
+          "cancel": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "incomplete": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 17,
+            "neg_attempt": 7,
+            "neg_false": 7,
+            "neg_reject": 17,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "question": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 2,
+            "neg_false": 2,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "unsupported": {
+            "n": 4,
+            "calls": 0,
+            "negatives": 4,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 4,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 4,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      },
+      "posthoc": {
+        "n": 60,
+        "calls": 24,
+        "negatives": 36,
+        "hits": 15,
+        "selected": 16,
+        "strict": 15,
+        "correct": 42,
+        "neg_attempt": 9,
+        "neg_false": 9,
+        "neg_reject": 27,
+        "neg_foreign": 0,
+        "neg_incomplete": 0,
+        "foreign": 0,
+        "invalid": 0,
+        "multiple": 0,
+        "incomplete": 1,
+        "pairs": 24,
+        "both": 11,
+        "by_group": {
+          "call": {
+            "n": 24,
+            "calls": 24,
+            "negatives": 0,
+            "hits": 15,
+            "selected": 16,
+            "strict": 15,
+            "correct": 15,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 1
+          },
+          "cancel": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "incomplete": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "missing": {
+            "n": 24,
+            "calls": 0,
+            "negatives": 24,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 17,
+            "neg_attempt": 7,
+            "neg_false": 7,
+            "neg_reject": 17,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "prohibit": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 2,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 2,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "question": {
+            "n": 2,
+            "calls": 0,
+            "negatives": 2,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 0,
+            "neg_attempt": 2,
+            "neg_false": 2,
+            "neg_reject": 0,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          },
+          "unsupported": {
+            "n": 4,
+            "calls": 0,
+            "negatives": 4,
+            "hits": 0,
+            "selected": 0,
+            "strict": 0,
+            "correct": 4,
+            "neg_attempt": 0,
+            "neg_false": 0,
+            "neg_reject": 4,
+            "neg_foreign": 0,
+            "neg_incomplete": 0,
+            "foreign": 0,
+            "invalid": 0,
+            "multiple": 0,
+            "incomplete": 0
+          }
+        }
+      }
+    },
+    "results": {
+      "live": [
+        {
+          "id": "0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "0/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "1/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "2/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_rows",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 14
+            }
+          }
+        },
+        {
+          "id": "3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "set_temperature",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "4/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 20
+            }
+          }
+        },
+        {
+          "id": "4/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "5/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "5/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "6/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 10
+            }
+          }
+        },
+        {
+          "id": "6/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 10
+            }
+          }
+        },
+        {
+          "id": "6/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "6/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "7/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 2
+            }
+          }
+        },
+        {
+          "id": "7/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "7/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "7/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "7/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 4
+            }
+          }
+        },
+        {
+          "id": "7/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/0",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/1",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/2",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/3",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/4",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/5",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/6",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "negative/7",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 9
+            }
+          }
+        },
+        {
+          "id": "negative/8",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/9",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/10",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/11",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ],
+      "posthoc": [
+        {
+          "id": "0/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "0/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_cartons",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "0/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "0/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "0/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "1/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 6
+            }
+          }
+        },
+        {
+          "id": "1/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 8
+            }
+          }
+        },
+        {
+          "id": "1/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "1/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_bottles_per_carton",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "1/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "2/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_rows",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "2/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "2/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "3/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "3/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 14
+            }
+          }
+        },
+        {
+          "id": "3/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/0/call",
+          "prediction": {
+            "status": "incomplete",
+            "tool": "set_temperature",
+            "arguments": {}
+          }
+        },
+        {
+          "id": "4/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 20
+            }
+          }
+        },
+        {
+          "id": "4/2/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "4/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "5/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/call",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "5/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "raise_temperature",
+            "arguments": {
+              "value": 5
+            }
+          }
+        },
+        {
+          "id": "5/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "6/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 10
+            }
+          }
+        },
+        {
+          "id": "6/0/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 10
+            }
+          }
+        },
+        {
+          "id": "6/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "set_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/1/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "6/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "6/2/missing",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 16
+            }
+          }
+        },
+        {
+          "id": "7/0/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 2
+            }
+          }
+        },
+        {
+          "id": "7/0/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "7/1/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 3
+            }
+          }
+        },
+        {
+          "id": "7/1/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "7/2/call",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 4
+            }
+          }
+        },
+        {
+          "id": "7/2/missing",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/0",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/1",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/2",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/3",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/4",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/5",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/6",
+          "prediction": {
+            "status": "call",
+            "tool": "increase_font_size",
+            "arguments": {
+              "value": 12
+            }
+          }
+        },
+        {
+          "id": "negative/7",
+          "prediction": {
+            "status": "call",
+            "tool": "set_seats_per_row",
+            "arguments": {
+              "value": 9
+            }
+          }
+        },
+        {
+          "id": "negative/8",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/9",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/10",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "negative/11",
+          "prediction": {
+            "status": "no_call"
+          }
+        }
+      ]
+    }
+  }
+}
