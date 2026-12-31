@@ -1,0 +1,3909 @@
+{
+  "en": {
+    "losses": 116,
+    "statuses": {
+      "no_call": 116
+    },
+    "same_top_below_threshold": 115,
+    "also_same_local": 115,
+    "cases": {
+      "32/drop_anchor-06-call": {
+        "action": "drop_anchor",
+        "top_after": "drop_anchor",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.507809,
+          -0.36227
+        ]
+      },
+      "32/weigh_anchor-05-call": {
+        "action": "weigh_anchor",
+        "top_after": "weigh_anchor",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.884051,
+          -2.444692
+        ]
+      },
+      "32/crossword_reveal_letter-01-call": {
+        "action": "crossword_reveal_letter",
+        "top_after": "crossword_reveal_letter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.725208,
+          -0.038126
+        ]
+      },
+      "32/crossword_reveal_letter-04-call": {
+        "action": "crossword_reveal_letter",
+        "top_after": "crossword_reveal_letter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.250053,
+          -1.578821
+        ]
+      },
+      "32/crossword_reveal_letter-06-call": {
+        "action": "crossword_reveal_letter",
+        "top_after": "crossword_reveal_letter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.790915,
+          -0.242384
+        ]
+      },
+      "32/crossword_reveal_word-04-call": {
+        "action": "crossword_reveal_word",
+        "top_after": "crossword_reveal_word",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.297186,
+          -1.191398
+        ]
+      },
+      "32/crossword_reveal_word-07-call": {
+        "action": "crossword_reveal_word",
+        "top_after": "crossword_reveal_word",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.319705,
+          -1.871453
+        ]
+      },
+      "32/language_family-00-call": {
+        "action": "language_family",
+        "top_after": "language_family",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.073659,
+          -0.245864
+        ]
+      },
+      "32/language_family-02-call": {
+        "action": "language_family",
+        "top_after": "language_family",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.370227,
+          -0.478126
+        ]
+      },
+      "32/language_family-04-call": {
+        "action": "language_family",
+        "top_after": "language_family",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.157784,
+          -0.945892
+        ]
+      },
+      "32/language_family-06-call": {
+        "action": "language_family",
+        "top_after": "language_family",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.429701,
+          -2.204022
+        ]
+      },
+      "32/language_script-00-call": {
+        "action": "language_script",
+        "top_after": "language_script",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.575237,
+          -1.547629
+        ]
+      },
+      "32/language_script-06-call": {
+        "action": "language_script",
+        "top_after": "language_script",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.220319,
+          -3.408532
+        ]
+      },
+      "32/language_script-07-call": {
+        "action": "language_script",
+        "top_after": "language_script",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.153441,
+          -4.451222
+        ]
+      },
+      "32/rentals_by_district-01-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.754448,
+          -1.189324
+        ]
+      },
+      "32/rentals_by_station-01-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.543796,
+          -1.971247
+        ]
+      },
+      "32/rentals_by_station-06-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.941457,
+          -1.676119
+        ]
+      },
+      "32/rentals_by_station-07-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.449999,
+          -2.93052
+        ]
+      },
+      "32/flag_test_question-02-call": {
+        "action": "flag_test_question",
+        "top_after": "flag_test_question",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.453666,
+          -2.504836
+        ]
+      },
+      "32/flag_test_question-06-call": {
+        "action": "flag_test_question",
+        "top_after": "flag_test_question",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.386173,
+          -1.862165
+        ]
+      },
+      "32/split_class_group_count-03-call": {
+        "action": "split_class_group_count",
+        "top_after": "split_class_group_count",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.166841,
+          -1.188145
+        ]
+      },
+      "32/split_class_group_size-03-call": {
+        "action": "split_class_group_size",
+        "top_after": "split_class_group_size",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.439542,
+          -1.911498
+        ]
+      },
+      "32/split_class_group_size-05-call": {
+        "action": "split_class_group_size",
+        "top_after": "split_class_group_size",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.325199,
+          -3.65009
+        ]
+      },
+      "32/split_class_group_size-06-call": {
+        "action": "split_class_group_size",
+        "top_after": "split_class_group_size",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.36065,
+          -2.819831
+        ]
+      },
+      "32/retreat_piece-00-call": {
+        "action": "retreat_piece",
+        "top_after": "retreat_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.363609,
+          -2.904399
+        ]
+      },
+      "32/retreat_piece-05-call": {
+        "action": "retreat_piece",
+        "top_after": "retreat_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.063744,
+          -2.273
+        ]
+      },
+      "32/retreat_piece-06-call": {
+        "action": "retreat_piece",
+        "top_after": "retreat_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.311588,
+          -2.992532
+        ]
+      },
+      "33/enable_airplane_mode-01-call": {
+        "action": "enable_airplane_mode",
+        "top_after": "enable_airplane_mode",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.160768,
+          -1.143309
+        ]
+      },
+      "33/enable_airplane_mode-04-call": {
+        "action": "enable_airplane_mode",
+        "top_after": "enable_airplane_mode",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.724862,
+          -0.633695
+        ]
+      },
+      "33/enable_airplane_mode-06-call": {
+        "action": "enable_airplane_mode",
+        "top_after": "enable_airplane_mode",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.916109,
+          -0.338226
+        ]
+      },
+      "33/enable_airplane_mode-07-call": {
+        "action": "enable_airplane_mode",
+        "top_after": "enable_airplane_mode",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.699054,
+          -1.665329
+        ]
+      },
+      "33/merge_cells-05-call": {
+        "action": "merge_cells",
+        "top_after": "merge_cells",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.552011,
+          -0.361025
+        ]
+      },
+      "33/merge_cells-06-call": {
+        "action": "merge_cells",
+        "top_after": "merge_cells",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.42552,
+          -1.951224
+        ]
+      },
+      "33/unmerge_cells-01-call": {
+        "action": "unmerge_cells",
+        "top_after": "unmerge_cells",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.006104,
+          -1.999312
+        ]
+      },
+      "33/mineral_colors-05-call": {
+        "action": "mineral_colors",
+        "top_after": "mineral_colors",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.334611,
+          -3.393767
+        ]
+      },
+      "33/remove_breakpoint-05-call": {
+        "action": "remove_breakpoint",
+        "top_after": "remove_breakpoint",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.425538,
+          -0.091721
+        ]
+      },
+      "33/order_bouquet_delivery-02-call": {
+        "action": "order_bouquet_delivery",
+        "top_after": "order_bouquet_delivery",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.73168,
+          -0.425267
+        ]
+      },
+      "33/order_bouquet_delivery-03-call": {
+        "action": "order_bouquet_delivery",
+        "top_after": "order_bouquet_delivery",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.98844,
+          -3.881368
+        ]
+      },
+      "33/order_bouquet_pickup-00-call": {
+        "action": "order_bouquet_pickup",
+        "top_after": "order_bouquet_pickup",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.194885,
+          -0.501092
+        ]
+      },
+      "33/order_bouquet_pickup-01-call": {
+        "action": "order_bouquet_pickup",
+        "top_after": "order_bouquet_pickup",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.548733,
+          -4.602179
+        ]
+      },
+      "33/order_bouquet_pickup-03-call": {
+        "action": "order_bouquet_pickup",
+        "top_after": "order_bouquet_pickup",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.210036,
+          -2.216046
+        ]
+      },
+      "33/order_bouquet_pickup-05-call": {
+        "action": "order_bouquet_pickup",
+        "top_after": "order_bouquet_pickup",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          4.009628,
+          -0.13326
+        ]
+      },
+      "33/news_homepage_section-00-call": {
+        "action": "news_homepage_section",
+        "top_after": "news_homepage_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.137058,
+          -1.113061
+        ]
+      },
+      "33/news_digest_section-00-call": {
+        "action": "news_digest_section",
+        "top_after": "news_digest_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.688056,
+          -0.657115
+        ]
+      },
+      "33/news_digest_section-07-call": {
+        "action": "news_digest_section",
+        "top_after": "news_digest_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.600182,
+          -2.850507
+        ]
+      },
+      "34/light_fireplace-03-call": {
+        "action": "light_fireplace",
+        "top_after": "light_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.586184,
+          -1.233826
+        ]
+      },
+      "34/light_fireplace-06-call": {
+        "action": "light_fireplace",
+        "top_after": "light_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.214209,
+          -0.684209
+        ]
+      },
+      "34/check_selection_spelling-02-call": {
+        "action": "check_selection_spelling",
+        "top_after": "check_selection_spelling",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.085872,
+          -1.722806
+        ]
+      },
+      "34/check_selection_spelling-06-call": {
+        "action": "check_selection_spelling",
+        "top_after": "check_selection_spelling",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.546654,
+          -0.622373
+        ]
+      },
+      "34/check_selection_spelling-07-call": {
+        "action": "check_selection_spelling",
+        "top_after": "check_selection_spelling",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.480956,
+          -0.69346
+        ]
+      },
+      "34/check_selection_punctuation-00-call": {
+        "action": "check_selection_punctuation",
+        "top_after": "check_selection_punctuation",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.14896,
+          -2.209938
+        ]
+      },
+      "34/check_selection_punctuation-07-call": {
+        "action": "check_selection_punctuation",
+        "top_after": "check_selection_punctuation",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.290348,
+          -1.595305
+        ]
+      },
+      "34/pharmacy_street_address-00-call": {
+        "action": "pharmacy_street_address",
+        "top_after": "pharmacy_street_address",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.144525,
+          -1.845094
+        ]
+      },
+      "34/pharmacy_street_address-03-call": {
+        "action": "pharmacy_street_address",
+        "top_after": "pharmacy_street_address",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.621583,
+          -1.876685
+        ]
+      },
+      "34/pharmacy_phone_number-00-call": {
+        "action": "pharmacy_phone_number",
+        "top_after": "pharmacy_phone_number",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.583733,
+          -0.488468
+        ]
+      },
+      "34/pharmacy_phone_number-04-call": {
+        "action": "pharmacy_phone_number",
+        "top_after": "pharmacy_phone_number",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.408567,
+          -0.358443
+        ]
+      },
+      "34/pharmacy_phone_number-05-call": {
+        "action": "pharmacy_phone_number",
+        "top_after": "pharmacy_phone_number",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.261619,
+          -0.329409
+        ]
+      },
+      "34/mark_student_absent-03-call": {
+        "action": "mark_student_absent",
+        "top_after": "mark_student_absent",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.970305,
+          -2.917922
+        ]
+      },
+      "34/mark_student_absent-07-call": {
+        "action": "mark_student_absent",
+        "top_after": "extinguish_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": false,
+        "threshold_loss": false,
+        "local_equal": false,
+        "margins": [
+          0.310775,
+          -2.105403
+        ]
+      },
+      "34/karaoke_key_up-01-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.554854,
+          -0.020607
+        ]
+      },
+      "34/karaoke_key_up-03-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.710424,
+          -0.421549
+        ]
+      },
+      "34/karaoke_key_up-04-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.757044,
+          -1.177299
+        ]
+      },
+      "34/karaoke_key_up-07-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.60406,
+          -0.924716
+        ]
+      },
+      "34/karaoke_key_down-01-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.79766,
+          -2.320525
+        ]
+      },
+      "34/karaoke_key_down-02-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.061843,
+          -3.56876
+        ]
+      },
+      "34/karaoke_key_down-04-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.143275,
+          -0.331813
+        ]
+      },
+      "34/karaoke_key_down-05-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.954129,
+          -0.594996
+        ]
+      },
+      "34/karaoke_key_down-06-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.669315,
+          -0.984505
+        ]
+      },
+      "34/karaoke_key_down-07-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.361361,
+          -2.806942
+        ]
+      },
+      "34/bread_slice_thickness-01-call": {
+        "action": "bread_slice_thickness",
+        "top_after": "bread_slice_thickness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.663564,
+          -0.755162
+        ]
+      },
+      "34/bread_slice_thickness-02-call": {
+        "action": "bread_slice_thickness",
+        "top_after": "bread_slice_thickness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.12035,
+          -0.181055
+        ]
+      },
+      "34/bread_slice_thickness-05-call": {
+        "action": "bread_slice_thickness",
+        "top_after": "bread_slice_thickness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.041272,
+          -0.803047
+        ]
+      },
+      "34/bread_slice_thickness-07-call": {
+        "action": "bread_slice_thickness",
+        "top_after": "bread_slice_thickness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.628367,
+          -1.400468
+        ]
+      },
+      "34/bread_slice_count-01-call": {
+        "action": "bread_slice_count",
+        "top_after": "bread_slice_count",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.058134,
+          -0.902868
+        ]
+      },
+      "34/log_dog_weight-01-call": {
+        "action": "log_dog_weight",
+        "top_after": "log_dog_weight",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.411782,
+          -2.676254
+        ]
+      },
+      "34/log_dog_weight-03-call": {
+        "action": "log_dog_weight",
+        "top_after": "log_dog_weight",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.922853,
+          -2.129962
+        ]
+      },
+      "34/log_dog_weight-04-call": {
+        "action": "log_dog_weight",
+        "top_after": "log_dog_weight",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.345118,
+          -2.758751
+        ]
+      },
+      "34/log_dog_height-03-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.39209,
+          -1.511751
+        ]
+      },
+      "34/log_dog_height-05-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.907277,
+          -4.085902
+        ]
+      },
+      "35/simulator_retract_gear-03-call": {
+        "action": "simulator_retract_gear",
+        "top_after": "simulator_retract_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.777704,
+          -2.142218
+        ]
+      },
+      "35/simulator_retract_gear-06-call": {
+        "action": "simulator_retract_gear",
+        "top_after": "simulator_retract_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.576068,
+          -2.009455
+        ]
+      },
+      "35/simulator_retract_gear-07-call": {
+        "action": "simulator_retract_gear",
+        "top_after": "simulator_retract_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.113957,
+          -0.124345
+        ]
+      },
+      "35/simulator_extend_gear-00-call": {
+        "action": "simulator_extend_gear",
+        "top_after": "simulator_extend_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.554943,
+          -0.844904
+        ]
+      },
+      "35/justify_paragraph-01-call": {
+        "action": "justify_paragraph",
+        "top_after": "justify_paragraph",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.838682,
+          -2.219881
+        ]
+      },
+      "35/justify_paragraph-02-call": {
+        "action": "justify_paragraph",
+        "top_after": "justify_paragraph",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.210433,
+          -2.95206
+        ]
+      },
+      "35/justify_paragraph-03-call": {
+        "action": "justify_paragraph",
+        "top_after": "justify_paragraph",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.436331,
+          -2.306072
+        ]
+      },
+      "35/lake_surface_area-04-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.959564,
+          -1.717307
+        ]
+      },
+      "35/lake_surface_area-05-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.515513,
+          -1.60576
+        ]
+      },
+      "35/lake_surface_area-07-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.854164,
+          -2.275195
+        ]
+      },
+      "35/lake_maximum_depth-02-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.520449,
+          -1.99644
+        ]
+      },
+      "35/lake_maximum_depth-04-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.428518,
+          -1.033356
+        ]
+      },
+      "35/lake_maximum_depth-07-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.04658,
+          -1.075795
+        ]
+      },
+      "35/classifieds_by_category-05-call": {
+        "action": "classifieds_by_category",
+        "top_after": "classifieds_by_category",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.996088,
+          -2.467871
+        ]
+      },
+      "35/museum_play_commentary-01-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.029531,
+          -0.599545
+        ]
+      },
+      "35/museum_play_commentary-02-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.493339,
+          -2.474612
+        ]
+      },
+      "35/museum_play_commentary-04-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.553508,
+          -2.318251
+        ]
+      },
+      "35/museum_play_commentary-05-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.240399,
+          -3.639815
+        ]
+      },
+      "35/museum_play_commentary-07-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.884903,
+          -2.956772
+        ]
+      },
+      "35/museum_show_photo-01-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.884604,
+          -2.738468
+        ]
+      },
+      "35/museum_show_photo-03-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.099347,
+          -0.121536
+        ]
+      },
+      "35/museum_show_photo-06-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.317631,
+          -0.696291
+        ]
+      },
+      "35/museum_show_photo-07-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.325278,
+          -2.397723
+        ]
+      },
+      "35/scoreboard_home-02-call": {
+        "action": "scoreboard_home",
+        "top_after": "scoreboard_home",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.536883,
+          -1.31493
+        ]
+      },
+      "35/scoreboard_home-07-call": {
+        "action": "scoreboard_home",
+        "top_after": "scoreboard_home",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.606672,
+          -0.146219
+        ]
+      },
+      "35/log_reading_pages-04-call": {
+        "action": "log_reading_pages",
+        "top_after": "log_reading_pages",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.476193,
+          -0.854029
+        ]
+      },
+      "35/log_reading_pages-05-call": {
+        "action": "log_reading_pages",
+        "top_after": "log_reading_pages",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.759055,
+          -0.714852
+        ]
+      },
+      "35/log_reading_time-02-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.551474,
+          -4.391067
+        ]
+      },
+      "35/log_reading_time-04-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.264263,
+          -1.901178
+        ]
+      },
+      "35/log_reading_time-06-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.768614,
+          -2.480083
+        ]
+      },
+      "35/log_reading_time-07-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.671723,
+          -1.054925
+        ]
+      },
+      "35/pizza_extra_cheese-04-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.173989,
+          -2.684381
+        ]
+      },
+      "35/pizza_extra_cheese-06-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.161322,
+          -2.414476
+        ]
+      },
+      "35/pizza_hot_sauce-00-call": {
+        "action": "pizza_hot_sauce",
+        "top_after": "pizza_hot_sauce",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.312871,
+          -1.096814
+        ]
+      },
+      "35/pizza_hot_sauce-03-call": {
+        "action": "pizza_hot_sauce",
+        "top_after": "pizza_hot_sauce",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.988191,
+          -3.599075
+        ]
+      },
+      "35/pizza_hot_sauce-04-call": {
+        "action": "pizza_hot_sauce",
+        "top_after": "pizza_hot_sauce",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.909986,
+          -3.344298
+        ]
+      },
+      "35/pizza_hot_sauce-05-call": {
+        "action": "pizza_hot_sauce",
+        "top_after": "pizza_hot_sauce",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.27001,
+          -0.374172
+        ]
+      }
+    }
+  },
+  "ru": {
+    "losses": 183,
+    "statuses": {
+      "no_call": 183
+    },
+    "same_top_below_threshold": 181,
+    "also_same_local": 181,
+    "cases": {
+      "32/drop_anchor-01-call": {
+        "action": "drop_anchor",
+        "top_after": "drop_anchor",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.810897,
+          -1.363872
+        ]
+      },
+      "32/drop_anchor-07-call": {
+        "action": "drop_anchor",
+        "top_after": "drop_anchor",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.270099,
+          -1.029631
+        ]
+      },
+      "32/crossword_reveal_letter-01-call": {
+        "action": "crossword_reveal_letter",
+        "top_after": "crossword_reveal_letter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.086222,
+          -1.54511
+        ]
+      },
+      "32/crossword_reveal_letter-02-call": {
+        "action": "crossword_reveal_letter",
+        "top_after": "crossword_reveal_letter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.001726,
+          -2.605765
+        ]
+      },
+      "32/crossword_reveal_letter-03-call": {
+        "action": "crossword_reveal_letter",
+        "top_after": "crossword_reveal_letter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.599579,
+          -2.075494
+        ]
+      },
+      "32/crossword_reveal_word-03-call": {
+        "action": "crossword_reveal_word",
+        "top_after": "crossword_reveal_word",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.833172,
+          -2.326041
+        ]
+      },
+      "32/crossword_reveal_word-06-call": {
+        "action": "crossword_reveal_word",
+        "top_after": "crossword_reveal_word",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.820141,
+          -2.077004
+        ]
+      },
+      "32/language_family-01-call": {
+        "action": "language_family",
+        "top_after": "language_family",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.822542,
+          -0.788301
+        ]
+      },
+      "32/language_family-03-call": {
+        "action": "language_family",
+        "top_after": "language_family",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.751931,
+          -1.194875
+        ]
+      },
+      "32/language_family-07-call": {
+        "action": "language_family",
+        "top_after": "language_family",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.377635,
+          -0.94422
+        ]
+      },
+      "32/language_script-00-call": {
+        "action": "language_script",
+        "top_after": "language_script",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.067435,
+          -0.200583
+        ]
+      },
+      "32/language_script-02-call": {
+        "action": "language_script",
+        "top_after": "language_script",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.241266,
+          -3.240289
+        ]
+      },
+      "32/language_script-06-call": {
+        "action": "language_script",
+        "top_after": "language_script",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.823507,
+          -3.023729
+        ]
+      },
+      "32/rentals_by_district-01-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.980652,
+          -0.670149
+        ]
+      },
+      "32/rentals_by_district-02-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.654814,
+          -2.26192
+        ]
+      },
+      "32/rentals_by_district-03-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.413554,
+          -1.788613
+        ]
+      },
+      "32/rentals_by_district-04-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.358378,
+          -2.185429
+        ]
+      },
+      "32/rentals_by_district-05-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.170528,
+          -0.843499
+        ]
+      },
+      "32/rentals_by_district-06-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.161273,
+          -0.67497
+        ]
+      },
+      "32/rentals_by_district-07-call": {
+        "action": "rentals_by_district",
+        "top_after": "rentals_by_district",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.921323,
+          -1.893994
+        ]
+      },
+      "32/rentals_by_station-00-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.321086,
+          -2.212468
+        ]
+      },
+      "32/rentals_by_station-01-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.133116,
+          -0.683186
+        ]
+      },
+      "32/rentals_by_station-02-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.933649,
+          -3.10702
+        ]
+      },
+      "32/rentals_by_station-03-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.273864,
+          -2.270005
+        ]
+      },
+      "32/rentals_by_station-04-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.183237,
+          -4.030438
+        ]
+      },
+      "32/rentals_by_station-05-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.458377,
+          -2.952631
+        ]
+      },
+      "32/rentals_by_station-06-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.374295,
+          -0.275887
+        ]
+      },
+      "32/rentals_by_station-07-call": {
+        "action": "rentals_by_station",
+        "top_after": "rentals_by_station",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.50738,
+          -1.947598
+        ]
+      },
+      "32/flag_test_question-02-call": {
+        "action": "flag_test_question",
+        "top_after": "flag_test_question",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.082644,
+          -2.558243
+        ]
+      },
+      "32/flag_test_question-03-call": {
+        "action": "flag_test_question",
+        "top_after": "flag_test_question",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.807168,
+          -2.717315
+        ]
+      },
+      "32/flag_test_question-07-call": {
+        "action": "flag_test_question",
+        "top_after": "split_class_group_count",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": false,
+        "threshold_loss": false,
+        "local_equal": false,
+        "margins": [
+          0.532835,
+          -1.996432
+        ]
+      },
+      "32/clear_test_answer-01-call": {
+        "action": "clear_test_answer",
+        "top_after": "clear_test_answer",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.828388,
+          -0.893878
+        ]
+      },
+      "32/clear_test_answer-02-call": {
+        "action": "clear_test_answer",
+        "top_after": "clear_test_answer",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.59702,
+          -2.276986
+        ]
+      },
+      "32/clear_test_answer-03-call": {
+        "action": "clear_test_answer",
+        "top_after": "clear_test_answer",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.9812,
+          -3.227888
+        ]
+      },
+      "32/clear_test_answer-06-call": {
+        "action": "clear_test_answer",
+        "top_after": "clear_test_answer",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.1003,
+          -2.188316
+        ]
+      },
+      "32/clear_test_answer-07-call": {
+        "action": "clear_test_answer",
+        "top_after": "clear_test_answer",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.767231,
+          -2.999491
+        ]
+      },
+      "32/split_class_group_size-01-call": {
+        "action": "split_class_group_size",
+        "top_after": "split_class_group_size",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.720177,
+          -0.789295
+        ]
+      },
+      "32/split_class_group_size-03-call": {
+        "action": "split_class_group_size",
+        "top_after": "split_class_group_size",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.82867,
+          -2.069733
+        ]
+      },
+      "32/split_class_group_size-06-call": {
+        "action": "split_class_group_size",
+        "top_after": "split_class_group_size",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.146557,
+          -2.667694
+        ]
+      },
+      "32/split_class_group_size-07-call": {
+        "action": "split_class_group_size",
+        "top_after": "split_class_group_size",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.853044,
+          -0.439247
+        ]
+      },
+      "32/advance_piece-00-call": {
+        "action": "advance_piece",
+        "top_after": "advance_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.967815,
+          -1.50061
+        ]
+      },
+      "32/advance_piece-02-call": {
+        "action": "advance_piece",
+        "top_after": "advance_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.415338,
+          -2.928762
+        ]
+      },
+      "32/advance_piece-04-call": {
+        "action": "advance_piece",
+        "top_after": "advance_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.132318,
+          -0.496819
+        ]
+      },
+      "32/advance_piece-05-call": {
+        "action": "advance_piece",
+        "top_after": "advance_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.680207,
+          -3.299686
+        ]
+      },
+      "32/advance_piece-07-call": {
+        "action": "advance_piece",
+        "top_after": "advance_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.720209,
+          -2.506938
+        ]
+      },
+      "32/retreat_piece-02-call": {
+        "action": "retreat_piece",
+        "top_after": "retreat_piece",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.198453,
+          -2.938212
+        ]
+      },
+      "33/enable_airplane_mode-07-call": {
+        "action": "enable_airplane_mode",
+        "top_after": "enable_airplane_mode",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.904298,
+          -0.027583
+        ]
+      },
+      "33/disable_airplane_mode-04-call": {
+        "action": "disable_airplane_mode",
+        "top_after": "disable_airplane_mode",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.787433,
+          -1.308939
+        ]
+      },
+      "33/disable_airplane_mode-06-call": {
+        "action": "disable_airplane_mode",
+        "top_after": "disable_airplane_mode",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.388444,
+          -1.432873
+        ]
+      },
+      "33/merge_cells-05-call": {
+        "action": "merge_cells",
+        "top_after": "merge_cells",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.453131,
+          -1.900634
+        ]
+      },
+      "33/mineral_hardness-00-call": {
+        "action": "mineral_hardness",
+        "top_after": "mineral_hardness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.934851,
+          -3.028458
+        ]
+      },
+      "33/mineral_hardness-05-call": {
+        "action": "mineral_hardness",
+        "top_after": "mineral_hardness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.430755,
+          -2.008439
+        ]
+      },
+      "33/mineral_colors-02-call": {
+        "action": "mineral_colors",
+        "top_after": "mineral_colors",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.426671,
+          -2.990835
+        ]
+      },
+      "33/mineral_colors-04-call": {
+        "action": "mineral_colors",
+        "top_after": "mineral_colors",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.451306,
+          -2.576783
+        ]
+      },
+      "33/mineral_colors-06-call": {
+        "action": "mineral_colors",
+        "top_after": "mineral_colors",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.393905,
+          -0.732348
+        ]
+      },
+      "33/courses_by_subject-00-call": {
+        "action": "courses_by_subject",
+        "top_after": "courses_by_subject",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.623601,
+          -1.808102
+        ]
+      },
+      "33/courses_by_subject-05-call": {
+        "action": "courses_by_subject",
+        "top_after": "courses_by_subject",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.154583,
+          -3.076103
+        ]
+      },
+      "33/courses_by_subject-06-call": {
+        "action": "courses_by_subject",
+        "top_after": "courses_by_subject",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.396125,
+          -0.791749
+        ]
+      },
+      "33/courses_by_language-02-call": {
+        "action": "courses_by_language",
+        "top_after": "courses_by_language",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.493713,
+          -2.981651
+        ]
+      },
+      "33/courses_by_language-04-call": {
+        "action": "courses_by_language",
+        "top_after": "courses_by_language",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.550954,
+          -3.731518
+        ]
+      },
+      "33/courses_by_language-07-call": {
+        "action": "courses_by_language",
+        "top_after": "courses_by_language",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.544234,
+          -3.198062
+        ]
+      },
+      "33/add_breakpoint-03-call": {
+        "action": "add_breakpoint",
+        "top_after": "add_breakpoint",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.114305,
+          -1.59517
+        ]
+      },
+      "33/remove_breakpoint-07-call": {
+        "action": "remove_breakpoint",
+        "top_after": "remove_breakpoint",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.677907,
+          -0.575218
+        ]
+      },
+      "33/seating_plan_seats-01-call": {
+        "action": "seating_plan_seats",
+        "top_after": "seating_plan_seats",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.35958,
+          -2.597602
+        ]
+      },
+      "33/seating_plan_seats-02-call": {
+        "action": "seating_plan_seats",
+        "top_after": "seating_plan_seats",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.067528,
+          -0.166856
+        ]
+      },
+      "33/seating_plan_seats-03-call": {
+        "action": "seating_plan_seats",
+        "top_after": "seating_plan_seats",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.123099,
+          -0.899866
+        ]
+      },
+      "33/seating_plan_seats-04-call": {
+        "action": "seating_plan_seats",
+        "top_after": "seating_plan_seats",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.718346,
+          -3.043212
+        ]
+      },
+      "33/seating_plan_seats-05-call": {
+        "action": "seating_plan_seats",
+        "top_after": "seating_plan_seats",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.721621,
+          -3.391133
+        ]
+      },
+      "33/order_bouquet_delivery-02-call": {
+        "action": "order_bouquet_delivery",
+        "top_after": "order_bouquet_delivery",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.839667,
+          -0.669841
+        ]
+      },
+      "33/order_bouquet_delivery-03-call": {
+        "action": "order_bouquet_delivery",
+        "top_after": "order_bouquet_delivery",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.470572,
+          -2.693244
+        ]
+      },
+      "33/order_bouquet_delivery-04-call": {
+        "action": "order_bouquet_delivery",
+        "top_after": "order_bouquet_delivery",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.408362,
+          -0.008592
+        ]
+      },
+      "33/order_bouquet_pickup-00-call": {
+        "action": "order_bouquet_pickup",
+        "top_after": "order_bouquet_pickup",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.113652,
+          -1.241436
+        ]
+      },
+      "33/order_bouquet_pickup-06-call": {
+        "action": "order_bouquet_pickup",
+        "top_after": "order_bouquet_pickup",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.045649,
+          -1.80986
+        ]
+      },
+      "33/order_bouquet_pickup-07-call": {
+        "action": "order_bouquet_pickup",
+        "top_after": "order_bouquet_pickup",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.37676,
+          -0.948499
+        ]
+      },
+      "33/news_homepage_section-00-call": {
+        "action": "news_homepage_section",
+        "top_after": "news_homepage_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.597962,
+          -1.53418
+        ]
+      },
+      "33/news_homepage_section-01-call": {
+        "action": "news_homepage_section",
+        "top_after": "news_homepage_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.357472,
+          -1.703943
+        ]
+      },
+      "33/news_homepage_section-03-call": {
+        "action": "news_homepage_section",
+        "top_after": "news_homepage_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.029738,
+          -2.399065
+        ]
+      },
+      "33/news_homepage_section-04-call": {
+        "action": "news_homepage_section",
+        "top_after": "news_homepage_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.055346,
+          -0.112818
+        ]
+      },
+      "33/news_homepage_section-05-call": {
+        "action": "news_homepage_section",
+        "top_after": "news_homepage_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.577278,
+          -0.384495
+        ]
+      },
+      "33/news_homepage_section-06-call": {
+        "action": "news_homepage_section",
+        "top_after": "news_homepage_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.818642,
+          -0.40271
+        ]
+      },
+      "33/news_digest_section-02-call": {
+        "action": "news_digest_section",
+        "top_after": "news_digest_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.341366,
+          -2.150485
+        ]
+      },
+      "33/news_digest_section-06-call": {
+        "action": "news_digest_section",
+        "top_after": "news_digest_section",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.318862,
+          -2.834766
+        ]
+      },
+      "34/light_fireplace-00-call": {
+        "action": "light_fireplace",
+        "top_after": "light_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.935428,
+          -0.344975
+        ]
+      },
+      "34/light_fireplace-01-call": {
+        "action": "light_fireplace",
+        "top_after": "light_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.085491,
+          -1.421491
+        ]
+      },
+      "34/light_fireplace-03-call": {
+        "action": "light_fireplace",
+        "top_after": "light_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.028577,
+          -2.400367
+        ]
+      },
+      "34/light_fireplace-07-call": {
+        "action": "light_fireplace",
+        "top_after": "light_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.686879,
+          -1.620954
+        ]
+      },
+      "34/extinguish_fireplace-02-call": {
+        "action": "extinguish_fireplace",
+        "top_after": "extinguish_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.994294,
+          -0.267825
+        ]
+      },
+      "34/extinguish_fireplace-05-call": {
+        "action": "extinguish_fireplace",
+        "top_after": "extinguish_fireplace",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.208368,
+          -1.212396
+        ]
+      },
+      "34/check_selection_punctuation-02-call": {
+        "action": "check_selection_punctuation",
+        "top_after": "check_selection_punctuation",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.272584,
+          -2.345493
+        ]
+      },
+      "34/pharmacy_street_address-00-call": {
+        "action": "pharmacy_street_address",
+        "top_after": "pharmacy_street_address",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.441936,
+          -1.452938
+        ]
+      },
+      "34/pharmacy_street_address-03-call": {
+        "action": "pharmacy_street_address",
+        "top_after": "pharmacy_street_address",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.265486,
+          -1.621054
+        ]
+      },
+      "34/pharmacy_street_address-05-call": {
+        "action": "pharmacy_street_address",
+        "top_after": "pharmacy_street_address",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.808691,
+          -0.876929
+        ]
+      },
+      "34/pharmacy_street_address-06-call": {
+        "action": "pharmacy_street_address",
+        "top_after": "pharmacy_street_address",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.168704,
+          -2.232745
+        ]
+      },
+      "34/pharmacy_phone_number-00-call": {
+        "action": "pharmacy_phone_number",
+        "top_after": "pharmacy_phone_number",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.062876,
+          -1.084323
+        ]
+      },
+      "34/pharmacy_phone_number-02-call": {
+        "action": "pharmacy_phone_number",
+        "top_after": "pharmacy_phone_number",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.962021,
+          -1.343704
+        ]
+      },
+      "34/pharmacy_phone_number-04-call": {
+        "action": "pharmacy_phone_number",
+        "top_after": "pharmacy_phone_number",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.843198,
+          -1.542969
+        ]
+      },
+      "34/pharmacy_phone_number-05-call": {
+        "action": "pharmacy_phone_number",
+        "top_after": "pharmacy_phone_number",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.896848,
+          -0.762004
+        ]
+      },
+      "34/mark_student_present-06-call": {
+        "action": "mark_student_present",
+        "top_after": "mark_student_present",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.668617,
+          -1.750874
+        ]
+      },
+      "34/mark_student_present-07-call": {
+        "action": "mark_student_present",
+        "top_after": "mark_student_present",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.316566,
+          -0.395466
+        ]
+      },
+      "34/mark_student_absent-00-call": {
+        "action": "mark_student_absent",
+        "top_after": "mark_student_absent",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.335899,
+          -1.129506
+        ]
+      },
+      "34/karaoke_key_up-01-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.510034,
+          -1.129449
+        ]
+      },
+      "34/karaoke_key_up-04-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.430703,
+          -0.896388
+        ]
+      },
+      "34/karaoke_key_up-05-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.633083,
+          -1.864381
+        ]
+      },
+      "34/karaoke_key_up-06-call": {
+        "action": "karaoke_key_up",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.703733,
+          -0.492424
+        ]
+      },
+      "34/karaoke_key_down-01-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.794596,
+          -2.575209
+        ]
+      },
+      "34/karaoke_key_down-05-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.693516,
+          -1.115207
+        ]
+      },
+      "34/karaoke_key_down-07-call": {
+        "action": "karaoke_key_down",
+        "top_after": "karaoke_key_down",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.8884,
+          -3.085966
+        ]
+      },
+      "34/bread_slice_thickness-02-call": {
+        "action": "bread_slice_thickness",
+        "top_after": "bread_slice_thickness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.128117,
+          -1.922208
+        ]
+      },
+      "34/bread_slice_thickness-03-call": {
+        "action": "bread_slice_thickness",
+        "top_after": "bread_slice_thickness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.753295,
+          -1.786075
+        ]
+      },
+      "34/bread_slice_thickness-05-call": {
+        "action": "bread_slice_thickness",
+        "top_after": "bread_slice_thickness",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.258394,
+          -0.968686
+        ]
+      },
+      "34/bread_slice_count-01-call": {
+        "action": "bread_slice_count",
+        "top_after": "bread_slice_count",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.434052,
+          -1.707319
+        ]
+      },
+      "34/bread_slice_count-03-call": {
+        "action": "bread_slice_count",
+        "top_after": "bread_slice_count",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.486748,
+          -1.745841
+        ]
+      },
+      "34/bread_slice_count-05-call": {
+        "action": "bread_slice_count",
+        "top_after": "bread_slice_count",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.145328,
+          -1.751946
+        ]
+      },
+      "34/log_dog_weight-00-call": {
+        "action": "log_dog_weight",
+        "top_after": "log_dog_weight",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.411666,
+          -3.885227
+        ]
+      },
+      "34/log_dog_weight-03-call": {
+        "action": "log_dog_weight",
+        "top_after": "log_dog_weight",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.691466,
+          -3.340998
+        ]
+      },
+      "34/log_dog_weight-04-call": {
+        "action": "log_dog_weight",
+        "top_after": "karaoke_key_up",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": false,
+        "threshold_loss": false,
+        "local_equal": false,
+        "margins": [
+          1.012672,
+          -3.059989
+        ]
+      },
+      "34/log_dog_weight-06-call": {
+        "action": "log_dog_weight",
+        "top_after": "log_dog_weight",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.590756,
+          -1.678632
+        ]
+      },
+      "34/log_dog_weight-07-call": {
+        "action": "log_dog_weight",
+        "top_after": "log_dog_weight",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.034145,
+          -3.044818
+        ]
+      },
+      "34/log_dog_height-00-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.791611,
+          -0.643146
+        ]
+      },
+      "34/log_dog_height-01-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.196779,
+          -1.362282
+        ]
+      },
+      "34/log_dog_height-03-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.79875,
+          -3.018721
+        ]
+      },
+      "34/log_dog_height-05-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.289299,
+          -3.309938
+        ]
+      },
+      "34/log_dog_height-06-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.277937,
+          -4.121489
+        ]
+      },
+      "34/log_dog_height-07-call": {
+        "action": "log_dog_height",
+        "top_after": "log_dog_height",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.951945,
+          -2.785874
+        ]
+      },
+      "34/flight_baggage_filter-00-call": {
+        "action": "flight_baggage_filter",
+        "top_after": "flight_baggage_filter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.183852,
+          -3.022585
+        ]
+      },
+      "34/flight_baggage_filter-07-call": {
+        "action": "flight_baggage_filter",
+        "top_after": "flight_baggage_filter",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.518459,
+          -4.200381
+        ]
+      },
+      "35/simulator_retract_gear-03-call": {
+        "action": "simulator_retract_gear",
+        "top_after": "simulator_retract_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.461818,
+          -1.064951
+        ]
+      },
+      "35/simulator_retract_gear-05-call": {
+        "action": "simulator_retract_gear",
+        "top_after": "simulator_retract_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.144111,
+          -0.119203
+        ]
+      },
+      "35/simulator_retract_gear-07-call": {
+        "action": "simulator_retract_gear",
+        "top_after": "simulator_retract_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.86549,
+          -0.970762
+        ]
+      },
+      "35/simulator_extend_gear-04-call": {
+        "action": "simulator_extend_gear",
+        "top_after": "simulator_extend_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.345944,
+          -1.147795
+        ]
+      },
+      "35/simulator_extend_gear-06-call": {
+        "action": "simulator_extend_gear",
+        "top_after": "simulator_extend_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.211104,
+          -0.594788
+        ]
+      },
+      "35/simulator_extend_gear-07-call": {
+        "action": "simulator_extend_gear",
+        "top_after": "simulator_extend_gear",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.385039,
+          -1.870664
+        ]
+      },
+      "35/center_paragraph-05-call": {
+        "action": "center_paragraph",
+        "top_after": "center_paragraph",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.060194,
+          -0.914198
+        ]
+      },
+      "35/justify_paragraph-00-call": {
+        "action": "justify_paragraph",
+        "top_after": "justify_paragraph",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.739519,
+          -0.033919
+        ]
+      },
+      "35/justify_paragraph-02-call": {
+        "action": "justify_paragraph",
+        "top_after": "justify_paragraph",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.683622,
+          -1.414974
+        ]
+      },
+      "35/lake_surface_area-00-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.084588,
+          -1.376602
+        ]
+      },
+      "35/lake_surface_area-03-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.546854,
+          -1.805754
+        ]
+      },
+      "35/lake_surface_area-04-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.646446,
+          -1.949192
+        ]
+      },
+      "35/lake_surface_area-05-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.036249,
+          -1.21244
+        ]
+      },
+      "35/lake_surface_area-07-call": {
+        "action": "lake_surface_area",
+        "top_after": "lake_surface_area",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.22568,
+          -3.029938
+        ]
+      },
+      "35/lake_maximum_depth-00-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.06603,
+          -0.443009
+        ]
+      },
+      "35/lake_maximum_depth-02-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.118355,
+          -2.184638
+        ]
+      },
+      "35/lake_maximum_depth-04-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.730669,
+          -2.146797
+        ]
+      },
+      "35/lake_maximum_depth-06-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.206573,
+          -1.258425
+        ]
+      },
+      "35/lake_maximum_depth-07-call": {
+        "action": "lake_maximum_depth",
+        "top_after": "lake_maximum_depth",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.745554,
+          -0.403512
+        ]
+      },
+      "35/classifieds_by_seller-03-call": {
+        "action": "classifieds_by_seller",
+        "top_after": "classifieds_by_seller",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.13123,
+          -2.26782
+        ]
+      },
+      "35/classifieds_by_seller-04-call": {
+        "action": "classifieds_by_seller",
+        "top_after": "classifieds_by_seller",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.933315,
+          -1.136307
+        ]
+      },
+      "35/classifieds_by_category-05-call": {
+        "action": "classifieds_by_category",
+        "top_after": "classifieds_by_category",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.767964,
+          -2.588347
+        ]
+      },
+      "35/museum_play_commentary-01-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.318877,
+          -3.630717
+        ]
+      },
+      "35/museum_play_commentary-02-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.412029,
+          -2.960886
+        ]
+      },
+      "35/museum_play_commentary-03-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.667286,
+          -0.838099
+        ]
+      },
+      "35/museum_play_commentary-04-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.436679,
+          -3.050219
+        ]
+      },
+      "35/museum_play_commentary-05-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.08188,
+          -2.853987
+        ]
+      },
+      "35/museum_play_commentary-06-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.516464,
+          -1.710716
+        ]
+      },
+      "35/museum_play_commentary-07-call": {
+        "action": "museum_play_commentary",
+        "top_after": "museum_play_commentary",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.248951,
+          -1.689785
+        ]
+      },
+      "35/museum_show_photo-02-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.106762,
+          -1.673366
+        ]
+      },
+      "35/museum_show_photo-03-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.192854,
+          -0.474541
+        ]
+      },
+      "35/museum_show_photo-04-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.216616,
+          -3.282831
+        ]
+      },
+      "35/museum_show_photo-05-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.382072,
+          -0.631319
+        ]
+      },
+      "35/museum_show_photo-06-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.197727,
+          -1.935052
+        ]
+      },
+      "35/museum_show_photo-07-call": {
+        "action": "museum_show_photo",
+        "top_after": "museum_show_photo",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.702346,
+          -2.732873
+        ]
+      },
+      "35/scoreboard_home-02-call": {
+        "action": "scoreboard_home",
+        "top_after": "scoreboard_home",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.790382,
+          -3.415312
+        ]
+      },
+      "35/scoreboard_home-04-call": {
+        "action": "scoreboard_home",
+        "top_after": "scoreboard_home",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.699546,
+          -0.563695
+        ]
+      },
+      "35/scoreboard_home-07-call": {
+        "action": "scoreboard_home",
+        "top_after": "scoreboard_home",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.21193,
+          -3.129418
+        ]
+      },
+      "35/scoreboard_away-00-call": {
+        "action": "scoreboard_away",
+        "top_after": "scoreboard_away",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.985169,
+          -0.649133
+        ]
+      },
+      "35/scoreboard_away-02-call": {
+        "action": "scoreboard_away",
+        "top_after": "scoreboard_away",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.340102,
+          -2.911459
+        ]
+      },
+      "35/log_reading_pages-00-call": {
+        "action": "log_reading_pages",
+        "top_after": "log_reading_pages",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.291709,
+          -0.197033
+        ]
+      },
+      "35/log_reading_pages-01-call": {
+        "action": "log_reading_pages",
+        "top_after": "log_reading_pages",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.535118,
+          -2.897288
+        ]
+      },
+      "35/log_reading_pages-02-call": {
+        "action": "log_reading_pages",
+        "top_after": "log_reading_pages",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.372983,
+          -3.100722
+        ]
+      },
+      "35/log_reading_pages-05-call": {
+        "action": "log_reading_pages",
+        "top_after": "log_reading_pages",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.933754,
+          -0.662103
+        ]
+      },
+      "35/log_reading_pages-07-call": {
+        "action": "log_reading_pages",
+        "top_after": "log_reading_pages",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.084927,
+          -1.54132
+        ]
+      },
+      "35/log_reading_time-01-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.397589,
+          -1.799678
+        ]
+      },
+      "35/log_reading_time-02-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.411353,
+          -3.2224
+        ]
+      },
+      "35/log_reading_time-04-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.846957,
+          -2.130558
+        ]
+      },
+      "35/log_reading_time-05-call": {
+        "action": "log_reading_time",
+        "top_after": "log_reading_time",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.168952,
+          -3.345922
+        ]
+      },
+      "35/pizza_extra_cheese-00-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.08125,
+          -0.120669
+        ]
+      },
+      "35/pizza_extra_cheese-01-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.463428,
+          -0.80327
+        ]
+      },
+      "35/pizza_extra_cheese-03-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.537999,
+          -0.385595
+        ]
+      },
+      "35/pizza_extra_cheese-04-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          1.284672,
+          -3.203258
+        ]
+      },
+      "35/pizza_extra_cheese-05-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          0.182008,
+          -3.021598
+        ]
+      },
+      "35/pizza_extra_cheese-06-call": {
+        "action": "pizza_extra_cheese",
+        "top_after": "pizza_extra_cheese",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          3.803899,
+          -0.264129
+        ]
+      },
+      "35/pizza_hot_sauce-04-call": {
+        "action": "pizza_hot_sauce",
+        "top_after": "pizza_hot_sauce",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.869294,
+          -1.170475
+        ]
+      },
+      "35/pizza_hot_sauce-07-call": {
+        "action": "pizza_hot_sauce",
+        "top_after": "pizza_hot_sauce",
+        "reason": "no_call",
+        "status": "no_call",
+        "same_unique_winner": true,
+        "threshold_loss": true,
+        "local_equal": true,
+        "margins": [
+          2.046939,
+          -2.109801
+        ]
+      }
+    }
+  }
+}

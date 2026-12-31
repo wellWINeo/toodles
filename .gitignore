@@ -66,6 +66,13 @@ __pycache__/
 !/results/exp34/regression.json
 !/results/exp34/speech.json
 !/results/exp36/review.*
+!/results/exp36/gate.json
+!/results/exp37/
+!/results/exp37/README.md
+!/results/exp37/*.tsv
+!/results/exp37/inputs.json
+!/results/exp37/summary.json
+!/results/exp37/??.jsonl
 !/results/exp7/
 !/results/exp7/catalog.json
 

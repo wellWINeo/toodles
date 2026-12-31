@@ -1,0 +1,868 @@
+{
+  "en": {
+    "n": 432,
+    "log_hash": "3975ccc7caafbcf4d7a50afe83a38eacd698359a8729d7e7cae4832fe7656565",
+    "totals": {
+      "original": {
+        "hit": 192,
+        "reject": 174,
+        "valid": 207,
+        "false": 0
+      },
+      "control": {
+        "hit": 192,
+        "reject": 174,
+        "valid": 207,
+        "false": 0
+      },
+      "rival": {
+        "hit": 158,
+        "reject": 241,
+        "valid": 158,
+        "false": 0
+      },
+      "aligned": {
+        "hit": 158,
+        "reject": 241,
+        "valid": 158,
+        "false": 0
+      },
+      "missing": {
+        "hit": 0,
+        "reject": 413,
+        "valid": 19,
+        "false": 19
+      }
+    },
+    "primary": {
+      "n": 432,
+      "control": 192,
+      "hits": 158,
+      "losses": 34,
+      "gains": 0,
+      "delta_pp": -7.8704,
+      "lost_to_no_call": 34,
+      "lost_still_leading": 34,
+      "lost_leading_below_cutoff": 34,
+      "interval_pp": [
+        -12.963,
+        -3.4722
+      ],
+      "worse": 9,
+      "same": 15,
+      "better": 0
+    },
+    "aligned": {
+      "n": 432,
+      "control": 192,
+      "hits": 158,
+      "losses": 34,
+      "gains": 0,
+      "delta_pp": -7.8704,
+      "lost_to_no_call": 34,
+      "lost_still_leading": 34,
+      "lost_leading_below_cutoff": 34,
+      "interval_pp": [
+        -12.963,
+        -3.4722
+      ],
+      "worse": 9,
+      "same": 15,
+      "better": 0
+    },
+    "reordered_predictions_changed": 0,
+    "family": {
+      "awning": {
+        "n": 18,
+        "control": 9,
+        "hits": 6,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "focus": {
+        "n": 18,
+        "control": 12,
+        "hits": 9,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "inbox": {
+        "n": 18,
+        "control": 9,
+        "hits": 6,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "skylight": {
+        "n": 18,
+        "control": 12,
+        "hits": 12,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "subtitle": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "telescope": {
+        "n": 18,
+        "control": 12,
+        "hits": 9,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "headings": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "keyboard": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "irrigation": {
+        "n": 18,
+        "control": 12,
+        "hits": 9,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "equation": {
+        "n": 18,
+        "control": 9,
+        "hits": 9,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "conference": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "tuner": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "drone": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "knitting": {
+        "n": 18,
+        "control": 9,
+        "hits": 6,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "locker": {
+        "n": 18,
+        "control": 9,
+        "hits": 9,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "kiln": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "hike": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "origami": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "tracks": {
+        "n": 18,
+        "control": 12,
+        "hits": 10,
+        "losses": 2,
+        "gains": 0,
+        "delta_pp": -11.1111,
+        "lost_to_no_call": 2,
+        "lost_still_leading": 2,
+        "lost_leading_below_cutoff": 2
+      },
+      "font": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "ferry": {
+        "n": 18,
+        "control": 18,
+        "hits": 13,
+        "losses": 5,
+        "gains": 0,
+        "delta_pp": -27.7778,
+        "lost_to_no_call": 5,
+        "lost_still_leading": 5,
+        "lost_leading_below_cutoff": 5
+      },
+      "savings": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "samples": {
+        "n": 18,
+        "control": 12,
+        "hits": 12,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "weather": {
+        "n": 18,
+        "control": 15,
+        "hits": 6,
+        "losses": 9,
+        "gains": 0,
+        "delta_pp": -50.0,
+        "lost_to_no_call": 9,
+        "lost_still_leading": 9,
+        "lost_leading_below_cutoff": 9
+      }
+    },
+    "arity": {
+      "0": {
+        "n": 216,
+        "control": 105,
+        "hits": 90,
+        "losses": 15,
+        "gains": 0,
+        "delta_pp": -6.9444,
+        "lost_to_no_call": 15,
+        "lost_still_leading": 15,
+        "lost_leading_below_cutoff": 15
+      },
+      "1": {
+        "n": 216,
+        "control": 87,
+        "hits": 68,
+        "losses": 19,
+        "gains": 0,
+        "delta_pp": -8.7963,
+        "lost_to_no_call": 19,
+        "lost_still_leading": 19,
+        "lost_leading_below_cutoff": 19
+      }
+    },
+    "context": {
+      "0": {
+        "n": 144,
+        "control": 64,
+        "hits": 53,
+        "losses": 11,
+        "gains": 0,
+        "delta_pp": -7.6389,
+        "lost_to_no_call": 11,
+        "lost_still_leading": 11,
+        "lost_leading_below_cutoff": 11
+      },
+      "1": {
+        "n": 144,
+        "control": 64,
+        "hits": 52,
+        "losses": 12,
+        "gains": 0,
+        "delta_pp": -8.3333,
+        "lost_to_no_call": 12,
+        "lost_still_leading": 12,
+        "lost_leading_below_cutoff": 12
+      },
+      "2": {
+        "n": 144,
+        "control": 64,
+        "hits": 53,
+        "losses": 11,
+        "gains": 0,
+        "delta_pp": -7.6389,
+        "lost_to_no_call": 11,
+        "lost_still_leading": 11,
+        "lost_leading_below_cutoff": 11
+      }
+    },
+    "phrasing": {
+      "1": {
+        "n": 144,
+        "control": 120,
+        "hits": 120,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "2": {
+        "n": 144,
+        "control": 33,
+        "hits": 16,
+        "losses": 17,
+        "gains": 0,
+        "delta_pp": -11.8056,
+        "lost_to_no_call": 17,
+        "lost_still_leading": 17,
+        "lost_leading_below_cutoff": 17
+      },
+      "3": {
+        "n": 144,
+        "control": 39,
+        "hits": 22,
+        "losses": 17,
+        "gains": 0,
+        "delta_pp": -11.8056,
+        "lost_to_no_call": 17,
+        "lost_still_leading": 17,
+        "lost_leading_below_cutoff": 17
+      }
+    }
+  },
+  "ru": {
+    "n": 432,
+    "log_hash": "9cf9e60b00e1df64f567623e9d9ec5fb021124f15cbf4f238bf0ebf3d1e0e24b",
+    "totals": {
+      "original": {
+        "hit": 222,
+        "reject": 159,
+        "valid": 228,
+        "false": 0
+      },
+      "control": {
+        "hit": 222,
+        "reject": 159,
+        "valid": 228,
+        "false": 0
+      },
+      "rival": {
+        "hit": 206,
+        "reject": 182,
+        "valid": 206,
+        "false": 0
+      },
+      "aligned": {
+        "hit": 206,
+        "reject": 182,
+        "valid": 206,
+        "false": 0
+      },
+      "missing": {
+        "hit": 0,
+        "reject": 370,
+        "valid": 46,
+        "false": 46
+      }
+    },
+    "primary": {
+      "n": 432,
+      "control": 222,
+      "hits": 206,
+      "losses": 25,
+      "gains": 9,
+      "delta_pp": -3.7037,
+      "lost_to_no_call": 25,
+      "lost_still_leading": 25,
+      "lost_leading_below_cutoff": 25,
+      "interval_pp": [
+        -9.2593,
+        1.6262
+      ],
+      "worse": 7,
+      "same": 15,
+      "better": 2
+    },
+    "aligned": {
+      "n": 432,
+      "control": 222,
+      "hits": 206,
+      "losses": 25,
+      "gains": 9,
+      "delta_pp": -3.7037,
+      "lost_to_no_call": 25,
+      "lost_still_leading": 25,
+      "lost_leading_below_cutoff": 25,
+      "interval_pp": [
+        -9.2593,
+        1.6262
+      ],
+      "worse": 7,
+      "same": 15,
+      "better": 2
+    },
+    "reordered_predictions_changed": 0,
+    "family": {
+      "awning": {
+        "n": 18,
+        "control": 12,
+        "hits": 12,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "focus": {
+        "n": 18,
+        "control": 12,
+        "hits": 12,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "inbox": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "skylight": {
+        "n": 18,
+        "control": 18,
+        "hits": 18,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "subtitle": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "telescope": {
+        "n": 18,
+        "control": 12,
+        "hits": 12,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "headings": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "keyboard": {
+        "n": 18,
+        "control": 9,
+        "hits": 9,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "irrigation": {
+        "n": 18,
+        "control": 15,
+        "hits": 12,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "equation": {
+        "n": 18,
+        "control": 9,
+        "hits": 6,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "conference": {
+        "n": 18,
+        "control": 9,
+        "hits": 6,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "tuner": {
+        "n": 18,
+        "control": 12,
+        "hits": 6,
+        "losses": 6,
+        "gains": 0,
+        "delta_pp": -33.3333,
+        "lost_to_no_call": 6,
+        "lost_still_leading": 6,
+        "lost_leading_below_cutoff": 6
+      },
+      "drone": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "knitting": {
+        "n": 18,
+        "control": 6,
+        "hits": 6,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "locker": {
+        "n": 18,
+        "control": 15,
+        "hits": 15,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "kiln": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "hike": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "origami": {
+        "n": 18,
+        "control": 0,
+        "hits": 0,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "tracks": {
+        "n": 18,
+        "control": 6,
+        "hits": 5,
+        "losses": 1,
+        "gains": 0,
+        "delta_pp": -5.5556,
+        "lost_to_no_call": 1,
+        "lost_still_leading": 1,
+        "lost_leading_below_cutoff": 1
+      },
+      "font": {
+        "n": 18,
+        "control": 18,
+        "hits": 12,
+        "losses": 6,
+        "gains": 0,
+        "delta_pp": -33.3333,
+        "lost_to_no_call": 6,
+        "lost_still_leading": 6,
+        "lost_leading_below_cutoff": 6
+      },
+      "ferry": {
+        "n": 18,
+        "control": 18,
+        "hits": 15,
+        "losses": 3,
+        "gains": 0,
+        "delta_pp": -16.6667,
+        "lost_to_no_call": 3,
+        "lost_still_leading": 3,
+        "lost_leading_below_cutoff": 3
+      },
+      "savings": {
+        "n": 18,
+        "control": 15,
+        "hits": 18,
+        "losses": 0,
+        "gains": 3,
+        "delta_pp": 16.6667,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "samples": {
+        "n": 18,
+        "control": 12,
+        "hits": 12,
+        "losses": 0,
+        "gains": 0,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      },
+      "weather": {
+        "n": 18,
+        "control": 6,
+        "hits": 12,
+        "losses": 0,
+        "gains": 6,
+        "delta_pp": 33.3333,
+        "lost_to_no_call": 0,
+        "lost_still_leading": 0,
+        "lost_leading_below_cutoff": 0
+      }
+    },
+    "arity": {
+      "0": {
+        "n": 216,
+        "control": 126,
+        "hits": 111,
+        "losses": 15,
+        "gains": 0,
+        "delta_pp": -6.9444,
+        "lost_to_no_call": 15,
+        "lost_still_leading": 15,
+        "lost_leading_below_cutoff": 15
+      },
+      "1": {
+        "n": 216,
+        "control": 96,
+        "hits": 95,
+        "losses": 10,
+        "gains": 9,
+        "delta_pp": -0.463,
+        "lost_to_no_call": 10,
+        "lost_still_leading": 10,
+        "lost_leading_below_cutoff": 10
+      }
+    },
+    "context": {
+      "0": {
+        "n": 144,
+        "control": 74,
+        "hits": 68,
+        "losses": 9,
+        "gains": 3,
+        "delta_pp": -4.1667,
+        "lost_to_no_call": 9,
+        "lost_still_leading": 9,
+        "lost_leading_below_cutoff": 9
+      },
+      "1": {
+        "n": 144,
+        "control": 74,
+        "hits": 69,
+        "losses": 8,
+        "gains": 3,
+        "delta_pp": -3.4722,
+        "lost_to_no_call": 8,
+        "lost_still_leading": 8,
+        "lost_leading_below_cutoff": 8
+      },
+      "2": {
+        "n": 144,
+        "control": 74,
+        "hits": 69,
+        "losses": 8,
+        "gains": 3,
+        "delta_pp": -3.4722,
+        "lost_to_no_call": 8,
+        "lost_still_leading": 8,
+        "lost_leading_below_cutoff": 8
+      }
+    },
+    "phrasing": {
+      "1": {
+        "n": 144,
+        "control": 120,
+        "hits": 119,
+        "losses": 1,
+        "gains": 0,
+        "delta_pp": -0.6944,
+        "lost_to_no_call": 1,
+        "lost_still_leading": 1,
+        "lost_leading_below_cutoff": 1
+      },
+      "2": {
+        "n": 144,
+        "control": 54,
+        "hits": 39,
+        "losses": 18,
+        "gains": 3,
+        "delta_pp": -10.4167,
+        "lost_to_no_call": 18,
+        "lost_still_leading": 18,
+        "lost_leading_below_cutoff": 18
+      },
+      "3": {
+        "n": 144,
+        "control": 48,
+        "hits": 48,
+        "losses": 6,
+        "gains": 6,
+        "delta_pp": 0.0,
+        "lost_to_no_call": 6,
+        "lost_still_leading": 6,
+        "lost_leading_below_cutoff": 6
+      }
+    }
+  }
+}
