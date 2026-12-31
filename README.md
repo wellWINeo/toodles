@@ -2,7 +2,7 @@
 
 A 1.93 MB English and Russian model for turning a changing transcript into a structured tool call. Supply your own function descriptions and argument schemas. Each revision produces a new proposal, an incomplete result or `no_call`. The demo never executes a function.
 
-[Live demo](https://toodles-5sx.pages.dev/) · [Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) · [Download Compact 32](https://huggingface.co/wellwineo/toodles-compact-32/resolve/main/compact32.zip?download=true) · [Benchmarks](docs/benchmarks.md) · [Обзор экспериментов на русском](results/exp36/review.md)
+[Live demo](https://toodles.playground.uspenskiy.tech/) · [Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) · [Download Compact 32](https://huggingface.co/wellwineo/toodles-compact-32/resolve/main/compact32.zip?download=true) · [Benchmarks](docs/benchmarks.md) · [Обзор экспериментов на русском](results/exp36/review.md)
 
 ```text
 Turn on the lights in the kitchen

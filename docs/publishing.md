@@ -1,6 +1,6 @@
 # Publishing Toodles Compact 32
 
-The public [model on Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) and [browser demo](https://toodles-5sx.pages.dev/) are separate deployments. A push to GitHub does not update either service.
+The public [model on Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) and [browser demo](https://toodles.playground.uspenskiy.tech/) are separate deployments. A push to GitHub does not update either service.
 
 ## Enter the publishing shell
 
