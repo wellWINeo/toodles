@@ -1,27 +1,29 @@
 # Publishing Toodles Compact 32
 
-GitHub Actions tests and publishes the [browser demo](https://toodles.playground.uspenskiy.tech/) through Cloudflare Pages Direct Upload. The [model on Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) has a separate manual release process.
+The [browser demo](https://toodles.playground.uspenskiy.tech/) runs on Cloudflare Pages. The [model on Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) has a separate manual release process.
 
 ## Automatic demo releases
 
-The [Browser demo workflow](../.github/workflows/pages.yml) runs for changes to the site, browser runtime, speech assets, bundled model, build inputs or workflow. Documentation changes outside those paths leave production untouched.
+Cloudflare Pages and GitHub Actions run independently. Pushing to `main` starts the Pages production build. A green Actions run only establishes that the test suite passed. Check the commit and deployment status in Pages before reporting a release.
 
-1. On pull requests and pushes to `main`, the test job builds `dist/toodles-pages.zip`, unpacks it and opens the result in Chromium. It checks both languages, tool editing, cancellation, replay and the decision trace without Cloudflare credentials. A simulated microphone tests permission, retry and recording readiness.
-2. On `main`, a separate job downloads the tested archive from that run. It uses Wrangler from the pinned Nix shell to upload the extracted files to project `toodles`. Only the upload step receives the Cloudflare token. Production jobs run one at a time and skip superseded commits.
-3. After upload, the workflow fetches the landing page and both application and speech scripts over HTTPS. A mismatch with the tested build after twelve attempts fails the run.
+The [Browser demo workflow](../.github/workflows/pages.yml) runs for changes to site inputs on pull requests and on `main`. It builds `dist/toodles-pages.zip`, unpacks it and opens the result in Chromium. Tests cover English and Russian, schema editing, cancellation, replay, the decision trace and microphone readiness. Runs on `main` retain the tested ZIP for seven days for comparison. The workflow has read-only repository access. It receives no Cloudflare credentials.
 
-### Configure GitHub once
+### Cloudflare Pages settings
 
-In **Settings → Environments**, create `cloudflare-pages` and restrict deployment branches to `main`. Add these values to that environment.
+Use [Git integration](https://developers.cloudflare.com/pages/get-started/git-integration/) with the Cloudflare Workers & Pages GitHub App. For a new installation choose **Only select repositories** and grant access to `wellWINeo/toodles` only. No Cloudflare API token belongs in GitHub Actions.
 
-| Name | Type | Value |
-|---|---|---|
-| `CLOUDFLARE_ACCOUNT_ID` | Variable | ID of the account that owns the Pages project |
-| `CLOUDFLARE_API_TOKEN` | Secret | [Cloudflare API token](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) with **Account → Cloudflare Pages → Edit** scoped to that account |
+| Setting | Value |
+|---|---|
+| Project | `toodles-git` |
+| GitHub repository | `wellWINeo/toodles` |
+| Production branch | `main`, automatic production deployments enabled |
+| Preview branches | Disabled |
+| Root directory | Repository root |
+| Build command | `python3 tools/build_site.py` |
+| Output directory | `site` |
+| Build environment | `PYTHON_VERSION=3.12`, `SKIP_DEPENDENCY_INSTALL=1` |
 
-Keep the Wrangler login on your own machine. This workflow needs no DNS, Hugging Face or personal GitHub token. In a fork, change the project name and public URL in the workflow before setting credentials.
-
-If either value is missing, the test job can still pass. The run summary explains why the upload was skipped. To publish after configuration or retry a skipped release, select **Actions → Browser demo → Run workflow → main**. A run on another branch only tests the build.
+The static build uses the Python standard library. [Skip automatic dependency installation](https://developers.cloudflare.com/pages/configuration/build-image/#skip-dependency-install) so the Linux builder leaves the Mac training dependencies in `requirements.txt` alone. The build downloads and verifies the browser runtime and both voice models.
 
 ## Enter the publishing shell
 
@@ -33,7 +35,7 @@ hf version
 wrangler --version
 ```
 
-Run the remaining commands inside this shell. Use the same checkout for both uploads so the site can link to the new model. The Mac training environment stays separate. Credentials use the tools' normal local storage and should never go in the flake.
+Run the remaining commands inside this shell. Commit the model link in the same checkout that builds the site. The Mac training environment stays separate. Credentials use the tools' normal local storage and should never go in the flake.
 
 For a one-off command without entering an interactive shell, use `nix develop --command python hub/publish.py`. This builds the archive locally.
 
@@ -55,7 +57,7 @@ python hub/publish.py --publish
 
 Check the printed model URL. The script records the successful ID in `dist/hub-id.txt`. A subsequent site build updates the link in `site/index.html`. Commit that change to preserve the direct link in clean builds. When publishing a fork, also update the demo and source URLs in the card before uploading it.
 
-## Manual Cloudflare Pages release
+## Local build and production checks
 
 ```sh
 python tools/build_site.py
@@ -64,19 +66,9 @@ python -m http.server 8795 --directory site --bind 127.0.0.1
 
 Open [the local build](http://127.0.0.1:8795/), test both languages and check the external links. The [browser runtime](../browser/README.md) and [speech assets](../voice/README.md) are included in the output. Each asset stays below the [25 MiB Pages limit](https://developers.cloudflare.com/pages/platform/limits/). Do not upload the repository root.
 
-Choose one deployment method when creating the Pages project. [Direct Upload](https://developers.cloudflare.com/pages/get-started/direct-upload/) and [Git integration](https://developers.cloudflare.com/pages/configuration/git-integration/) are separate project types.
+Verify the deployed commit on the project’s Pages URL first, then on the custom domain. Check the timer, a cancellation, a changed schema and a microphone recording over HTTPS. The landing page can load even when the speech or model workers fail.
 
-* For a dashboard upload, use `dist/toodles-pages.zip`. Its root has `index.html` and `_headers`.
-* For Git integration, connect the repository, select `main`, set the build command to `python3 tools/build_site.py` and output directory to `site`. Use Python 3.12. The build downloads and checks the runtime, speech models and licenses.
-* The public demo uses a Direct Upload project named `toodles`. To deploy a new build, use the commands below. For your own project, first create a separate Pages project and substitute its name.
-
-```sh
-wrangler login
-wrangler whoami
-wrangler pages deploy site --project-name toodles --branch main
-```
-
-Check the production URL returned by Pages. A successful response for the landing page alone does not establish that the speech or model workers loaded. Test a timer, a cancellation, a changed schema and a microphone recording over HTTPS.
+The old `toodles` Direct Upload project is separate from the Git source. Keep its known-good deployment available for rollback during migration. The custom hostname has to be associated with the production project in Pages and its CNAME has to point to that project’s Pages hostname. The DNS record is managed separately through DNSControl.
 
 ## Optional browser check
 

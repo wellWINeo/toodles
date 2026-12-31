@@ -27,7 +27,7 @@ Open [localhost:8795](http://127.0.0.1:8795/). The page loads about 17.5 MB for 
 
 Press **Start** to request microphone access and load the recognizer in parallel. Wait for the green **Speak now** cue before speaking. The audio track stays disabled during setup. Press **Cancel** to stop setup or **Stop** to finish a command.
 
-GitHub Actions tests the packaged demo in Chromium before a production upload from `main`. Run `nix develop` for the [publishing workflow](docs/publishing.md). The shell provides `hf`, `wrangler` and Python with the Hugging Face Hub library.
+GitHub Actions tests the packaged demo in Chromium. Cloudflare Pages builds the production site directly from `main`. Run `nix develop` for the [publishing workflow](docs/publishing.md). The shell provides `hf`, `wrangler` and Python with the Hugging Face Hub library.
 
 [Browser inference](browser/README.md) · [Offline speech](voice/README.md)
 
