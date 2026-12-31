@@ -27,6 +27,9 @@ class Live(unittest.TestCase):
                                                 voice_rooms={"living room"})["status"], "call")
         for text in ("put -5 seconds on a timer", "put 2.5 seconds on a timer", "set timer for +5 secs"):
             self.assertNotEqual(self.en.predict(text)["status"], "call")
+        for text in ("light up the lights in the kitchen", "light up with lights in the kitchen"):
+            self.assertEqual(self.en.predict(text, voice_rooms={"kitchen"}),
+                             dict(status="call", tool="set_light", arguments=dict(room="kitchen", on=True)))
 
     def test_other_units_are_not_rewritten(self):
         tools = deepcopy(MENU["en"])

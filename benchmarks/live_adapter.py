@@ -8,6 +8,7 @@ from toodles.data import LENGTH, words
 # Restrict repairs to complete commands and matching roles in the supplied catalog.
 _ELLIPSIS = re.compile(r"(?:the )?([a-z]+) (on|off) in (.+)")
 _SPOKEN = re.compile(r"((?:turn|switch) (?:on|off) (?:the )?)([a-z]+) (?:and|in) (?:the )?([a-z ]+)")
+_LIGHT_UP = re.compile(r"light up with (lights?) (?:in|n) (?:the )?([a-z ]+)")
 _CLOCK = re.compile(r"\b(?:local time|местн\w* врем\w*)\b")
 _WEATHER = re.compile(r"\b(?:weather|погод\w*)\b")
 _OTHER_TIME = re.compile(
@@ -40,10 +41,13 @@ def _prepare(text, lang, devices, timer, locations, voice_rooms):
     """Voice-only repairs require ASR provenance. Text entered via the editor never uses them."""
     if lang == "en" and voice_rooms is not None:
         match = _SPOKEN.fullmatch(text)
+        light = _LIGHT_UP.fullmatch(text)
         if match and match[3] in voice_rooms:
             noun = "light" if match[2] == "lied" else match[2]
             if _device_match(noun, devices):
                 text = f"{match[1]}{noun} in {match[3]}"
+        elif light and light[2] in voice_rooms and _device_match(light[1], devices):
+            text = f"turn on {light[1]} in {light[2]}"
         elif timer and text.startswith("said timer "):
             proposed = "set " + text[5:]
             if _duration(proposed, lang, True):
