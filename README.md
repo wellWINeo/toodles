@@ -25,7 +25,9 @@ python3.12 -m http.server 8795 --directory site --bind 127.0.0.1
 
 Open [localhost:8795](http://127.0.0.1:8795/). The page loads about 17.5 MB for the text runtime and model before HTTP compression. The first microphone session adds Vosk for the selected language, about 45 MB in English or 50 MB in Russian including the shared worker. The browser sends neither audio nor commands to an inference API. Speech recognition quality varies. Edit the transcript to check a routing error separately.
 
-[Static deployment and Hub upload](docs/publishing.md) · [Browser inference](browser/README.md) · [Offline speech](voice/README.md)
+Run `nix develop` for the [publishing workflow](docs/publishing.md). The shell provides `hf`, `wrangler` and Python with the Hugging Face Hub library.
+
+[Browser inference](browser/README.md) · [Offline speech](voice/README.md)
 
 ## Use the model in Python
 

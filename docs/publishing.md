@@ -1,22 +1,33 @@
 # Publishing Toodles Compact 32
 
-Run these commands from the repository root with Python 3.12. Use the same checkout for both uploads so the site can link to the new model.
+## Enter the publishing shell
+
+From the repository root, use Nix with `nix-command` and `flakes` enabled. The [flake](../flake.nix) provides Wrangler, Python and the Hugging Face CLI. The Python API and `hf` come from the same package. [flake.lock](../flake.lock) pins the toolchain for Apple Silicon and Linux (ARM64 and x86-64).
+
+```sh
+nix develop
+hf version
+wrangler --version
+```
+
+Run the remaining commands inside this shell. Use the same checkout for both uploads so the site can link to the new model. The Mac training environment stays separate. Credentials use the tools' normal local storage and should never go in the flake.
+
+For a one-off command without entering an interactive shell, use `nix develop --command python hub/publish.py`. This builds the archive locally.
 
 ## Hugging Face
 
 [hub/publish.py](../hub/publish.py) verifies the canonical ZIP, each of the 14 model files and their SHA-256 digests. The default command writes `dist/toodles-hub.zip` locally. Its root contains the [model card](../hub/README.md), `compact32.zip`, `results/models/`, notices and checksums. For a dashboard upload, extract the outer ZIP and upload the contents, keeping the inner model ZIP intact.
 
 ```sh
-python3.12 hub/publish.py
+python hub/publish.py
 ```
 
 To [publish using the Hub API](https://huggingface.co/docs/huggingface_hub/guides/upload), sign in with a token that permits creating and writing repositories. Enter it only at the CLI prompt. The command creates a new public model under the authenticated personal account. It stops if the repository already exists.
 
 ```sh
-python3.12 -m venv .venv
-.venv/bin/python -m pip install huggingface-hub==1.33.0
-.venv/bin/hf auth login
-.venv/bin/python hub/publish.py --publish
+hf auth login
+hf auth whoami
+python hub/publish.py --publish
 ```
 
 Check the printed model URL. The script records the successful ID in `dist/hub-id.txt`. A subsequent site build updates the link in `site/index.html`. Commit that change to preserve the direct link in clean builds. Before publication the site links to the same card on GitHub.
@@ -24,8 +35,8 @@ Check the printed model URL. The script records the successful ID in `dist/hub-i
 ## Cloudflare Pages
 
 ```sh
-python3.12 tools/build_site.py
-python3.12 -m http.server 8795 --directory site --bind 127.0.0.1
+python tools/build_site.py
+python -m http.server 8795 --directory site --bind 127.0.0.1
 ```
 
 Open [the local build](http://127.0.0.1:8795/), test both languages and check the external links. The [browser runtime](../browser/README.md) and [speech assets](../voice/README.md) are included in the output. Each asset stays below the [25 MiB Pages limit](https://developers.cloudflare.com/pages/platform/limits/). Do not upload the repository root.
@@ -37,10 +48,10 @@ Choose one deployment method when creating the Pages project. [Direct Upload](ht
 * For a new Direct Upload project via Wrangler, use the commands below. Set a different project name if the suggested one is in use.
 
 ```sh
-export npm_config_cache="$PWD/.local/npm"
-npx --yes wrangler@4.177.0 login
-npx --yes wrangler@4.177.0 pages project create toodles --production-branch main
-npx --yes wrangler@4.177.0 pages deploy site --project-name toodles --branch main
+wrangler login
+wrangler whoami
+wrangler pages project create toodles --production-branch main
+wrangler pages deploy site --project-name toodles --branch main
 ```
 
 Check the production URL returned by Pages. A successful response for the landing page alone does not establish that the speech or model workers loaded. Test a timer, a cancellation, a changed schema and a microphone recording over HTTPS.
