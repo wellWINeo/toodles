@@ -1,0 +1,19 @@
+family	arity	tool	description_en	description_ru
+organ	0	organ_pedals	Enable the organ pedals	Включить педали органа
+organ	0	organ_pipes	Enable the organ pipes	Включить трубы органа
+portrait	0	profile_scan	Capture a profile portrait	Сделать портрет в профиль
+portrait	0	frontal_scan	Capture a frontal portrait	Сделать портрет анфас
+trunk	0	pop_trunk	Open the car trunk	Открыть багажник автомобиля
+trunk	0	shut_trunk	Close the car trunk	Закрыть багажник автомобиля
+pastry	1	pastry_sugar	Set the amount of sugar in grams for the pastry	Задать количество сахара для выпечки в граммах
+pastry	1	pastry_flour	Set the amount of flour in grams for the pastry	Задать количество муки для выпечки в граммах
+marathon	1	marathon_start	Show the start time of a runner by number	Показать время старта бегуна по номеру
+marathon	1	marathon_pace	Show the pace of a runner by number	Показать темп бегуна по номеру
+tickets	1	raffle_buy	Buy raffle tickets	Купить лотерейные билеты
+tickets	1	raffle_return	Return raffle tickets	Вернуть лотерейные билеты
+outsider	0	rewind_spool	Rewind the film spool	Перемотать катушку киноплёнки
+outsider	0	sanitize_bottles	Sterilize feeding bottles	Стерилизовать бутылочки для кормления
+outsider	0	refresh_contacts	Refresh the contact directory	Обновить список контактов
+outsider	1	target_cups	Set the daily hydration goal in cups	Задать дневную норму воды в стаканах
+outsider	1	badge_quota	Set the badge printing quota	Задать лимит печати бейджей
+outsider	1	page_fee	Set the fee per page in cents	Задать цену за страницу в центах

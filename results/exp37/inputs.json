@@ -1,0 +1,11 @@
+{
+  "release_sha256": "514437fde0ad1f5924db0e83f5a7abc45e626c6e376c7ba5b01982beadf02d96",
+  "files": {
+    "context.tsv": "dcb42b0e03e080dd89ac97e2add0da8c71987b3db48d06e6ad6adeb7ddcbac72",
+    "panel.tsv": "5f5737c15c6b5f4f330d59cf10cc7526d1bb55d5c069f1df8bb10b3f9961120b"
+  },
+  "inputs": {
+    "en": "4a015e429e485215a9caf25cce19b9fe9df724e7993a4fc823b3f6d85ccde473",
+    "ru": "2458a0e20fba566aab9cdcaa5f09804d5a28c875a9f65b2f348c210c1663b2ce"
+  }
+}
