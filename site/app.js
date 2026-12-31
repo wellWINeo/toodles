@@ -1,4 +1,5 @@
 import { waveform } from './wave.js'
+import { createSpeech, requestMicrophone } from './voice/voice.js'
 
 const $ = id => document.getElementById(id)
 const phrase = $('phrase'), mic = $('mic'), replay = $('replay'), tools = $('tools')
@@ -11,7 +12,7 @@ const examples = {
 }
 const localized = [...document.querySelectorAll('[data-ru]')]
 for (const el of localized) el.dataset.en = el.textContent
-let lang = 'en', engine, speech, audioMode = '', recordingId = 0, playback
+let lang = 'en', engine, speech, audioMode = '', micRequest, playback
 let revision = 0, pending, calculating = false, debounce
 const menus = {}, inputs = {}
 const tr = (en, ru) => lang === 'ru' ? ru : en
@@ -27,19 +28,34 @@ function error(message='') {
 }
 function ready() {
   if (!engine) return
-  if (audioMode === 'record') status(tr('Listening…', 'Слушаю…'))
+  if (audioMode === 'record') status(tr('Listening…', 'Слушаю…'), 'record')
   else if (playback) status(tr('Replaying…', 'По словам…'))
   else if (!audioMode) status(tr('Running locally', 'В браузере'), 'ready')
 }
 function controls() {
   tools.disabled = !engine || !!audioMode || !!playback
   replay.disabled = !engine || !!audioMode || !phrase.value.trim()
+  replay.hidden = !!audioMode
   mic.disabled = !engine || !!playback || audioMode === 'finishing'
   phrase.readOnly = !!audioMode
+  phrase.placeholder = audioMode === 'record' ? tr('Listening…','Слушаю…') :
+    tr('Type a command…','Введите команду…')
   $('clear').disabled = !!audioMode
-  mic.querySelector('span').textContent = audioMode ? tr('Stop','Стоп') : tr('Speak','Говорить')
+  const setup = audioMode === 'permission' || audioMode === 'prepare'
+  mic.querySelector('span').textContent = setup ? tr('Cancel','Отмена') :
+    audioMode ? tr('Stop','Стоп') : tr('Start','Начать')
+  const cue = $('mic-cue')
+  if (cue.dataset.mode !== audioMode) {
+    cue.dataset.mode = audioMode
+    cue.textContent = ({
+      permission: tr('Allow microphone access','Разрешите доступ к микрофону'),
+      prepare: tr('Getting ready…','Подготовка…'),
+      record: tr('Speak now','Говорите'),
+      finishing: tr('Finishing…','Завершаю…')
+    })[audioMode] || ''
+  }
   replay.querySelector('span').textContent = playback ? tr('Stop','Стоп') : tr('Word by word','По словам')
-  icon(mic, audioMode ? 'stop' : 'microphone')
+  icon(mic, setup ? 'close' : audioMode ? 'stop' : 'microphone')
   icon(replay, playback ? 'stop' : 'play')
   animate(!!playback || audioMode === 'record')
   const count = menus[lang]?.length || 8
@@ -120,7 +136,8 @@ function update(delay=0) {
   error()
   if (!engine) return
   if (!text) {
-    blank(tr('Speak or type a command.','Произнесите или напишите команду.'))
+    blank(audioMode === 'record' ? tr('Waiting for speech…','Ожидаю речь…') :
+      tr('Speak or type a command.','Произнесите или напишите команду.'))
     ready()
     return
   }
@@ -165,7 +182,8 @@ $('clear').onclick = () => {
 }
 
 function cancelMic() {
-  recordingId++
+  micRequest?.abort()
+  micRequest = null
   audioMode = ''
   speech?.abort()
   controls()
@@ -180,41 +198,56 @@ mic.onclick = async () => {
     return
   }
   if (audioMode) return cancelMic()
-  const id = ++recordingId
-  audioMode = 'load'
+  micRequest = new AbortController()
+  const {signal} = micRequest
+  audioMode = 'permission'
+  const waiting = tr('Waiting for permission…','Ожидаю разрешения…')
+  status(waiting)
   controls()
   error()
   const fail = e => {
-    if (recordingId !== id) return
+    if (signal.aborted) return
     cancelMic()
     speech?.dispose()
     speech = null
-    error(tr('Microphone unavailable. You can still type. ','Микрофон недоступен. Используйте текст. ')+e.message)
+    if (e.name === 'NotAllowedError') {
+      error(tr('Allow microphone access in the site settings and press Start again.',
+        'Разрешите доступ к микрофону в настройках сайта и снова нажмите «Начать».'))
+    } else {
+      error(tr('Voice unavailable. You can still type. ','Голосовой ввод недоступен. Используйте текст. ')+e.message)
+    }
   }
   try {
-    if (!speech) {
-      status(tr('Loading speech model…','Загрузка Vosk…'))
-      const {createSpeech} = await import('./voice/voice.js')
-      if (recordingId !== id) return
-      const worker = await createSpeech(lang, message => {
-        if (recordingId === id) status(message)
-      })
-      if (recordingId !== id) return worker.dispose()
+    // Both tasks start on the click. Either can finish first, or be cancelled.
+    const microphone = requestMicrophone(signal).then(stream => {
+      if (!signal.aborted) {
+        audioMode = 'prepare'
+        controls()
+      }
+      return stream
+    })
+    const recognizer = speech || createSpeech(lang, message => {
+      if (!signal.aborted) status(message)
+    }, signal).then(worker => {
+      if (signal.aborted) return worker.dispose()
       speech = worker
-    }
-    status(tr('Allow microphone…','Разрешите микрофон…'))
+      if (audioMode === 'permission') status(waiting)
+    })
+    const [stream] = await Promise.all([microphone, recognizer])
+    if (signal.aborted) return
+    status(tr('Starting microphone…','Запускаю микрофон…'))
     await speech.start((text, final) => {
-      if (recordingId !== id) return
+      if (signal.aborted) return
       phrase.value = text
       if (final) {
         audioMode = ''
-        recordingId++
+        micRequest = null
         ready()
       }
       update()
       if (final && !text) error(tr('No speech detected.','Речь не обнаружена.'))
-    }, fail)
-    if (recordingId !== id) return
+    }, fail, stream)
+    if (signal.aborted) return
     audioMode = 'record'
     phrase.value = ''
     update()
@@ -289,7 +322,6 @@ function language(next) {
     }
     $('examples').append(button)
   }
-  phrase.placeholder = tr('Type a command…','Введите команду…')
   phrase.value = inputs[lang] ?? examples[lang][0][1]
   $('clear').setAttribute('aria-label',tr('Clear','Очистить'))
   $('dismiss').setAttribute('aria-label',tr('Close','Закрыть'))
@@ -313,4 +345,7 @@ window.addEventListener('pagehide', () => {
   cancelMic()
   speech?.dispose()
   speech = null
+})
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && audioMode) cancelMic()
 })

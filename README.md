@@ -25,7 +25,9 @@ python3.12 -m http.server 8795 --directory site --bind 127.0.0.1
 
 Open [localhost:8795](http://127.0.0.1:8795/). The page loads about 17.5 MB for the text runtime and model before HTTP compression. The first microphone session adds Vosk for the selected language, about 45 MB in English or 50 MB in Russian including the shared worker. The browser sends neither audio nor commands to an inference API. Speech recognition quality varies. Edit the transcript to check a routing error separately.
 
-Run `nix develop` for the [publishing workflow](docs/publishing.md). The shell provides `hf`, `wrangler` and Python with the Hugging Face Hub library.
+Press **Start** to request microphone access and load the recognizer in parallel. Wait for the green **Speak now** cue before speaking. The audio track stays disabled during setup. Press **Cancel** to stop setup or **Stop** to finish a command.
+
+GitHub Actions tests the packaged demo in Chromium before a production upload from `main`. Run `nix develop` for the [publishing workflow](docs/publishing.md). The shell provides `hf`, `wrangler` and Python with the Hugging Face Hub library.
 
 [Browser inference](browser/README.md) · [Offline speech](voice/README.md)
 
@@ -69,6 +71,10 @@ Four synthetic catalogs contain 64 new functions. Each language includes 512 sup
 | Compact 32 · RU | 266/512 (52.0%) | 56/896 (6.25%) |
 
 These text tests show a large difference in abstention. The English exact-call difference is inconclusive. The 5% false-call target remains unmet. On a separate selection of natural English commands from MASSIVE, TACT got 28/64 exact calls and Compact 32 got 19/64. A related tool disappearing from a menu can also trigger a refusal even when the requested tool is present. See the [evaluation protocol and confidence intervals](docs/benchmarks.md).
+
+## Catalog sensitivity
+
+The [follow-up study](results/exp37/README.md) tests whether removing a related function affects calls to a tool that remains available. We fixed the [protocol](docs/protocol37.md) and 24 new bilingual action families before inference. Across 432 paired cases per language, exact calls fell by 7.87 percentage points in English and 3.70 in Russian. The Russian interval includes zero, so the joint replication criterion failed. All 59 lost exact calls became refusals while the correct function still ranked first. These are synthetic text requests repeated across menus.
 
 ## Verify the release
 

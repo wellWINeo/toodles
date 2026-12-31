@@ -2,21 +2,21 @@
 // worklet to the Vosk worker and are never included in an HTTP request.
 const asset = path => new URL(path, import.meta.url);
 
-async function get(path) {
-  const response = await fetch(asset(path));
+async function get(path, signal) {
+  const response = await fetch(asset(path), {signal});
   if (!response.ok) throw new Error(`Could not load ${path} (HTTP ${response.status})`);
   return response;
 }
 
-async function archive(lang, report) {
-  const manifest = await (await get("models.json")).json();
+async function archive(lang, report, signal) {
+  const manifest = await (await get("models.json", signal)).json();
   const {size, parts, sha256} = manifest[lang];
   const bytes = new Uint8Array(size);
   const title = lang === "ru" ? "Загрузка русской модели речи" : "Loading English speech model";
   let offset = 0;
   let previous = -1;
   for (const part of parts) {
-    const reader = (await get(part)).body.getReader();
+    const reader = (await get(part, signal)).body.getReader();
     for (;;) {
       const {value, done} = await reader.read();
       if (done) break;
@@ -34,15 +34,18 @@ async function archive(lang, report) {
   return new Blob([bytes], {type: "application/gzip"});
 }
 
-async function load(lang, report) {
+async function load(lang, report, signal) {
   report(lang === "ru" ? "Подготовка распознавания речи" : "Preparing offline speech recognition");
-  const model = await archive(lang, report);
+  const model = await archive(lang, report, signal);
+  signal?.throwIfAborted();
   report(lang === "ru" ? "Запуск распознавания речи" : "Starting offline speech recognition");
   const worker = new Worker(asset("vosk-worker.js"));
   const modelUrl = URL.createObjectURL(model);
-  let timeout;
+  let timeout, cancel;
   try {
     await new Promise((resolve, reject) => {
+      cancel = () => reject(signal.reason);
+      signal?.addEventListener("abort", cancel, {once: true});
       timeout = setTimeout(() => reject(new Error("Speech model did not start")), 60000);
       worker.onerror = event => reject(new Error(event.message || "Speech worker failed"));
       worker.onmessage = ({data}) => {
@@ -57,6 +60,7 @@ async function load(lang, report) {
     worker.terminate();
     throw error;
   } finally {
+    signal?.removeEventListener("abort", cancel);
     URL.revokeObjectURL(modelUrl);
     clearTimeout(timeout);
   }
@@ -74,12 +78,33 @@ function releaseMic(session) {
   if (session.context && session.context.state !== "closed") session.context.close().catch(() => {});
 }
 
-export async function createSpeech(lang, onProgress = () => {}) {
-  if (lang !== "en" && lang !== "ru") throw new Error("Unknown speech language");
+function checkSupport() {
   if (!globalThis.isSecureContext || !navigator.mediaDevices?.getUserMedia || !globalThis.AudioWorkletNode) {
     throw new Error("Microphone access requires HTTPS or localhost and a browser with AudioWorklet");
   }
-  const worker = await load(lang, onProgress);
+}
+
+// Request permission on the click. Keep the track muted until the recognizer
+// and worklet are ready. A cancelled prompt may resolve much later.
+export async function requestMicrophone(signal) {
+  checkSupport();
+  const stream = await navigator.mediaDevices.getUserMedia({
+    audio: {channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: false},
+  });
+  const release = () => stream.getTracks().forEach(track => track.stop());
+  if (signal?.aborted) {
+    release();
+    throw signal.reason;
+  }
+  signal?.addEventListener("abort", release, {once: true});
+  for (const track of stream.getAudioTracks()) track.enabled = false;
+  return stream;
+}
+
+export async function createSpeech(lang, onProgress = () => {}, signal) {
+  if (lang !== "en" && lang !== "ru") throw new Error("Unknown speech language");
+  checkSupport();
+  const worker = await load(lang, onProgress, signal);
   let nextId = 0;
   let disposed = false;
   let active;
@@ -146,15 +171,13 @@ export async function createSpeech(lang, onProgress = () => {}) {
     }
   };
 
-  async function start(onTranscript, onError) {
+  async function start(onTranscript, onError, stream) {
     if (disposed) throw new Error("Speech worker is closed");
     abort();
     const session = {id: String(++nextId), onTranscript, onError, last: ""};
     active = session;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({
-        audio: {channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: false},
-      });
+      stream ??= await requestMicrophone();
       if (active !== session) {
         stream.getTracks().forEach(track => track.stop());
         return;
@@ -163,6 +186,10 @@ export async function createSpeech(lang, onProgress = () => {}) {
       const context = session.context = new AudioContext();
       await context.audioWorklet.addModule(asset("capture.js"));
       if (active !== session) return;
+      await context.resume();
+      if (active !== session) return;
+      const track = stream.getAudioTracks()[0];
+      if (track?.readyState !== "live") throw new Error("Microphone disconnected");
       const source = session.source = context.createMediaStreamSource(stream);
       const node = session.node = new AudioWorkletNode(context, "toodles-capture", {
         channelCount: 1, channelCountMode: "explicit",
@@ -179,12 +206,12 @@ export async function createSpeech(lang, onProgress = () => {}) {
       node.onprocessorerror = () => {
         if (active === session) fail(new Error("Microphone processing failed"));
       };
-      stream.getAudioTracks()[0].onended = () => {
+      track.onended = () => {
         if (active === session) stop();
       };
       source.connect(node).connect(context.destination);
+      track.enabled = true;
       session.deadline = setTimeout(stop, 20000);
-      await context.resume();
     } catch (error) {
       if (active === session) fail(error);
     }

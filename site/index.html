@@ -55,7 +55,8 @@
             <button id="clear" aria-label="Clear"><svg><use href="#close"/></svg></button>
           </div>
           <div class="row actions">
-            <button id="mic" class="accent" disabled><svg><use href="#microphone"/></svg><span data-ru="Говорить">Speak</span></button>
+            <button id="mic" class="accent" aria-describedby="mic-cue hint" disabled><svg><use href="#microphone"/></svg><span data-ru="Начать">Start</span></button>
+            <span id="mic-cue" role="status"></span>
             <button id="replay" disabled><svg><use href="#play"/></svg><span data-ru="По словам">Word by word</span></button>
           </div>
           <div class="examples" id="examples"></div>
@@ -71,7 +72,7 @@
           <div id="trace" hidden></div>
         </div>
       </div>
-      <p class="hint" id="hint" data-ru="При первом включении микрофона загрузится Vosk (~50 МБ). Звук остаётся в браузере. Демо показывает вызов без исполнения.">First mic use downloads Vosk (~45 MB). Audio stays in this tab. The demo only proposes calls.</p>
+      <p class="hint" id="hint" data-ru="Нажмите «Начать» и дождитесь сигнала «Говорите». При первом запуске загрузится Vosk (~50 МБ). Звук остаётся в браузере. Демо показывает вызов без исполнения.">Press Start and wait for “Speak now”. First use downloads Vosk (~45 MB). Audio stays in this tab. The demo only proposes calls.</p>
       <p id="notice" role="alert" hidden></p>
     </section>
     <section id="benchmarks">

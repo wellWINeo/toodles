@@ -1,18 +1,104 @@
-// Run against a local build. The optional WAV is a simulated microphone.
+// Run against a local build. Optional EN and RU WAVs play at the live cue.
 const {chromium} = require('playwright-core')
 const assert = require('node:assert/strict')
 const path = require('node:path')
 const {readFileSync} = require('node:fs')
 
-async function check(url, recording) {
+async function checkMicrophone(page, waitFor, english, russian) {
+  // Hold the model request independently of permission. A simulated Web Audio
+  // input avoids a physical mic and lets playback wait for slow cold starts.
+  await page.evaluate(() => {
+    const test = window.testMic = {requests:0}
+    const gate = new Promise(resolve => { test.release = resolve })
+    const fetch = window.fetch
+    window.fetch = async (...args) => {
+      if (String(args[0]).endsWith('/voice/models.json')) {
+        test.loading = true
+        await gate
+      }
+      return fetch(...args)
+    }
+    navigator.mediaDevices.getUserMedia = () => new Promise((resolve,reject) => {
+      test.requests++
+      test.deny = () => reject(new DOMException('Denied','NotAllowedError'))
+      test.grant = () => {
+        test.context ??= new AudioContext()
+        test.input = test.context.createMediaStreamDestination()
+        test.track = test.input.stream.getAudioTracks()[0]
+        resolve(test.input.stream)
+      }
+    })
+  })
+  const mic = page.locator('#mic')
+  const cue = page.locator('#mic-cue')
+  const ended = () => page.waitForFunction(() => window.testMic.track.readyState === 'ended')
+  assert.equal(await mic.textContent(),'Start')
+  await mic.click()
+  await page.waitForFunction(() => window.testMic.loading && window.testMic.requests === 1)
+  assert.equal(await mic.textContent(),'Cancel')
+  assert.match(await cue.textContent(),/Allow microphone/)
+  await page.evaluate(() => window.testMic.deny())
+  await page.waitForSelector('#notice:visible')
+  assert.match(await page.textContent('#notice'),/site settings/)
+  assert.equal(await mic.textContent(),'Start')
+
+  await mic.click()
+  await mic.click()
+  await page.evaluate(() => window.testMic.grant())
+  await ended() // A late permission grant after cancellation must not record.
+  await mic.click()
+  await page.evaluate(() => window.testMic.grant())
+  assert.equal(await page.evaluate(() => window.testMic.track.enabled),false)
+  assert.match(await cue.textContent(),/Getting ready/)
+  await page.click('#ru')
+  await ended()
+  assert.equal(await mic.textContent(),'Начать')
+  await page.evaluate(() => window.testMic.release())
+
+  for (const [lang, wav] of [['en', english], ['ru', russian]]) {
+    if (lang === 'ru' && !wav) continue
+    await page.click('#'+lang)
+    await mic.click()
+    await page.evaluate(() => window.testMic.grant())
+    await page.waitForSelector('#mic-cue[data-mode="record"]', {timeout:60000})
+    assert.equal(await cue.textContent(),lang === 'en' ? 'Speak now' : 'Говорите')
+    assert.equal(await page.evaluate(() => window.testMic.track.enabled),true)
+    assert.equal(await page.evaluate(()=>document.body.scrollWidth),360)
+    if (wav) {
+      await page.evaluate(async data => {
+        const {context,input} = window.testMic
+        await context.resume()
+        const source = context.createBufferSource()
+        source.buffer = await context.decodeAudioData(Uint8Array.from(atob(data), c => c.charCodeAt(0)).buffer)
+        source.connect(input)
+        source.start()
+      }, readFileSync(wav).toString('base64'))
+    } else await mic.click()
+    await ended()
+    await page.waitForFunction(() => !document.querySelector('#phrase').readOnly)
+    if (wav) {
+      console.log(lang, await page.inputValue('#phrase'), await page.textContent('#notice'))
+      await waitFor(lang === 'en' ? 'set_light' : '600')
+      const {arguments:args} = JSON.parse(await page.textContent('#result'))
+      if (lang === 'en') assert.equal(args.room,'kitchen')
+      else assert.equal(args.seconds,600)
+      console.log(args)
+    }
+  }
+  await mic.click()
+  await page.evaluate(() => window.testMic.grant())
+  await page.waitForSelector('#mic-cue[data-mode="record"]')
+  await page.evaluate(() => window.dispatchEvent(new Event('pagehide')))
+  await ended()
+  await page.evaluate(() => window.testMic.context.close())
+  console.log('Permission, retry, cancellation, language switch, readiness and release passed.')
+}
+
+async function check(url, english, russian) {
   const origin = new URL(url).origin
   const headers = readFileSync(path.join(__dirname, '../site/_headers'), 'utf8')
   const policy = headers.match(/Content-Security-Policy: (.+)/)[1]
-  const args = recording ? [
-    '--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream',
-    '--use-file-for-fake-audio-capture=' + path.resolve(recording)
-  ] : []
-  const browser = await chromium.launch({args})
+  const browser = await chromium.launch()
   try {
     const page = await browser.newPage({locale:'en-US'})
     const errors = []
@@ -59,18 +145,12 @@ async function check(url, recording) {
     await page.setViewportSize({width:360,height:800})
     assert.equal(await page.evaluate(()=>document.body.scrollWidth),360)
     await page.click('#en')
-    if (recording) {
-      await page.click('#mic')
-      await page.waitForFunction(()=>!document.querySelector('#phrase').readOnly, null, {timeout:20000})
-      await waitFor('set_light')
-      console.log(await page.inputValue('#phrase'), await page.textContent('#result'))
-      assert.equal(JSON.parse(await page.textContent('#result')).arguments.room,'kitchen')
-    }
+    await checkMicrophone(page, waitFor, english, russian)
     assert.deepEqual(errors,[])
     console.log('Site, local-only requests, schema editing and both languages passed.')
   } finally { await browser.close() }
 }
-check(process.argv[2] || 'http://127.0.0.1:8795/', process.argv[3]).catch(e => {
+check(process.argv[2] || 'http://127.0.0.1:8795/', process.argv[3], process.argv[4]).catch(e => {
   console.error(e)
   process.exitCode = 1
 })

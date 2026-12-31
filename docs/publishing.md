@@ -1,6 +1,27 @@
 # Publishing Toodles Compact 32
 
-The public [model on Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) and [browser demo](https://toodles.playground.uspenskiy.tech/) are separate deployments. A push to GitHub does not update either service.
+GitHub Actions tests and publishes the [browser demo](https://toodles.playground.uspenskiy.tech/) through Cloudflare Pages Direct Upload. The [model on Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) has a separate manual release process.
+
+## Automatic demo releases
+
+The [Browser demo workflow](../.github/workflows/pages.yml) runs for changes to the site, browser runtime, speech assets, bundled model, build inputs or workflow. Documentation changes outside those paths leave production untouched.
+
+1. On pull requests and pushes to `main`, the test job builds `dist/toodles-pages.zip`, unpacks it and opens the result in Chromium. It checks both languages, tool editing, cancellation, replay and the decision trace without Cloudflare credentials. A simulated microphone tests permission, retry and recording readiness.
+2. On `main`, a separate job downloads the tested archive from that run. It uses Wrangler from the pinned Nix shell to upload the extracted files to project `toodles`. Only the upload step receives the Cloudflare token. Production jobs run one at a time and skip superseded commits.
+3. After upload, the workflow fetches the landing page and both application and speech scripts over HTTPS. A mismatch with the tested build after twelve attempts fails the run.
+
+### Configure GitHub once
+
+In **Settings → Environments**, create `cloudflare-pages` and restrict deployment branches to `main`. Add these values to that environment.
+
+| Name | Type | Value |
+|---|---|---|
+| `CLOUDFLARE_ACCOUNT_ID` | Variable | ID of the account that owns the Pages project |
+| `CLOUDFLARE_API_TOKEN` | Secret | [Cloudflare API token](https://developers.cloudflare.com/pages/how-to/use-direct-upload-with-continuous-integration/) with **Account → Cloudflare Pages → Edit** scoped to that account |
+
+Keep the Wrangler login on your own machine. This workflow needs no DNS, Hugging Face or personal GitHub token. In a fork, change the project name and public URL in the workflow before setting credentials.
+
+If either value is missing, the test job can still pass. The run summary explains why the upload was skipped. To publish after configuration or retry a skipped release, select **Actions → Browser demo → Run workflow → main**. A run on another branch only tests the build.
 
 ## Enter the publishing shell
 
@@ -34,7 +55,7 @@ python hub/publish.py --publish
 
 Check the printed model URL. The script records the successful ID in `dist/hub-id.txt`. A subsequent site build updates the link in `site/index.html`. Commit that change to preserve the direct link in clean builds. When publishing a fork, also update the demo and source URLs in the card before uploading it.
 
-## Cloudflare Pages
+## Manual Cloudflare Pages release
 
 ```sh
 python tools/build_site.py
@@ -65,4 +86,4 @@ Install the [Chromium test tools](../browser/README.md#chromium-checks). With th
 NODE_PATH=.local/browser-tests/node_modules node browser/site-smoke.cjs http://127.0.0.1:8795/
 ```
 
-Pass a second argument pointing to an English WAV saying “light up the lights in the kitchen” with a few seconds of silence to exercise the microphone path with simulated input.
+The test simulates microphone permission and startup. To also check speech recognition, pass an English WAV saying “light up the lights in the kitchen” as the second argument. Add a Russian WAV saying “поставь таймер на десять минут” as the third. Leave a few seconds of silence after each command.
