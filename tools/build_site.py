@@ -1,5 +1,6 @@
 """Build the Pages site and a comparison archive for GitHub Actions."""
 from hashlib import sha256
+import os
 from pathlib import Path
 import re
 from shutil import copyfile
@@ -13,6 +14,10 @@ SITE = ROOT / "site"
 
 
 def build():
+    revision = os.getenv("CF_PAGES_COMMIT_SHA") or os.getenv("GITHUB_SHA", "")
+    if re.fullmatch(r"[a-f0-9]{40}", revision):
+        print("Source commit:", revision, flush=True)
+
     for component in ("browser", "voice"):
         subprocess.run([sys.executable, "-B", str(ROOT / component / "build.py")], check=True, cwd=ROOT)
     OUT.mkdir(exist_ok=True)

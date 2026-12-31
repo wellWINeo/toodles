@@ -25,7 +25,7 @@ Use [Git integration](https://developers.cloudflare.com/pages/get-started/git-in
 
 The static build uses the Python standard library. [Skip automatic dependency installation](https://developers.cloudflare.com/pages/configuration/build-image/#skip-dependency-install) so the Linux builder leaves the Mac training dependencies in `requirements.txt` alone. The build downloads and verifies the browser runtime and both voice models.
 
-Compare the `Static site SHA-256` line in both build logs for the same commit. It covers each relative path and its file contents in sorted order. The ZIP itself can differ because of file timestamps.
+Match the `Source commit` lines in the Pages and Actions logs, then compare `Static site SHA-256`. The digest covers each relative path and its file contents in sorted order. The ZIP itself can differ because of file timestamps.
 
 ## Enter the publishing shell
 
