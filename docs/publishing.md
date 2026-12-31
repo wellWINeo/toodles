@@ -1,5 +1,7 @@
 # Publishing Toodles Compact 32
 
+The public [model on Hugging Face](https://huggingface.co/wellwineo/toodles-compact-32) and [browser demo](https://toodles-5sx.pages.dev/) are separate deployments. A push to GitHub does not update either service.
+
 ## Enter the publishing shell
 
 From the repository root, use Nix with `nix-command` and `flakes` enabled. The [flake](../flake.nix) provides Wrangler, Python and the Hugging Face CLI. The Python API and `hf` come from the same package. [flake.lock](../flake.lock) pins the toolchain for Apple Silicon and Linux (ARM64 and x86-64).
@@ -30,7 +32,7 @@ hf auth whoami
 python hub/publish.py --publish
 ```
 
-Check the printed model URL. The script records the successful ID in `dist/hub-id.txt`. A subsequent site build updates the link in `site/index.html`. Commit that change to preserve the direct link in clean builds. Before publication the site links to the same card on GitHub.
+Check the printed model URL. The script records the successful ID in `dist/hub-id.txt`. A subsequent site build updates the link in `site/index.html`. Commit that change to preserve the direct link in clean builds. When publishing a fork, also update the demo and source URLs in the card before uploading it.
 
 ## Cloudflare Pages
 
@@ -45,12 +47,11 @@ Choose one deployment method when creating the Pages project. [Direct Upload](ht
 
 * For a dashboard upload, use `dist/toodles-pages.zip`. Its root has `index.html` and `_headers`.
 * For Git integration, connect the repository, select `main`, set the build command to `python3 tools/build_site.py` and output directory to `site`. Use Python 3.12. The build downloads and checks the runtime, speech models and licenses.
-* For a new Direct Upload project via Wrangler, use the commands below. Set a different project name if the suggested one is in use.
+* The public demo uses a Direct Upload project named `toodles`. To deploy a new build, use the commands below. For your own project, first create a separate Pages project and substitute its name.
 
 ```sh
 wrangler login
 wrangler whoami
-wrangler pages project create toodles --production-branch main
 wrangler pages deploy site --project-name toodles --branch main
 ```
 

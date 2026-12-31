@@ -21,8 +21,7 @@ def build():
     if (ROOT / "LICENSE").is_file():
         copyfile(ROOT / "LICENSE", SITE / "LICENSE.txt")
 
-    # Link only to a successful Hub publication. Keep the GitHub card for
-    # stand-alone builds while a Hub repository is unavailable.
+    # Keep the checked-in model link unless this checkout published a new copy.
     hub = OUT / "hub-id.txt"
     if hub.is_file():
         repo = hub.read_text().strip()

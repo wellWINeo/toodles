@@ -17,7 +17,9 @@ Give Toodles a short English or Russian command and a list of tools. It proposes
 
 The **strict** release includes separate English and Russian weights. The 14 model files total **1,932,027 bytes**. Speech recognition runs separately. A voice application can send the full transcript as it changes, including corrections. Each prediction replaces the previous draft. Toodles never executes a tool.
 
-[Source code](https://github.com/wellWINeo/toodles) · [Benchmark methods and results](https://github.com/wellWINeo/toodles/blob/main/docs/benchmarks.md)
+[Live demo](https://toodles-5sx.pages.dev/) · [Source code](https://github.com/wellWINeo/toodles) · [Benchmark methods and results](https://github.com/wellWINeo/toodles/blob/main/docs/benchmarks.md)
+
+The browser demo runs Compact 32 locally with a NumPy backend and Vosk for speech. It also normalizes English minute-based timer requests for routing when a single timer expects seconds. The benchmarks below use the frozen MLX model with text input.
 
 ## Try it locally
 
