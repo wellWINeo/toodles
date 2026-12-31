@@ -74,7 +74,7 @@ These text tests show a large difference in abstention. The English exact-call d
 
 ## Catalog sensitivity
 
-[The Right Tool Still Ranks First (PDF)](paper/toodles.pdf) · [Source and reproduction instructions](paper/README.md)
+[The Right Tool Still Ranks First on alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.tool-router-catalog-edits-abstention) · [PDF](paper/toodles.pdf) · [Source and reproduction instructions](paper/README.md)
 
 The [follow-up study](results/exp37/README.md) tests whether removing a related function affects calls to a tool that remains available. We fixed the [protocol](docs/protocol37.md) and 24 new bilingual action families before inference. Across 432 paired cases per language, exact calls fell by 7.87 percentage points in English and 3.70 in Russian. The Russian interval includes zero, so the joint replication criterion failed. All 59 lost exact calls became refusals while the correct function still ranked first. These are synthetic text requests repeated across menus.
 

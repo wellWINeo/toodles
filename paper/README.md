@@ -1,6 +1,6 @@
 # The Right Tool Still Ranks First
 
-[Read the paper](toodles.pdf) · [LaTeX source](toodles.tex) · [Frozen evidence](https://github.com/wellWINeo/toodles/tree/933b09699f11528ecd1b8a7417745e802eebbd51) · [Protocol fixed before follow-up inference](https://github.com/wellWINeo/toodles/commit/aaa49b43099d6520e163bb2de55006719dc0b5e2)
+[alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.tool-router-catalog-edits-abstention) · [PDF](toodles.pdf) · [LaTeX source](toodles.tex) · [Frozen evidence](https://github.com/wellWINeo/toodles/tree/933b09699f11528ecd1b8a7417745e802eebbd51) · [Protocol fixed before follow-up inference](https://github.com/wellWINeo/toodles/commit/aaa49b43099d6520e163bb2de55006719dc0b5e2)
 
 The paper reports paired menu edits on the frozen Compact 32 release. E36 was exploratory. E37 was specified before its first predictions, with the original hypothesis known to the AI agent that generated the panel. The joint replication criterion failed. Numeric margin reconstructions and the analysis of transitions in rank are post hoc.
 
