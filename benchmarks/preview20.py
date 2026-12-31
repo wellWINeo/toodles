@@ -7,7 +7,6 @@ from aiohttp import web
 
 from toodles import server
 from toodles.runtime import default_tools
-from benchmarks.timer_preview import adapt_timer
 
 # Swap only the candidate while retaining the shared speech and WebSocket pipeline.
 VERSION = 32
@@ -16,16 +15,13 @@ LABEL = f"Compact {VERSION} · эксперимент"
 
 
 def candidate():
+    if VERSION == 32:
+        from benchmarks.live_adapter import Engine
+        return Engine()
     return import_module(f"benchmarks.pair{VERSION}").Engine()
 
 
 class Preview(server.Demo):
-    def open(self, lang, tools):
-        session = super().open(lang, tools)
-        if self.model == "compact32":
-            adapt_timer(session, lang, tools)
-        return session
-
     async def tools(self, request):
         lang = request.query.get("lang")
         if lang not in server.LANGUAGES:

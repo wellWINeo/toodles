@@ -17,8 +17,7 @@ def build():
         release.extractall(OUT)
     engine = OUT / "engine"
     with ZipFile(engine / "backend.zip", "a", compression=ZIP_DEFLATED) as backend:
-        for name in ("benchmarks/pair38.py", "benchmarks/phrasing39.py", "browser/runtime39.py"):
-            backend.write(ROOT / name, "runtime39.py" if name.startswith("browser/") else name)
+        backend.write(ROOT / "browser/runtime39.py", "runtime39.py")
 
     def replace(name, old, new):
         path = OUT / name
@@ -29,8 +28,6 @@ def build():
 
     replace("engine/worker.js", "from browser_runtime import predict", "from runtime39 import predict")
     replace("index.html", 'class="dash"></span>Compact 32', 'class="dash"></span>Compact 32 · Exp 39')
-    replace("index.html", "string из одного слова", "string, включая короткие названия комнат и мест")
-    replace("index.html", "single-word string", "string, including short room and place names")
     print(f"Experiment 39 built in {OUT}", flush=True)
 
 

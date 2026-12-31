@@ -4,7 +4,7 @@ import json
 
 from benchmarks import shrink20
 from benchmarks.pair32 import Engine
-from benchmarks.timer_preview import adapt_timer
+from benchmarks.live_adapter import Engine as Live
 
 
 class BrowserLexicon(shrink20.Lexicon):
@@ -17,15 +17,17 @@ class BrowserLexicon(shrink20.Lexicon):
 
 shrink20.Lexicon = BrowserLexicon
 _engine = Engine()
+_live = Live(frozen=_engine)
+_ROOMS = {"living room", "dining room", "kitchen", "bedroom", "office", "hall"}
 
 
 @lru_cache(maxsize=2)
 def _session(lang, catalog):
     tools = json.loads(catalog)
-    return adapt_timer(_engine.open(lang, tools), lang, tools)
+    return _live.open(lang, tools)
 
 
-def predict(lang, text, catalog):
+def predict(lang, text, catalog, demo_speech=False):
     trace = {}
-    result = _session(lang, catalog).predict(text, trace=trace)
+    result = _session(lang, catalog).predict(text, trace=trace, voice_rooms=_ROOMS if demo_speech else None)
     return json.dumps({"result": result, "trace": trace}, allow_nan=False)

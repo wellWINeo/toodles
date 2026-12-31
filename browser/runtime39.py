@@ -13,7 +13,7 @@ def _session(lang, catalog):
     return _engine.open(lang, json.loads(catalog))
 
 
-def predict(lang, text, catalog):
+def predict(lang, text, catalog, demo_speech=False):
     trace = {}
     result = _session(lang, catalog).predict(text, trace=trace)
     trace["resolved"] = result

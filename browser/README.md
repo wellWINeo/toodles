@@ -31,9 +31,10 @@ Reuse the worker and pass the current full transcript on each revision. The firs
 
 ## Implementation and limits
 
-* [build.py](build.py) leaves the frozen archive unchanged. It creates a separate `backend.zip` with the [NumPy layers](numpy_backend/), [bridge](runtime.py) and [shared timer adapter](../benchmarks/timer_preview.py). Only the worker sees the compatibility modules under the `mlx` import name.
+* [build.py](build.py) leaves the frozen archive unchanged. It creates a separate `backend.zip` with the [NumPy layers](numpy_backend/), [bridge](runtime.py) and [demo adapters](../benchmarks/live_adapter.py). Only the worker sees the compatibility modules under the `mlx` import name.
 * The decoder uses FP32 NumPy operations on CPU. The browser accumulates the small lexical similarity products in double precision before the router casts features to FP32. Wasm rounding near a tree split can otherwise change the selected branch. The weights and decision thresholds are unchanged. Identical predictions on a sample do not guarantee identical intermediate scores on all devices.
-* Like the local preview, the browser adjusts the English routing query for a complete minute-based timer request when the catalog contains a single compatible timer with a seconds field. The decoder still receives the transcript. The published frozen benchmark scores exclude this preview adapter.
+* The [demo adapters](../results/live/README.md) can check a second phrasing of a switch or clock request, extract short room and place names and normalize timer units. The published Compact 32 measurements predate these additions.
+* The app passes a fourth argument of `true` to `predict` only for speech. With the original English catalog this enables narrow corrections for common Vosk substitutions in timer and switch requests. Typed inputs and edited catalogs skip them. Inspect `trace.transcript` and `trace.normalized` when a revision is rewritten.
 * The worker only receives text. The microphone, speech recognition and endpoint policy belong to the application. Candidate scores and intermediate argument projections are diagnostic values. They have no probability calibration.
 
 ## Chromium checks

@@ -23,7 +23,7 @@ async function test() {
         return sourceMic.stream
       }
     })
-    await page.goto('http://127.0.0.1:8739/')
+    await page.goto(process.argv[2] || 'http://127.0.0.1:8739/')
     for (const [lang, texts] of Object.entries(samples)) {
       await page.click('#' + lang)
       for (const [i, text] of texts.entries()) {

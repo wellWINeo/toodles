@@ -42,12 +42,13 @@ export async function createEngine(onProgress = () => {}) {
         if (lang !== 'en' && lang !== 'ru') throw new Error('Unknown language')
         return structuredClone(defaults[lang])
       },
-      async predict(lang, text, tools) {
+      async predict(lang, text, tools, speech=false) {
         if (lang !== 'en' && lang !== 'ru') throw new Error('Unknown language')
         if (typeof text !== 'string' || text.length > 1024) throw new Error('Expected up to 1024 characters')
         const catalog = JSON.stringify(tools === undefined ? defaults[lang] : tools)
         if (!catalog || catalog.length > 65536) throw new Error('Expected a catalog of up to 65536 characters')
-        return send({lang, text, catalog})
+        const demoSpeech = speech && lang === 'en' && catalog === JSON.stringify(defaults.en)
+        return send({lang, text, catalog, demoSpeech})
       },
       close: () => close(),
     }

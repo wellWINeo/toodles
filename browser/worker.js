@@ -27,9 +27,9 @@ async function start() {
 }
 
 self.onmessage = async ({data}) => {
-  const {id, init, lang, text, catalog} = data
+  const {id, init, lang, text, catalog, demoSpeech} = data
   try {
-    const value = init ? await start() : JSON.parse(predict(lang, text, catalog))
+    const value = init ? await start() : JSON.parse(predict(lang, text, catalog, !!demoSpeech))
     self.postMessage({id, value})
   } catch (error) {
     const message = error.message || String(error)

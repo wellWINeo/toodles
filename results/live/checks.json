@@ -1,0 +1,229 @@
+{
+  "adapter": "4b28e4030edc8cf5afe4a8975da44e05c3dbcd376410d9a8df931aafdebf6514",
+  "holdout": {
+    "en": {
+      "inputs": "5b2ed0eea7e94a182cea1e4d47be0cba9c232464b8b25af400f46855c09473a7",
+      "summary": {
+        "calls": 20,
+        "exact": 20,
+        "false": 0,
+        "reject": 20,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "negatives": 20
+      },
+      "changes_from_v39": []
+    },
+    "ru": {
+      "inputs": "f853e9e3b6c52988c1ce597a9fdd230e567d4ef36ec75fb8aca1230e9c297501",
+      "summary": {
+        "calls": 20,
+        "exact": 19,
+        "false": 0,
+        "reject": 18,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "negatives": 20
+      },
+      "changes_from_v39": []
+    }
+  },
+  "natural": {
+    "en": {
+      "inputs": "3fcdea70f0d294e280fd78655e220d7faa5407ad391574540a240e7c49c05a29",
+      "summary": {
+        "negatives": 16,
+        "exact": 13,
+        "false": 0,
+        "reject": 16,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "calls": 15
+      },
+      "changes_from_v39": []
+    },
+    "ru": {
+      "inputs": "63b31f5fbcdd78ecc2fe83d49e11fd24957d87ce668d95aecb08f9a3b698e5da",
+      "summary": {
+        "negatives": 16,
+        "exact": 14,
+        "false": 0,
+        "reject": 15,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "calls": 15
+      },
+      "changes_from_v39": []
+    }
+  },
+  "transfer": {
+    "en": {
+      "inputs": "d0318a86c9838dac34f7e0a51580206fc359537c2a1f482144e50548b71abffa",
+      "summary": {
+        "calls": 36,
+        "exact": 36,
+        "false": 0,
+        "reject": 72,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "negatives": 72
+      },
+      "changes_from_v39": []
+    },
+    "ru": {
+      "inputs": "41d0d12a571eff6a6c424d3cdeb500665f1d2e01dab2a2decd83ea2b76d993b8",
+      "summary": {
+        "calls": 36,
+        "exact": 36,
+        "false": 0,
+        "reject": 72,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "negatives": 72
+      },
+      "changes_from_v39": []
+    }
+  },
+  "regression": {
+    "en": {
+      "inputs": "12d47f42d600db6c3422f82b00341b3defb0bf35ff6814e806eca61858a6cbdf",
+      "summary": {
+        "calls": 512,
+        "exact": 225,
+        "false": 54,
+        "reject": 842,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "negatives": 896
+      },
+      "changes_from_v39": []
+    },
+    "ru": {
+      "inputs": "e8a084890091436d90100ef1bdac77a6f7e91ad537797fd4a7c996071ece5409",
+      "summary": {
+        "calls": 512,
+        "exact": 266,
+        "false": 56,
+        "reject": 839,
+        "losses": 0,
+        "gains": 0,
+        "new_false": 0,
+        "negatives": 896
+      },
+      "changes_from_v39": []
+    }
+  },
+  "validation": {
+    "en": {
+      "inputs": "bbb7604aae50a4869e8d245aa32e5da17ebc7641f8362cb0fefc1064b7c29f69",
+      "summary": {
+        "calls": 15,
+        "exact": 15,
+        "false": 0,
+        "reject": 14,
+        "losses": 0,
+        "gains": 3,
+        "new_false": 0,
+        "negatives": 15
+      },
+      "changes_from_v39": [
+        {
+          "id": "9",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "on": true,
+              "room": "music room"
+            }
+          }
+        },
+        {
+          "id": "19",
+          "prediction": {
+            "status": "call",
+            "tool": "set_timer",
+            "arguments": {
+              "seconds": 90
+            }
+          }
+        },
+        {
+          "id": "21",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "new delhi"
+            }
+          }
+        }
+      ]
+    },
+    "ru": {
+      "inputs": "dec8c5f1e90083863588248aa81e98dfc9bc3f328f840218df516d198a5343fb",
+      "summary": {
+        "negatives": 15,
+        "exact": 15,
+        "false": 0,
+        "reject": 15,
+        "losses": 0,
+        "gains": 3,
+        "new_false": 0,
+        "calls": 15
+      },
+      "changes_from_v39": [
+        {
+          "id": "38",
+          "prediction": {
+            "status": "call",
+            "tool": "set_light",
+            "arguments": {
+              "on": false,
+              "room": "зимнем саду"
+            }
+          }
+        },
+        {
+          "id": "50",
+          "prediction": {
+            "status": "call",
+            "tool": "get_local_time",
+            "arguments": {
+              "place": "нижнем новгороде"
+            }
+          }
+        },
+        {
+          "id": "53",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "56",
+          "prediction": {
+            "status": "no_call"
+          }
+        },
+        {
+          "id": "58",
+          "prediction": {
+            "status": "call",
+            "tool": "get_weather",
+            "arguments": {
+              "place": "великом устюге"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

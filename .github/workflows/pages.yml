@@ -10,6 +10,9 @@ on:
       - browser/**
       - voice/**
       - benchmarks/timer_preview.py
+      - benchmarks/live_adapter.py
+      - benchmarks/pair38.py
+      - benchmarks/phrasing39.py
       - results/exp32/compact32.zip
       - tools/build_site.py
       - NOTICE.txt

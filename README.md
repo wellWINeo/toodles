@@ -31,7 +31,7 @@ GitHub Actions tests the packaged demo in Chromium. Cloudflare Pages builds the 
 
 [Browser inference](browser/README.md) · [Offline speech](voice/README.md)
 
-For the [experimental room, place and duration adapters](results/exp38/README.md), run `python3.12 -m browser.preview39` and open [localhost:8739](http://127.0.0.1:8739/). This opt-in build uses the released weights. It leaves the public demo and its benchmark configuration unchanged.
+The [live inference adapter](results/live/README.md) handles short room and place names, alternative word order and timer abbreviations such as `10 secs` or `2 mins and 5 secs`. Try `turn off light in living room` and inspect the second check in Trace. Run `python3.12 -m browser.preview39` to reproduce the [earlier experiment](results/exp38/README.md).
 
 ## Use the model in Python
 
@@ -54,7 +54,7 @@ PY
 
 Reuse the session until the language or catalog changes. Send the full revised text each time. Wait for a confirmed end of speech before accepting a proposal. Validate all fields and obtain confirmation before consequential actions.
 
-The optional Mac preview uses `requirements-demo.txt` and [GigaAM](speech/ru/README.md) for microphone input. Launch with [preview.command](preview.command) or `.venv/bin/python -m benchmarks.preview20` and open [127.0.0.1:8769](http://127.0.0.1:8769/). The original sample recordings are excluded. Both demos include a narrow [minute-to-second routing adapter](benchmarks/timer_preview.py) for English timers. The frozen evaluation uses the original model without that adapter.
+The optional Mac preview uses `requirements-demo.txt` and [GigaAM](speech/ru/README.md) for microphone input. Launch with [preview.command](preview.command) or `.venv/bin/python -m benchmarks.preview20` and open [127.0.0.1:8769](http://127.0.0.1:8769/). The original sample recordings are excluded. Both demos use the [live adapter](benchmarks/live_adapter.py) on top of the original weights. The frozen evaluation uses the original model without that adapter.
 
 ## What fits in 1.93 MB?
 

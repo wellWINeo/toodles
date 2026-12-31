@@ -125,6 +125,25 @@ async function check(url, english, russian) {
     await page.click('#trace-tab')
     assert.match(await page.textContent('#trace'), /set_timer/)
     await page.click('#json-tab')
+    for (const [command, on] of [['turn on light in living room',true],['turn off light in living room',false]]) {
+      await page.fill('#phrase',command)
+      await waitFor('living room')
+      assert.deepEqual(JSON.parse(await page.textContent('#result')),
+        {status:'call', tool:'set_light', arguments:{room:'living room',on}})
+    }
+    assert.match(await page.textContent('#trace'), /Second check/)
+    for (const command of ['turn off light and living room','turn off light in living room never mind',
+      'set timer for -10 secs','put -10 seconds on a timer']) {
+      await page.fill('#phrase',command)
+      await waitFor('no_call')
+    }
+    for (const [command,seconds] of [['set timer for ten secs',10],['set timer for 10s',10],
+      ['set timer for 2 mins and 5 secs',125],['put 90 seconds on a timer',90]]) {
+      await page.fill('#phrase',command)
+      await waitFor('set_timer')
+      assert.deepEqual(JSON.parse(await page.textContent('#result')),
+        {status:'call',tool:'set_timer',arguments:{seconds}})
+    }
     await page.click('#examples button:last-child')
     await waitFor('no_call')
     await page.click('#examples button:first-child')
@@ -140,6 +159,12 @@ async function check(url, english, russian) {
     await page.click('[type=submit]')
     await waitFor('local_timer')
     await page.click('#ru')
+    await page.fill('#phrase','Выключи пожалуйста свет в зимнем саду')
+    await waitFor('зимнем саду')
+    assert.deepEqual(JSON.parse(await page.textContent('#result')),
+      {status:'call',tool:'set_light',arguments:{room:'зимнем саду',on:false}})
+    await page.fill('#phrase','Поставь таймер на 12 сек')
+    await waitFor('12')
     await page.fill('#phrase','Поставь таймер на десять минут')
     await waitFor('600')
     await page.setViewportSize({width:360,height:800})

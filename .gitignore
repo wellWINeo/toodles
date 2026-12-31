@@ -117,3 +117,22 @@ __pycache__/
 /tests/test_speech28.py
 /tests/test_weights11.py
 /tests/test_pair16.py
+
+# Reproducible inference checks and compact research artifacts
+!/results/live/
+!/results/live/*.json
+!/results/live/voice.jsonl
+!/results/live/README.md
+!/results/exp41/
+!/results/exp41/*.npz
+!/results/exp41/*.json
+!/results/exp41/README.md
+!/results/exp42/
+!/results/exp42/*.json
+!/results/exp42/README.md
+!/results/exp43/
+!/results/exp43/*.json
+!/results/exp43/README.md
+!/results/exp44/
+!/results/exp44/*.json
+!/results/exp44/README.md

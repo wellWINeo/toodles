@@ -5,7 +5,7 @@ const $ = id => document.getElementById(id)
 const phrase = $('phrase'), mic = $('mic'), replay = $('replay'), tools = $('tools')
 const animate = waveform($('wave'))
 const examples = {
-  en: [['Timer','Set timer for fifteen minutes'],['Lights','Turn on the lights in the kitchen'],
+  en: [['Timer','Set timer for fifteen minutes'],['Lights','Turn off light in living room'],
        ['Weather','What is the weather in London'],['Cancel','Never mind']],
   ru: [['Таймер','Поставь таймер на пятнадцать минут'],['Свет','Включи свет на кухне'],
        ['Погода','Какая погода в Москве'],['Отмена','Отбой']]
@@ -82,8 +82,9 @@ function highlight(raw) {
   }
   view.append(raw.slice(cursor))
 }
-function formatTrace({candidates, threshold, passes, reason, query, first_view, resolved}) {
+function formatTrace({candidates, threshold, passes, reason, query, first_view, resolved, transcript, normalized}) {
   const lines = [tr('Decision','Решение')+'  '+reason]
+  if (normalized) lines.push(tr('Input','Ввод')+'  '+transcript, tr('Normalized','После нормализации')+'  '+normalized)
   if (first_view) {
     const top = first_view.candidates[0]
     lines.push(tr('Original query','Исходный запрос')+'  '+first_view.query,
@@ -121,7 +122,7 @@ async function processLatest() {
       if (job.id !== revision) continue
       try {
         const start = performance.now()
-        const {result,trace} = await engine.predict(lang, job.text, menus[lang])
+        const {result,trace} = await engine.predict(lang, job.text, menus[lang], job.speech)
         if (job.id !== revision) continue
         $('elapsed').textContent = Math.round(performance.now()-start)+' ms'
         highlight(JSON.stringify(result,null,2))
@@ -136,7 +137,7 @@ async function processLatest() {
     }
   } finally { calculating = false }
 }
-function update(delay=0) {
+function update(delay=0, speech=false) {
   controls()
   clearTimeout(debounce)
   const id = ++revision, text = phrase.value.trim()
@@ -151,7 +152,7 @@ function update(delay=0) {
   $('copy-result').disabled = true
   if (delay) blank('…')
   debounce = setTimeout(() => {
-    pending = {id,text}
+    pending = {id,text,speech}
     processLatest()
   },delay)
 }
@@ -251,7 +252,7 @@ mic.onclick = async () => {
         micRequest = null
         ready()
       }
-      update()
+      update(0,true)
       if (final && !text) error(tr('No speech detected.','Речь не обнаружена.'))
     }, fail, stream)
     if (signal.aborted) return

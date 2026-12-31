@@ -63,7 +63,9 @@ def build():
         add("mlx/__init__.py", b"")
         for name in ("core.py", "nn.py", "utils.py"):
             add("mlx/" + name, (SOURCE / "numpy_backend" / name).read_bytes())
-        add("benchmarks/timer_preview.py", (ROOT / "benchmarks" / "timer_preview.py").read_bytes())
+        for module in ("timer_preview", "pair38", "phrasing39", "live_adapter"):
+            name = f"benchmarks/{module}.py"
+            add(name, (ROOT / name).read_bytes())
         add("browser_runtime.py", (SOURCE / "runtime.py").read_bytes())
     copyfile(RELEASE, TARGET / RELEASE.name)
     for name in ("worker.js", "catalog.json", "NOTICE.txt"):
